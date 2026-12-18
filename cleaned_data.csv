@@ -1,0 +1,1495 @@
+Record_ID,Year,Month,Month_Name,Province,District,City,Disease,Disease_Category,Reported_Cases,Deaths,Recoveries,Population,Temperature,Rainfall,Humidity,Flood_Status,Season,Data_Type
+EPK00908,2022,8,August,Khyber Pakhtunkhwa,Swat,Mingora,Dengue,Vector-borne,380,4,363,2700000,31.0,55.5,52.3,YES,Monsoon,Synthetic
+EPK00618,2021,10,October,Balochistan,Quetta,Quetta,Malaria,Vector-borne,351,1,344,2600000,20.6,0.9,30.5,NO,Autumn,Synthetic
+EPK01387,2022,5,May,Punjab,Lahore,Lahore,Malaria,Vector-borne,302,2,296,11000000,34.4,34.2,31.9,NO,Summer,Synthetic
+EPK00942,2021,8,August,Balochistan,Quetta,Quetta,Diarrhea,Waterborne,5435,4,5382,2600000,29.9,7.7,54.7,NO,Monsoon,Synthetic
+EPK00304,2023,3,March,Khyber Pakhtunkhwa,Swat,Mingora,Typhoid,Waterborne,582,2,563,2700000,20.2,9.2,38.0,NO,Spring,Synthetic
+EPK01480,2021,7,July,Balochistan,Kech,Turbat,Malaria,Vector-borne,94,1,92,1100000,29.9,8.3,68.2,NO,Monsoon,Synthetic
+EPK00176,2021,9,September,Sindh,Karachi,Karachi,Cholera,Waterborne,977,25,909,16000000,34.1,127.1,39.2,NO,Monsoon,Synthetic
+EPK00343,2023,10,October,Khyber Pakhtunkhwa,Swat,Mingora,Malaria,Vector-borne,535,2,526,2700000,24.8,11.6,54.2,NO,Autumn,Synthetic
+EPK01309,2021,4,April,Khyber Pakhtunkhwa,Peshawar,Peshawar,Cholera,Waterborne,41,1,35,4300000,24.6,3.4,37.5,NO,Spring,Synthetic
+EPK01230,2022,3,March,Balochistan,Quetta,Quetta,Malaria,Vector-borne,14,0,14,2600000,18.6,3.9,29.0,NO,Spring,Synthetic
+EPK00585,2021,1,January,Balochistan,Kech,Turbat,Hepatitis A,Waterborne,23,0,22,1100000,11.7,2.7,30.7,NO,Winter,Synthetic
+EPK00549,2022,10,October,Punjab,Rawalpindi,Rawalpindi,Cholera,Waterborne,180,4,164,5400000,27.3,2.7,31.2,NO,Autumn,Synthetic
+EPK00311,2022,3,March,Khyber Pakhtunkhwa,Peshawar,Peshawar,Hepatitis A,Waterborne,122,1,119,4300000,18.8,8.3,37.0,NO,Spring,Synthetic
+EPK00567,2022,6,June,Punjab,Lahore,Lahore,Typhoid,Waterborne,1163,5,1122,11000000,34.2,8.3,29.4,NO,Summer,Synthetic
+EPK00562,2021,12,December,Sindh,Hyderabad,Hyderabad,Diarrhea,Waterborne,1190,3,1176,2400000,13.8,8.3,44.8,NO,Winter,Synthetic
+EPK00651,2021,7,July,Sindh,Hyderabad,Hyderabad,Hepatitis A,Waterborne,258,1,248,2400000,35.4,51.5,52.0,NO,Monsoon,Synthetic
+EPK01254,2021,3,March,Punjab,Rawalpindi,Rawalpindi,Malaria,Vector-borne,52,1,51,5400000,21.7,5.1,39.2,NO,Spring,Synthetic
+EPK01092,2021,6,June,Punjab,Lahore,Lahore,Leishmaniasis,Vector-borne,51,0,49,11000000,34.8,9.6,38.0,NO,Summer,Synthetic
+EPK01349,2022,9,September,Balochistan,Kech,Turbat,Leishmaniasis,Vector-borne,13,0,12,1100000,28.5,6.9,35.5,NO,Monsoon,Synthetic
+EPK00988,2023,10,October,Balochistan,Kech,Turbat,Dengue,Vector-borne,54,0,53,1100000,26.5,3.8,41.5,NO,Autumn,Synthetic
+EPK01115,2023,6,June,Punjab,Rawalpindi,Rawalpindi,Cholera,Waterborne,191,3,177,5400000,35.2,7.5,22.2,NO,Summer,Synthetic
+EPK00454,2023,11,November,Sindh,Hyderabad,Hyderabad,Typhoid,Waterborne,296,0,286,2400000,21.6,2.1,43.0,NO,Autumn,Synthetic
+EPK00472,2022,12,December,Sindh,Karachi,Karachi,Malaria,Vector-borne,1558,3,1518,16000000,18.2,8.8,25.9,NO,Winter,Synthetic
+EPK00325,2021,3,March,Balochistan,Quetta,Quetta,Typhoid,Waterborne,744,0,721,2600000,19.7,3.6,27.2,NO,Spring,Synthetic
+EPK00428,2021,6,June,Khyber Pakhtunkhwa,Peshawar,Peshawar,Diarrhea,Waterborne,7078,7,6995,4300000,34.0,7.3,35.5,NO,Summer,Synthetic
+EPK01218,2023,4,April,Punjab,Lahore,Lahore,Leishmaniasis,Vector-borne,291,0,279,11000000,26.7,2.7,39.2,NO,Spring,Synthetic
+EPK00462,2021,11,November,Punjab,Rawalpindi,Rawalpindi,Typhoid,Waterborne,715,1,698,5400000,18.3,11.0,36.7,NO,Autumn,Synthetic
+EPK00307,2023,10,October,Sindh,Karachi,Karachi,Malaria,Vector-borne,3527,13,3444,16000000,26.9,3.8,26.6,NO,Autumn,Synthetic
+EPK01465,2021,3,March,Balochistan,Quetta,Quetta,Leishmaniasis,Vector-borne,31,0,31,2600000,19.7,3.6,27.2,NO,Spring,Synthetic
+EPK01117,2021,7,July,Khyber Pakhtunkhwa,Swat,Mingora,Hepatitis E,Waterborne,120,2,113,2700000,29.6,44.4,52.8,NO,Monsoon,Synthetic
+EPK00310,2023,6,June,Punjab,Lahore,Lahore,Hepatitis E,Waterborne,448,6,426,11000000,35.3,14.6,35.3,NO,Summer,Synthetic
+EPK00352,2021,2,February,Balochistan,Kech,Turbat,Cholera,Waterborne,0,0,0,1100000,14.0,2.1,39.3,No,Winter,Synthetic
+EPK00827,2023,11,November,Punjab,Lahore,Lahore,Hepatitis E,Waterborne,208,5,196,11000000,17.6,11.3,39.9,NO,Autumn,Synthetic
+EPK00142,2022,2,February,Balochistan,Quetta,Quetta,Malaria,Vector-borne,77,0,77,2600000,10.5,1.5,34.3,NO,Winter,Synthetic
+EPK00953,2023,9,September,Punjab,Lahore,Lahore,Malaria,Vector-borne,6861,19,6697,11000000,32.3,129.8,79.7,NO,Monsoon,Synthetic
+EPK00465,2021,6,June,Khyber Pakhtunkhwa,Swat,Mingora,Cholera,Waterborne,41,2,38,2700000,32.3,3.1,37.1,NO,Summer,Synthetic
+EPK00722,2021,8,August,Punjab,Lahore,Lahore,Dengue,Vector-borne,475,3,457,11000000,34.4,66.5,54.9,NO,Monsoon,Synthetic
+EPK00721,2023,4,April,Khyber Pakhtunkhwa,Swat,Mingora,Hepatitis E,Waterborne,59,0,57,2700000,25.8,8.3,46.6,NO,Spring,Synthetic
+EPK01151,2023,9,September,Sindh,Karachi,Karachi,Leishmaniasis,Vector-borne,105,0,48,16000000,34.8,3.4,50.6,YES,Monsoon,Synthetic
+EPK01007,2022,11,November,Sindh,Hyderabad,Hyderabad,Dengue,Vector-borne,122,1,118,2400000,22.4,2.2,29.0,NO,Autumn,Synthetic
+EPK01179,2022,11,November,Sindh,Hyderabad,Hyderabad,Diarrhea,Waterborne,1425,0,1414,2400000,22.4,2.2,29.0,NO,Autumn,Synthetic
+EPK00599,2023,6,June,Sindh,Karachi,Karachi,Hepatitis A,Waterborne,423,0,410,16000000,36.2,4.5,27.1,NO,Summer,Synthetic
+EPK00808,2023,1,January,Sindh,Karachi,Karachi,Leishmaniasis,Vector-borne,534,2,521,16000000,17.4,6.6,36.0,YES,Winter,Synthetic
+EPK00068,2022,1,January,Sindh,Hyderabad,Hyderabad,Cholera,Waterborne,12,0,11,2400000,14.7,3.1,30.7,NO,Winter,Synthetic
+EPK00900,2021,5,May,Sindh,Hyderabad,Hyderabad,Leishmaniasis,Vector-borne,29,0,29,2400000,33.1,6.8,37.7,NO,Summer,Synthetic
+EPK00298,2022,8,August,Balochistan,Quetta,Quetta,Hepatitis E,Waterborne,149,2,143,2600000,30.1,5.8,46.0,NO,Monsoon,Synthetic
+EPK01280,2021,6,June,Balochistan,Quetta,Quetta,Leishmaniasis,Vector-borne,30,0,28,2600000,35.8,1.4,26.6,NO,Summer,Synthetic
+EPK00272,2022,9,September,Sindh,Hyderabad,Hyderabad,Dengue,Vector-borne,258,1,247,2400000,33.6,94.6,67.9,NO,Monsoon,Synthetic
+EPK01085,2022,7,July,Sindh,Karachi,Karachi,Dengue,Vector-borne,610,5,591,16000000,35.5,8.3,55.8,YES,Monsoon,Synthetic
+EPK00052,2022,1,January,Sindh,Karachi,Karachi,Typhoid,Waterborne,1266,5,1230,16000000,15.3,15.4,42.3,NO,Winter,Synthetic
+EPK00427,2023,5,May,Punjab,Rawalpindi,Rawalpindi,Diarrhea,Waterborne,5446,7,5390,5400000,32.1,16.2,41.2,NO,Summer,Synthetic
+EPK00429,2021,9,September,Balochistan,Quetta,Quetta,Hepatitis E,Waterborne,207,2,196,2600000,28.1,27.1,39.4,NO,Monsoon,Synthetic
+EPK00241,2022,3,March,Balochistan,Quetta,Quetta,Hepatitis E,Waterborne,42,0,42,2600000,18.6,3.9,29.0,NO,Spring,Synthetic
+EPK00528,2021,7,July,Khyber Pakhtunkhwa,Swat,Mingora,Hepatitis A,Waterborne,96,0,95,2700000,29.6,44.4,52.8,NO,Monsoon,Synthetic
+EPK00417,2023,8,August,Sindh,Karachi,Karachi,Leishmaniasis,Vector-borne,128,0,124,16000000,36.9,16.3,45.9,NO,Monsoon,Synthetic
+EPK00702,2023,11,November,Sindh,Hyderabad,Hyderabad,Cholera,Waterborne,15,0,15,2400000,21.6,2.1,43.0,NO,Autumn,Synthetic
+EPK00675,2023,6,June,Punjab,Rawalpindi,Rawalpindi,Hepatitis E,Waterborne,244,4,102,5400000,35.2,7.5,22.2,NO,Summer,Synthetic
+EPK00907,2022,4,April,Balochistan,Kech,Turbat,Diarrhea,Waterborne,1287,4,1268,1100000,24.2,2.1,29.3,NO,Spring,Synthetic
+EPK01058,2023,11,November,Khyber Pakhtunkhwa,Peshawar,Peshawar,Dengue,Vector-borne,337,4,120,4300000,12.7,14.8,29.1,NO,Autumn,Synthetic
+EPK01287,2022,11,November,Balochistan,Quetta,Quetta,Dengue,Vector-borne,248,2,240,2600000,15.0,1.4,26.1,NO,Autumn,Synthetic
+EPK00050,2022,1,January,Balochistan,Kech,Turbat,Dengue,Vector-borne,13,0,12,1100000,7.7,12.9,34.9,NO,Winter,Synthetic
+EPK00071,2021,7,July,Khyber Pakhtunkhwa,Peshawar,Peshawar,Hepatitis E,Waterborne,774,10,102,4300000,31.2,75.7,63.1,YES,Monsoon,Synthetic
+EPK00498,2021,6,June,Khyber Pakhtunkhwa,Swat,Mingora,Diarrhea,Waterborne,2146,2,2124,2700000,32.3,3.1,37.1,NO,Summer,Synthetic
+EPK00414,2022,9,September,Balochistan,Quetta,Quetta,Dengue,Vector-borne,88,0,81,2600000,28.4,7.0,55.4,NO,Monsoon,Synthetic
+EPK00351,2022,6,June,Khyber Pakhtunkhwa,Swat,Mingora,Leishmaniasis,Vector-borne,13,0,13,2700000,28.6,4.0,22.1,NO,Summer,Synthetic
+EPK01281,2021,6,June,Punjab,Rawalpindi,Rawalpindi,Dengue,Vector-borne,67,0,63,5400000,31.9,8.3,29.5,NO,Summer,Synthetic
+EPK01301,2021,5,May,Balochistan,Kech,Turbat,Leishmaniasis,Vector-borne,8,0,8,1100000,28.3,1.4,33.0,NO,Summer,Synthetic
+EPK00821,2021,6,June,Balochistan,Kech,Turbat,Cholera,Waterborne,30,0,30,1100000,33.5,6.8,32.8,NO,Summer,Synthetic
+EPK00501,2022,7,July,Sindh,Hyderabad,Hyderabad,Dengue,Vector-borne,51,1,49,2400000,33.8,17.7,51.1,NO,Monsoon,Synthetic
+EPK00125,2022,11,November,Punjab,Rawalpindi,Rawalpindi,Hepatitis A,Waterborne,458,0,446,5400000,16.5,12.5,26.8,NO,Autumn,Synthetic
+EPK00773,2022,7,July,Khyber Pakhtunkhwa,Swat,Mingora,Diarrhea,Waterborne,5881,8,5815,2700000,25.8,67.7,66.6,YES,Monsoon,Synthetic
+EPK00757,2023,12,December,Khyber Pakhtunkhwa,Peshawar,Peshawar,Hepatitis A,Waterborne,128,0,127,4300000,7.6,8.3,34.7,NO,Winter,Synthetic
+EPK00366,2023,9,September,Sindh,Hyderabad,Hyderabad,Dengue,Vector-borne,129,0,126,2400000,33.4,11.4,59.9,NO,Monsoon,Synthetic
+EPK00931,2021,1,January,Khyber Pakhtunkhwa,Swat,Mingora,Hepatitis A,Waterborne,53,0,53,2700000,8.5,12.1,40.5,NO,Winter,Synthetic
+EPK01205,2021,1,January,Punjab,Rawalpindi,Rawalpindi,Typhoid,Waterborne,132,0,125,5400000,10.0,8.3,37.0,NO,Winter,Synthetic
+EPK00077,2023,9,September,Balochistan,Quetta,Quetta,Malaria,Vector-borne,443,2,437,2600000,28.1,2.0,50.0,NO,Monsoon,Synthetic
+EPK01049,2023,8,August,Balochistan,Quetta,Quetta,Typhoid,Waterborne,216,0,206,2600000,31.5,21.5,47.7,NO,Monsoon,Synthetic
+EPK01384,2021,12,December,Khyber Pakhtunkhwa,Swat,Mingora,Dengue,Vector-borne,237,1,229,2700000,10.2,17.2,41.3,NO,Winter,Synthetic
+EPK01178,2022,4,April,Balochistan,Quetta,Quetta,Dengue,Vector-borne,38,0,35,2600000,24.3,3.1,32.1,YES,Spring,Synthetic
+EPK00248,2021,9,September,Khyber Pakhtunkhwa,Swat,Mingora,Hepatitis A,Waterborne,165,0,163,2700000,26.0,120.4,61.3,NO,Monsoon,Synthetic
+EPK00491,2023,1,January,Sindh,Hyderabad,Hyderabad,Malaria,Vector-borne,93,1,89,2400000,13.0,4.9,41.8,NO,Winter,Synthetic
+EPK00276,2021,10,October,Punjab,Rawalpindi,Rawalpindi,Malaria,Vector-borne,1206,4,1176,5400000,25.4,3.5,35.0,NO,Autumn,Synthetic
+EPK01104,2023,2,February,Khyber Pakhtunkhwa,Peshawar,Peshawar,Leishmaniasis,Vector-borne,89,0,86,4300000,10.1,21.3,30.4,NO,Winter,Synthetic
+EPK00124,2023,4,April,Sindh,Karachi,Karachi,Hepatitis E,Waterborne,169,5,160,16000000,30.4,5.3,36.7,NO,Spring,Synthetic
+EPK00030,2023,5,May,Khyber Pakhtunkhwa,Peshawar,Peshawar,Malaria,Vector-borne,45,0,45,4300000,27.7,6.7,45.0,NO,Summer,Synthetic
+EPK00245,2021,1,January,Balochistan,Quetta,Quetta,Cholera,Waterborne,7,1,6,2600000,13.2,2.2,30.7,NO,Winter,Synthetic
+EPK01080,2021,8,August,Sindh,Karachi,Karachi,Hepatitis E,Waterborne,807,5,769,16000000,33.3,27.1,52.1,NO,Monsoon,Synthetic
+EPK00169,2021,5,May,Sindh,Karachi,Karachi,Leishmaniasis,Vector-borne,464,0,451,16000000,34.9,3.4,33.1,NO,Summer,Synthetic
+EPK00066,2022,9,September,Punjab,Rawalpindi,Rawalpindi,Typhoid,Waterborne,904,3,877,5400000,30.6,7.8,52.9,NO,Monsoon,Synthetic
+EPK00421,2021,11,November,Sindh,Hyderabad,Hyderabad,Hepatitis E,Waterborne,152,4,102,2400000,22.2,0.7,26.3,NO,Autumn,Synthetic
+EPK00572,2022,1,January,Sindh,Karachi,Karachi,Hepatitis A,Waterborne,402,0,395,16000000,15.3,15.4,42.3,NO,Winter,Synthetic
+EPK01047,2021,12,December,Sindh,Karachi,Karachi,Cholera,Waterborne,170,4,45,16000000,15.7,7.7,44.8,NO,Winter,Synthetic
+EPK01315,2023,10,October,Balochistan,Kech,Turbat,Leishmaniasis,Vector-borne,3,0,3,1100000,26.5,3.8,41.5,NO,Autumn,Synthetic
+EPK01282,2022,12,December,Khyber Pakhtunkhwa,Peshawar,Peshawar,Diarrhea,Waterborne,1410,1,1392,4300000,9.7,11.2,38.3,NO,Winter,Synthetic
+EPK01160,2022,3,March,Khyber Pakhtunkhwa,Swat,Mingora,Cholera,Waterborne,5,0,45,2700000,16.7,9.5,45.4,NO,Spring,Synthetic
+EPK01037,2021,10,October,Khyber Pakhtunkhwa,Peshawar,Peshawar,Diarrhea,Waterborne,2404,4,2375,4300000,23.3,14.9,52.7,NO,Autumn,Synthetic
+EPK00799,2022,4,April,Sindh,Hyderabad,Hyderabad,Typhoid,Waterborne,386,0,378,2400000,30.8,10.3,27.5,NO,Spring,Synthetic
+EPK00701,2023,5,May,Balochistan,Quetta,Quetta,Hepatitis E,Waterborne,66,0,64,2600000,25.8,0.2,31.8,NO,Summer,Synthetic
+EPK00487,2021,9,September,Sindh,Karachi,Karachi,Typhoid,Waterborne,4768,21,4591,16000000,34.1,127.1,67.3,NO,Monsoon,Synthetic
+EPK00813,2022,6,June,Sindh,Hyderabad,Hyderabad,Hepatitis E,Waterborne,139,2,133,2400000,37.2,4.2,40.8,NO,Summer,Synthetic
+EPK00495,2023,1,January,Khyber Pakhtunkhwa,Swat,Mingora,Typhoid,Waterborne,183,0,180,2700000,7.4,17.5,30.9,NO,Winter,Synthetic
+EPK00494,2023,5,May,Balochistan,Kech,Turbat,Hepatitis A,Waterborne,43,0,42,1100000,31.0,4.2,39.2,NO,Summer,Synthetic
+EPK00980,2022,10,October,Punjab,Rawalpindi,Rawalpindi,Hepatitis A,Waterborne,340,1,332,5400000,25.8,2.7,31.2,NO,Autumn,Synthetic
+EPK01125,2022,12,December,Sindh,Hyderabad,Hyderabad,Leishmaniasis,Vector-borne,42,0,42,2400000,14.7,6.6,35.6,NO,Winter,Synthetic
+EPK01038,2023,3,March,Sindh,Hyderabad,Hyderabad,Hepatitis E,Waterborne,35,0,35,2400000,22.7,3.8,30.2,NO,Spring,Synthetic
+EPK00619,2021,7,July,Khyber Pakhtunkhwa,Swat,Mingora,Dengue,Vector-borne,119,0,114,2700000,29.6,44.4,52.8,NO,Monsoon,Synthetic
+EPK00661,2023,9,September,Khyber Pakhtunkhwa,Peshawar,Peshawar,Malaria,Vector-borne,1056,1,1034,4300000,27.3,38.3,41.8,NO,Monsoon,Synthetic
+EPK00971,2023,7,July,Sindh,Karachi,Karachi,Cholera,Waterborne,538,6,500,16000000,34.0,26.7,51.1,NO,Monsoon,Synthetic
+EPK00045,2023,10,October,Khyber Pakhtunkhwa,Peshawar,Peshawar,Diarrhea,Waterborne,1882,1,1865,4300000,19.2,3.1,37.4,NO,Autumn,Synthetic
+EPK00060,2021,11,November,Khyber Pakhtunkhwa,Peshawar,Peshawar,Malaria,Vector-borne,523,1,513,4300000,14.0,14.0,39.7,NO,Autumn,Synthetic
+EPK00963,2021,8,August,Balochistan,Kech,Turbat,Typhoid,Waterborne,435,5,415,1100000,32.6,44.3,66.6,NO,Monsoon,Synthetic
+EPK01231,2022,12,December,Balochistan,Kech,Turbat,Leishmaniasis,Vector-borne,30,0,29,1100000,12.3,4.3,37.8,NO,Winter,Synthetic
+EPK00024,2022,11,November,Balochistan,Kech,Turbat,Hepatitis A,Waterborne,25,1,24,1100000,16.2,2.7,31.9,NO,Autumn,Synthetic
+EPK00611,2022,8,August,Sindh,Karachi,Karachi,Typhoid,Waterborne,7684,27,7429,16000000,25.8,55.3,62.6,YES,Monsoon,Synthetic
+EPK01317,2022,2,February,Punjab,Rawalpindi,Rawalpindi,Malaria,Vector-borne,195,0,271,5400000,15.5,12.1,43.4,NO,Winter,Synthetic
+EPK00333,2021,8,August,Khyber Pakhtunkhwa,Peshawar,Peshawar,Typhoid,Waterborne,1404,4,1362,4300000,28.6,62.9,58.5,NO,Monsoon,Synthetic
+EPK00922,2023,2,February,Punjab,Rawalpindi,Rawalpindi,Malaria,Vector-borne,94,0,92,5400000,15.5,12.9,39.0,NO,Winter,Synthetic
+EPK01351,2021,11,November,Balochistan,Quetta,Quetta,Hepatitis A,Waterborne,218,0,145,2600000,16.1,1.4,26.5,NO,Autumn,Synthetic
+EPK01311,2023,12,December,Sindh,Karachi,Karachi,Leishmaniasis,Vector-borne,480,0,463,16000000,15.7,4.0,40.2,NO,Winter,Synthetic
+EPK00889,2021,10,October,Balochistan,Quetta,Quetta,Hepatitis E,Waterborne,81,1,76,2600000,20.6,0.9,30.5,NO,Autumn,Synthetic
+EPK00807,2021,5,May,Khyber Pakhtunkhwa,Peshawar,Peshawar,Hepatitis E,Waterborne,68,1,63,4300000,29.4,19.7,37.5,NO,Summer,Synthetic
+EPK00998,2021,5,May,Khyber Pakhtunkhwa,Peshawar,Peshawar,Hepatitis A,Waterborne,265,0,259,4300000,25.8,19.7,37.5,NO,Summer,Synthetic
+EPK00116,2022,3,March,Sindh,Karachi,Karachi,Diarrhea,Waterborne,7069,9,6997,16000000,23.2,2.7,37.7,NO,Spring,Synthetic
+EPK01095,2022,7,July,Punjab,Rawalpindi,Rawalpindi,Diarrhea,Waterborne,8923,12,8834,5400000,33.0,42.3,46.2,NO,Monsoon,Synthetic
+EPK01114,2023,8,August,Balochistan,Quetta,Quetta,Diarrhea,Waterborne,1591,0,1573,2600000,31.5,21.5,47.7,NO,Monsoon,Synthetic
+EPK00440,2021,4,April,Sindh,Hyderabad,Hyderabad,Hepatitis A,Waterborne,134,0,127,2400000,28.5,8.3,48.9,NO,Spring,Synthetic
+EPK00711,2023,5,May,Punjab,Rawalpindi,Rawalpindi,Hepatitis A,Waterborne,221,1,212,5400000,32.1,16.2,41.2,NO,Summer,Synthetic
+EPK00238,2022,5,May,Sindh,Karachi,Karachi,Hepatitis A,Waterborne,1102,4,1078,16000000,32.8,9.9,38.5,NO,Summer,Synthetic
+EPK00221,2023,11,November,Punjab,Rawalpindi,Rawalpindi,Hepatitis E,Waterborne,207,2,196,5400000,18.7,5.5,33.9,NO,Autumn,Synthetic
+EPK01055,2022,3,March,Khyber Pakhtunkhwa,Swat,Mingora,Hepatitis A,Waterborne,48,0,48,2700000,16.7,9.5,45.4,NO,Spring,Synthetic
+EPK01173,2023,12,December,Balochistan,Quetta,Quetta,Hepatitis A,Waterborne,146,0,143,2600000,11.6,7.6,31.4,NO,Winter,Synthetic
+EPK00793,2022,7,July,Khyber Pakhtunkhwa,Swat,Mingora,Hepatitis E,Waterborne,705,4,675,2700000,29.7,67.7,66.6,YES,Monsoon,Synthetic
+EPK01256,2023,2,February,Sindh,Karachi,Karachi,Diarrhea,Waterborne,9997,12,9873,16000000,17.9,3.2,39.6,NO,Winter,Synthetic
+EPK00079,2023,3,March,Khyber Pakhtunkhwa,Swat,Mingora,Malaria,Vector-borne,48,0,48,2700000,20.2,9.2,38.0,NO,Spring,Synthetic
+EPK00768,2021,1,January,Balochistan,Quetta,Quetta,Dengue,Vector-borne,63,0,59,2600000,13.2,2.2,30.7,NO,Winter,Synthetic
+EPK01395,2021,2,February,Punjab,Rawalpindi,Rawalpindi,Dengue,Vector-borne,208,3,198,5400000,15.3,13.8,39.2,YES,Winter,Synthetic
+EPK00262,2021,1,January,Sindh,Karachi,Karachi,Typhoid,Waterborne,640,1,617,16000000,16.3,10.4,44.4,NO,Winter,Synthetic
+EPK00938,2023,1,January,Punjab,Rawalpindi,Rawalpindi,Typhoid,Waterborne,267,0,259,5400000,14.1,5.0,39.2,NO,Winter,Synthetic
+EPK00016,2022,3,March,Khyber Pakhtunkhwa,Peshawar,Peshawar,Diarrhea,Waterborne,1731,1,1714,4300000,25.8,9.5,37.0,NO,Spring,Synthetic
+EPK00846,2021,5,May,Balochistan,Quetta,Quetta,Malaria,Vector-borne,107,0,104,2600000,32.5,9.1,35.0,NO,Summer,Synthetic
+EPK01142,2023,5,May,Sindh,Hyderabad,Hyderabad,Dengue,Vector-borne,27,0,27,2400000,34.6,18.6,38.2,NO,Summer,Synthetic
+EPK00614,2022,3,March,Punjab,Lahore,Lahore,Leishmaniasis,Vector-borne,218,0,213,11000000,21.6,11.2,50.0,NO,Spring,Synthetic
+EPK01445,2021,5,May,Sindh,Hyderabad,Hyderabad,Cholera,Waterborne,35,0,35,2400000,33.1,8.3,37.7,NO,Summer,Synthetic
+EPK01393,2021,6,June,Khyber Pakhtunkhwa,Swat,Mingora,Hepatitis E,Waterborne,71,0,70,2700000,32.3,3.1,37.1,NO,Summer,Synthetic
+EPK00275,2021,6,June,Balochistan,Kech,Turbat,Leishmaniasis,Vector-borne,14,0,14,1100000,33.5,6.8,32.8,NO,Summer,Synthetic
+EPK00530,2023,9,September,Khyber Pakhtunkhwa,Peshawar,Peshawar,Hepatitis A,Waterborne,391,0,377,4300000,27.3,38.3,41.8,NO,Monsoon,Synthetic
+EPK00483,2021,11,November,Khyber Pakhtunkhwa,Peshawar,Peshawar,Cholera,Waterborne,52,1,45,4300000,14.0,14.0,39.7,NO,Autumn,Synthetic
+EPK00644,2021,8,August,Khyber Pakhtunkhwa,Peshawar,Peshawar,Hepatitis A,Waterborne,225,1,221,4300000,28.6,62.9,58.5,NO,Monsoon,Synthetic
+EPK00966,2022,5,May,Balochistan,Kech,Turbat,Hepatitis A,Waterborne,21,0,145,1100000,29.5,2.8,26.0,NO,Summer,Synthetic
+EPK00627,2023,8,August,Khyber Pakhtunkhwa,Swat,Mingora,Leishmaniasis,Vector-borne,28,0,27,2700000,28.1,95.0,79.2,NO,Monsoon,Synthetic
+EPK00185,2022,12,December,Balochistan,Kech,Turbat,Typhoid,Waterborne,66,0,65,1100000,12.3,4.3,37.8,Unknown,Winter,Synthetic
+EPK00204,2022,9,September,Balochistan,Quetta,Quetta,Hepatitis E,Waterborne,107,2,102,2600000,28.4,7.0,55.4,NO,Monsoon,Synthetic
+EPK00977,2021,7,July,Sindh,Karachi,Karachi,Dengue,Vector-borne,613,2,592,16000000,34.1,14.7,66.1,YES,Monsoon,Synthetic
+EPK01075,2021,1,January,Punjab,Lahore,Lahore,Malaria,Vector-borne,258,1,253,11000000,12.5,2.9,39.2,NO,Winter,Synthetic
+EPK01455,2021,1,January,Khyber Pakhtunkhwa,Swat,Mingora,Typhoid,Waterborne,431,0,415,2700000,8.5,12.1,40.5,NO,Winter,Synthetic
+EPK01380,2023,4,April,Balochistan,Quetta,Quetta,Leishmaniasis,Vector-borne,56,0,56,2600000,26.7,4.7,39.3,NO,Spring,Synthetic
+EPK00932,2022,10,October,Punjab,Lahore,Lahore,Leishmaniasis,Vector-borne,43,0,43,11000000,25.0,6.8,20.7,NO,Autumn,Synthetic
+EPK00482,2022,9,September,Khyber Pakhtunkhwa,Peshawar,Peshawar,Diarrhea,Waterborne,23018,25,22761,4300000,26.5,64.8,57.7,YES,Monsoon,Synthetic
+EPK00345,2022,3,March,Khyber Pakhtunkhwa,Peshawar,Peshawar,Typhoid,Waterborne,1441,2,1391,4300000,18.8,9.5,37.0,NO,Spring,Synthetic
+EPK00232,2023,9,September,Khyber Pakhtunkhwa,Peshawar,Peshawar,Diarrhea,Waterborne,8723,6,8636,4300000,27.3,38.3,41.8,NO,Monsoon,Synthetic
+EPK01340,2022,11,November,Punjab,Lahore,Lahore,Dengue,Vector-borne,1298,10,1234,11000000,25.8,5.4,36.1,NO,Autumn,Synthetic
+EPK00986,2022,1,January,Khyber Pakhtunkhwa,Peshawar,Peshawar,Malaria,Vector-borne,80,1,79,4300000,9.9,8.3,40.5,NO,Winter,Synthetic
+EPK00589,2023,10,October,Sindh,Hyderabad,Hyderabad,Leishmaniasis,Vector-borne,24,0,24,2400000,29.5,7.5,36.1,NO,Autumn,Synthetic
+EPK00044,2022,8,August,Punjab,Lahore,Lahore,Malaria,Vector-borne,1979,7,1941,11000000,31.4,22.8,48.9,NO,Monsoon,Synthetic
+EPK00423,2021,7,July,Khyber Pakhtunkhwa,Swat,Mingora,Malaria,Vector-borne,235,0,233,2700000,29.6,44.4,52.8,NO,Monsoon,Synthetic
+EPK00608,2021,2,February,Sindh,Karachi,Karachi,Hepatitis A,Waterborne,178,0,175,16000000,18.4,9.4,35.4,NO,Winter,Synthetic
+EPK00869,2021,3,March,Sindh,Karachi,Karachi,Leishmaniasis,Vector-borne,621,0,595,16000000,25.0,5.6,35.9,NO,Spring,Synthetic
+EPK01206,2022,11,November,Balochistan,Quetta,Quetta,Hepatitis A,Waterborne,157,0,153,2600000,15.0,1.4,26.1,NO,Autumn,Synthetic
+EPK00102,2022,9,September,Sindh,Karachi,Karachi,Hepatitis A,Waterborne,4196,6,4090,16000000,25.8,41.2,48.8,YES,Monsoon,Synthetic
+EPK00108,2022,10,October,Balochistan,Kech,Turbat,Hepatitis E,Waterborne,25,0,25,1100000,20.8,2.9,31.6,NO,Autumn,Synthetic
+EPK01074,2021,6,June,Punjab,Rawalpindi,Rawalpindi,Diarrhea,Waterborne,2638,5,2594,5400000,31.9,7.2,29.5,NO,Summer,Synthetic
+EPK01059,2022,9,September,Punjab,Rawalpindi,Rawalpindi,Dengue,Vector-borne,364,0,355,5400000,25.8,7.8,52.9,NO,Monsoon,Synthetic
+EPK00584,2021,10,October,Khyber Pakhtunkhwa,Swat,Mingora,Typhoid,Waterborne,315,1,578,2700000,19.0,23.3,41.5,NO,Autumn,Synthetic
+EPK00911,2021,4,April,Punjab,Lahore,Lahore,Leishmaniasis,Vector-borne,272,1,262,11000000,25.5,8.3,45.3,NO,Spring,Synthetic
+EPK01266,2022,9,September,Khyber Pakhtunkhwa,Peshawar,Peshawar,Malaria,Vector-borne,3670,14,3578,4300000,26.5,64.8,57.7,YES,Monsoon,Synthetic
+EPK00746,2023,11,November,Khyber Pakhtunkhwa,Swat,Mingora,Diarrhea,Waterborne,1894,1,1863,2700000,15.5,12.3,39.2,NO,Autumn,Synthetic
+EPK00987,2023,10,October,Sindh,Karachi,Karachi,Diarrhea,Waterborne,12282,13,12127,16000000,26.9,3.8,26.6,NO,Autumn,Synthetic
+EPK01176,2022,5,May,Sindh,Hyderabad,Hyderabad,Hepatitis E,Waterborne,112,2,106,2400000,34.8,9.3,29.7,NO,Summer,Synthetic
+EPK00129,2022,3,March,Khyber Pakhtunkhwa,Swat,Mingora,Diarrhea,Waterborne,1093,2,1080,2700000,16.7,9.5,45.4,NO,Spring,Synthetic
+EPK00706,2022,5,May,Khyber Pakhtunkhwa,Peshawar,Peshawar,Dengue,Vector-borne,45,0,120,4300000,29.2,6.0,35.5,NO,Summer,Synthetic
+EPK00278,2022,6,June,Khyber Pakhtunkhwa,Peshawar,Peshawar,Diarrhea,Waterborne,5074,4,5031,4300000,31.3,5.8,39.2,NO,Summer,Synthetic
+EPK01440,2023,2,February,Khyber Pakhtunkhwa,Peshawar,Peshawar,Dengue,Vector-borne,40,2,38,4300000,10.1,21.3,30.4,NO,Winter,Synthetic
+EPK01171,2022,1,January,Balochistan,Kech,Turbat,Cholera,Waterborne,6,0,6,1100000,7.7,12.9,34.9,NO,Winter,Synthetic
+EPK01210,2022,11,November,Khyber Pakhtunkhwa,Swat,Mingora,Diarrhea,Waterborne,1019,2,1009,2700000,14.2,5.9,34.6,NO,Autumn,Synthetic
+EPK01033,2023,4,April,Punjab,Rawalpindi,Rawalpindi,Cholera,Waterborne,43,1,41,5400000,27.3,18.1,36.0,NO,Spring,Synthetic
+EPK00775,2022,11,November,Punjab,Lahore,Lahore,Hepatitis E,Waterborne,266,2,254,11000000,16.0,5.4,39.2,NO,Autumn,Synthetic
+EPK01261,2021,7,July,Sindh,Karachi,Karachi,Diarrhea,Waterborne,30709,28,3042,16000000,34.1,14.7,66.1,YES,Monsoon,Synthetic
+EPK00033,2023,8,August,Khyber Pakhtunkhwa,Peshawar,Peshawar,Leishmaniasis,Vector-borne,57,0,54,4300000,30.5,148.2,83.9,NO,Monsoon,Synthetic
+EPK01484,2023,5,May,Khyber Pakhtunkhwa,Swat,Mingora,Cholera,Waterborne,34,0,29,2700000,30.9,8.7,36.6,NO,Summer,Synthetic
+EPK00597,2022,4,April,Punjab,Lahore,Lahore,Typhoid,Waterborne,1664,7,1617,11000000,27.4,9.0,27.3,NO,Spring,Synthetic
+EPK00848,2022,5,May,Sindh,Hyderabad,Hyderabad,Malaria,Vector-borne,185,1,179,2400000,34.8,9.3,29.7,NO,Summer,Synthetic
+EPK01461,2022,12,December,Punjab,Lahore,Lahore,Hepatitis A,Waterborne,605,1,587,11000000,12.7,2.3,29.1,NO,Winter,Synthetic
+EPK01410,2021,6,June,Sindh,Karachi,Karachi,Cholera,Waterborne,453,18,413,16000000,25.8,11.3,38.0,NO,Summer,Synthetic
+EPK01369,2022,1,January,Khyber Pakhtunkhwa,Swat,Mingora,Hepatitis A,Waterborne,88,0,85,2700000,9.7,6.4,25.6,YES,Winter,Synthetic
+EPK01005,2021,9,September,Balochistan,Kech,Turbat,Leishmaniasis,Vector-borne,2,0,2,1100000,28.9,4.1,48.2,NO,Monsoon,Synthetic
+EPK00340,2023,7,July,Balochistan,Kech,Turbat,Cholera,Waterborne,51,0,48,1100000,31.8,33.5,56.7,NO,Monsoon,Synthetic
+EPK01320,2022,3,March,Balochistan,Quetta,Quetta,Typhoid,Waterborne,289,1,283,2600000,18.6,3.9,29.0,Unknown,Spring,Synthetic
+EPK01429,2021,11,November,Punjab,Lahore,Lahore,Hepatitis E,Waterborne,119,0,116,11000000,17.3,10.5,38.5,NO,Autumn,Synthetic
+EPK01011,2022,3,March,Sindh,Hyderabad,Hyderabad,Diarrhea,Waterborne,1444,1,1421,2400000,22.9,11.2,36.8,NO,Spring,Synthetic
+EPK00164,2023,2,February,Punjab,Lahore,Lahore,Diarrhea,Waterborne,3692,6,3647,11000000,16.3,19.8,47.8,NO,Winter,Synthetic
+EPK00899,2022,6,June,Punjab,Rawalpindi,Rawalpindi,Hepatitis E,Waterborne,139,0,131,5400000,35.5,31.6,45.2,NO,Summer,Synthetic
+EPK00290,2022,8,August,Sindh,Hyderabad,Hyderabad,Leishmaniasis,Vector-borne,24,0,24,2400000,36.0,51.5,58.4,YES,Monsoon,Synthetic
+EPK00412,2022,6,June,Sindh,Hyderabad,Hyderabad,Diarrhea,Waterborne,2980,5,2950,2400000,37.2,4.2,40.8,NO,Summer,Synthetic
+EPK01296,2023,5,May,Khyber Pakhtunkhwa,Swat,Mingora,Hepatitis A,Waterborne,156,0,154,2700000,30.9,8.7,36.6,NO,Summer,Synthetic
+EPK00975,2021,5,May,Balochistan,Quetta,Quetta,Leishmaniasis,Vector-borne,42,0,42,2600000,32.5,9.1,35.0,NO,Summer,Synthetic
+EPK00990,2023,10,October,Punjab,Rawalpindi,Rawalpindi,Hepatitis E,Waterborne,368,1,348,5400000,27.8,6.4,27.7,NO,Autumn,Synthetic
+EPK00430,2022,2,February,Balochistan,Kech,Turbat,Hepatitis E,Waterborne,6,0,6,1100000,12.8,3.5,40.1,NO,Winter,Synthetic
+EPK01198,2023,6,June,Khyber Pakhtunkhwa,Swat,Mingora,Leishmaniasis,Vector-borne,23,0,23,2700000,29.6,4.3,38.3,NO,Summer,Synthetic
+EPK00317,2021,5,May,Khyber Pakhtunkhwa,Swat,Mingora,Typhoid,Waterborne,716,1,690,2700000,29.6,22.5,33.3,NO,Summer,Synthetic
+EPK00193,2022,7,July,Sindh,Hyderabad,Hyderabad,Cholera,Waterborne,79,3,75,2400000,33.8,17.7,51.1,Unknown,Monsoon,Synthetic
+EPK00683,2021,1,January,Sindh,Hyderabad,Hyderabad,Malaria,Vector-borne,142,2,138,2400000,13.7,7.9,42.2,NO,Winter,Synthetic
+EPK00527,2023,7,July,Khyber Pakhtunkhwa,Swat,Mingora,Hepatitis A,Waterborne,175,0,172,2700000,27.9,8.3,39.9,NO,Monsoon,Synthetic
+EPK01066,2022,7,July,Khyber Pakhtunkhwa,Swat,Mingora,Malaria,Vector-borne,744,2,722,2700000,29.7,67.7,66.6,YES,Monsoon,Synthetic
+EPK00064,2023,7,July,Balochistan,Quetta,Quetta,Hepatitis E,Waterborne,130,2,120,2600000,30.9,47.4,61.5,YES,Monsoon,Synthetic
+EPK00694,2022,4,April,Khyber Pakhtunkhwa,Swat,Mingora,Diarrhea,Waterborne,2048,1,3042,2700000,22.1,13.7,34.7,NO,Spring,Synthetic
+EPK00240,2023,9,September,Balochistan,Kech,Turbat,Leishmaniasis,Vector-borne,3,0,3,1100000,24.3,8.2,30.4,NO,Monsoon,Synthetic
+EPK00909,2021,8,August,Sindh,Karachi,Karachi,Diarrhea,Waterborne,18367,20,18170,16000000,25.8,27.1,52.1,NO,Monsoon,Synthetic
+EPK00507,2023,1,January,Khyber Pakhtunkhwa,Peshawar,Peshawar,Leishmaniasis,Vector-borne,49,0,48,4300000,8.6,7.6,40.6,NO,Winter,Synthetic
+EPK00260,2021,5,May,Khyber Pakhtunkhwa,Swat,Mingora,Leishmaniasis,Vector-borne,17,0,16,2700000,29.6,22.5,33.3,No,Summer,Synthetic
+EPK00529,2021,2,February,Khyber Pakhtunkhwa,Swat,Mingora,Diarrhea,Waterborne,1190,0,1182,2700000,13.2,6.2,41.7,NO,Winter,Synthetic
+EPK00479,2021,2,February,Balochistan,Quetta,Quetta,Malaria,Vector-borne,66,0,65,2600000,11.1,1.1,38.2,NO,Winter,Synthetic
+EPK01098,2022,6,June,Punjab,Rawalpindi,Rawalpindi,Malaria,Vector-borne,240,0,236,5400000,35.5,31.6,45.2,NO,Summer,Synthetic
+EPK00199,2022,12,December,Sindh,Hyderabad,Hyderabad,Hepatitis A,Waterborne,55,0,52,2400000,14.7,6.6,35.6,NO,Winter,Synthetic
+EPK00715,2021,5,May,Khyber Pakhtunkhwa,Swat,Mingora,Hepatitis E,Waterborne,88,1,102,2700000,29.6,22.5,33.3,NO,Summer,Synthetic
+EPK00868,2021,10,October,Khyber Pakhtunkhwa,Swat,Mingora,Hepatitis A,Waterborne,145,0,143,2700000,19.0,23.3,41.5,NO,Autumn,Synthetic
+EPK00778,2022,2,February,Sindh,Karachi,Karachi,Diarrhea,Waterborne,5135,6,5085,16000000,16.5,2.7,34.5,NO,Winter,Synthetic
+EPK01014,2022,3,March,Punjab,Rawalpindi,Rawalpindi,Diarrhea,Waterborne,4403,2,4358,5400000,20.5,3.9,28.5,NO,Spring,Synthetic
+EPK00219,2021,11,November,Punjab,Rawalpindi,Rawalpindi,Diarrhea,Waterborne,2769,2,2732,5400000,18.3,11.0,36.7,NO,Autumn,Synthetic
+EPK00810,2022,9,September,Punjab,Lahore,Lahore,Hepatitis A,Waterborne,552,1,544,11000000,28.4,44.4,48.6,NO,Monsoon,Synthetic
+EPK00031,2021,7,July,Sindh,Karachi,Karachi,Typhoid,Waterborne,8726,41,8427,16000000,34.1,14.7,66.1,YES,Monsoon,Synthetic
+EPK00057,2023,12,December,Sindh,Hyderabad,Hyderabad,Hepatitis A,Waterborne,107,1,105,2400000,17.0,6.0,34.0,NO,Winter,Synthetic
+EPK01221,2023,4,April,Sindh,Hyderabad,Hyderabad,Hepatitis A,Waterborne,64,0,63,2400000,29.4,1.6,39.3,NO,Spring,Synthetic
+EPK00890,2021,6,June,Punjab,Rawalpindi,Rawalpindi,Malaria,Vector-borne,270,0,269,5400000,31.9,7.2,29.5,NO,Summer,Synthetic
+EPK01404,2023,1,January,Khyber Pakhtunkhwa,Swat,Mingora,Cholera,Waterborne,13,0,13,2700000,7.4,17.5,30.9,NO,Winter,Synthetic
+EPK00615,2022,5,May,Sindh,Hyderabad,Hyderabad,Dengue,Vector-borne,27,0,26,2400000,34.8,9.3,29.7,NO,Summer,Synthetic
+EPK00426,2021,2,February,Punjab,Lahore,Lahore,Diarrhea,Waterborne,3729,3,3684,11000000,16.1,11.1,39.2,NO,Winter,Synthetic
+EPK00480,2021,4,April,Sindh,Hyderabad,Hyderabad,Hepatitis E,Waterborne,27,0,26,2400000,28.5,7.6,48.9,NO,Spring,Synthetic
+EPK01274,2023,10,October,Khyber Pakhtunkhwa,Swat,Mingora,Leishmaniasis,Vector-borne,26,0,26,2700000,24.8,11.6,54.2,NO,Autumn,Synthetic
+EPK00859,2022,3,March,Balochistan,Quetta,Quetta,Cholera,Waterborne,7,0,7,2600000,18.6,3.9,29.0,NO,Spring,Synthetic
+EPK00968,2022,10,October,Khyber Pakhtunkhwa,Peshawar,Peshawar,Hepatitis A,Waterborne,295,0,288,4300000,26.8,15.0,44.6,NO,Autumn,Synthetic
+EPK01247,2022,1,January,Balochistan,Quetta,Quetta,Hepatitis E,Waterborne,23,1,22,2600000,7.0,0.7,40.5,NO,Winter,Synthetic
+EPK01226,2021,9,September,Punjab,Lahore,Lahore,Hepatitis E,Waterborne,787,8,764,11000000,31.2,39.4,50.7,NO,Monsoon,Synthetic
+EPK01041,2023,6,June,Khyber Pakhtunkhwa,Peshawar,Peshawar,Diarrhea,Waterborne,2819,1,2789,4300000,30.3,1.1,29.3,NO,Summer,Synthetic
+EPK00629,2021,6,June,Balochistan,Kech,Turbat,Hepatitis E,Waterborne,38,1,35,1100000,33.5,6.8,32.8,NO,Summer,Synthetic
+EPK01406,2021,1,January,Punjab,Lahore,Lahore,Leishmaniasis,Vector-borne,257,1,247,11000000,12.5,2.9,41.4,NO,Winter,Synthetic
+EPK01232,2023,4,April,Balochistan,Kech,Turbat,Malaria,Vector-borne,15,0,15,1100000,26.1,0.8,43.0,NO,Spring,Synthetic
+EPK00100,2023,1,January,Balochistan,Kech,Turbat,Cholera,Waterborne,5,0,5,1100000,10.9,0.8,33.4,NO,Winter,Synthetic
+EPK01288,2021,6,June,Punjab,Rawalpindi,Rawalpindi,Cholera,Waterborne,37,0,35,5400000,31.9,7.2,29.5,NO,Summer,Synthetic
+EPK00630,2023,1,January,Punjab,Lahore,Lahore,Diarrhea,Waterborne,4380,7,4335,11000000,12.5,10.4,30.6,NO,Winter,Synthetic
+EPK01337,2022,11,November,Balochistan,Kech,Turbat,Leishmaniasis,Vector-borne,4,0,48,1100000,16.2,2.7,31.9,NO,Autumn,Synthetic
+EPK00708,2021,9,September,Balochistan,Quetta,Quetta,Leishmaniasis,Vector-borne,1,0,1,2600000,28.1,27.1,39.4,NO,Monsoon,Synthetic
+EPK00939,2022,9,September,Punjab,Rawalpindi,Rawalpindi,Hepatitis E,Waterborne,97,1,93,5400000,30.6,7.8,52.9,NO,Monsoon,Synthetic
+EPK01161,2023,9,September,Sindh,Hyderabad,Hyderabad,Hepatitis E,Waterborne,18,0,18,2400000,33.4,11.4,59.9,NO,Monsoon,Synthetic
+EPK01034,2022,11,November,Sindh,Karachi,Karachi,Dengue,Vector-borne,672,4,651,16000000,21.0,5.0,36.1,NO,Autumn,Synthetic
+EPK01383,2021,6,June,Khyber Pakhtunkhwa,Swat,Mingora,Typhoid,Waterborne,374,2,359,2700000,32.3,3.1,37.1,NO,Summer,Synthetic
+EPK01361,2022,7,July,Sindh,Karachi,Karachi,Diarrhea,Waterborne,33839,31,33480,16000000,35.5,16.0,39.2,YES,Monsoon,Synthetic
+EPK00635,2022,10,October,Khyber Pakhtunkhwa,Peshawar,Peshawar,Leishmaniasis,Vector-borne,40,0,38,4300000,25.8,15.0,39.2,NO,Autumn,Synthetic
+EPK00431,2023,10,October,Punjab,Lahore,Lahore,Cholera,Waterborne,172,2,163,11000000,23.2,13.2,40.7,NO,Autumn,Synthetic
+EPK00434,2023,1,January,Sindh,Hyderabad,Hyderabad,Hepatitis A,Waterborne,135,0,134,2400000,13.0,4.9,41.8,NO,Winter,Synthetic
+EPK01182,2021,2,February,Balochistan,Kech,Turbat,Malaria,Vector-borne,21,0,19,1100000,14.0,2.1,39.3,NO,Winter,Synthetic
+EPK00979,2023,1,January,Balochistan,Kech,Turbat,Leishmaniasis,Vector-borne,7,0,7,1100000,10.9,0.8,33.4,NO,Winter,Synthetic
+EPK01175,2022,1,January,Punjab,Rawalpindi,Rawalpindi,Typhoid,Waterborne,249,0,241,5400000,11.5,15.5,38.9,NO,Winter,Synthetic
+EPK00844,2023,3,March,Khyber Pakhtunkhwa,Peshawar,Peshawar,Hepatitis A,Waterborne,96,0,95,4300000,16.1,7.0,51.4,NO,Spring,Synthetic
+EPK00237,2023,3,March,Sindh,Hyderabad,Hyderabad,Malaria,Vector-borne,27,0,271,2400000,22.7,3.8,30.2,NO,Spring,Synthetic
+EPK00603,2023,1,January,Punjab,Rawalpindi,Rawalpindi,Malaria,Vector-borne,90,0,89,5400000,14.1,5.0,36.2,NO,Winter,Synthetic
+EPK00974,2022,8,August,Punjab,Rawalpindi,Rawalpindi,Hepatitis E,Waterborne,245,3,229,5400000,35.1,155.9,39.2,NO,Monsoon,Synthetic
+EPK01458,2021,1,January,Balochistan,Quetta,Quetta,Hepatitis E,Waterborne,35,0,33,2600000,13.2,2.2,30.7,Unknown,Winter,Synthetic
+EPK00271,2023,7,July,Punjab,Rawalpindi,Rawalpindi,Malaria,Vector-borne,2811,6,2744,5400000,35.9,15.9,57.9,YES,Monsoon,Synthetic
+EPK01479,2022,9,September,Balochistan,Quetta,Quetta,Hepatitis A,Waterborne,375,1,370,2600000,28.4,7.0,39.2,NO,Monsoon,Synthetic
+EPK00209,2023,9,September,Punjab,Lahore,Lahore,Typhoid,Waterborne,2873,12,2775,11000000,32.3,8.3,79.7,NO,Monsoon,Synthetic
+EPK00372,2022,8,August,Sindh,Hyderabad,Hyderabad,Hepatitis E,Waterborne,115,0,111,2400000,36.0,51.5,58.4,YES,Monsoon,Synthetic
+EPK00433,2022,5,May,Balochistan,Kech,Turbat,Dengue,Vector-borne,10,0,10,1100000,29.5,2.8,26.0,NO,Summer,Synthetic
+EPK00359,2021,5,May,Sindh,Karachi,Karachi,Hepatitis A,Waterborne,905,3,886,16000000,34.9,3.4,33.1,NO,Summer,Synthetic
+EPK00059,2022,5,May,Balochistan,Kech,Turbat,Cholera,Waterborne,10,0,10,1100000,29.5,2.8,26.0,NO,Summer,Synthetic
+EPK00745,2022,4,April,Balochistan,Kech,Turbat,Typhoid,Waterborne,207,0,578,1100000,24.2,2.1,29.3,NO,Spring,Synthetic
+EPK00355,2022,6,June,Punjab,Lahore,Lahore,Malaria,Vector-borne,868,2,853,11000000,34.2,9.2,29.4,NO,Summer,Synthetic
+EPK00904,2023,10,October,Punjab,Lahore,Lahore,Leishmaniasis,Vector-borne,82,0,81,11000000,23.2,13.2,40.7,NO,Autumn,Synthetic
+EPK00737,2021,6,June,Punjab,Rawalpindi,Rawalpindi,Hepatitis A,Waterborne,114,0,111,5400000,31.9,7.2,29.5,NO,Summer,Synthetic
+EPK01201,2021,12,December,Punjab,Lahore,Lahore,Leishmaniasis,Vector-borne,291,0,282,11000000,11.4,10.6,26.7,NO,Winter,Synthetic
+EPK00728,2021,2,February,Balochistan,Kech,Turbat,Hepatitis A,Waterborne,34,0,33,1100000,14.0,2.1,39.3,NO,Winter,Synthetic
+EPK01220,2023,3,March,Punjab,Lahore,Lahore,Diarrhea,Waterborne,6730,6,6663,11000000,22.8,8.7,40.1,NO,Spring,Synthetic
+EPK00368,2022,5,May,Sindh,Hyderabad,Hyderabad,Typhoid,Waterborne,792,4,771,2400000,34.8,9.3,29.7,NO,Summer,Synthetic
+EPK01156,2023,5,May,Sindh,Hyderabad,Hyderabad,Diarrhea,Waterborne,2271,3,2251,2400000,34.6,18.6,38.2,NO,Summer,Synthetic
+EPK01102,2023,10,October,Balochistan,Quetta,Quetta,Hepatitis E,Waterborne,63,0,59,2600000,21.8,4.1,32.9,NO,Autumn,Synthetic
+EPK01164,2022,8,August,Balochistan,Kech,Turbat,Malaria,Vector-borne,440,2,431,1100000,31.3,20.2,50.3,YES,Monsoon,Synthetic
+EPK01246,2023,9,September,Khyber Pakhtunkhwa,Swat,Mingora,Hepatitis E,Waterborne,63,0,61,2700000,28.3,11.5,39.2,NO,Monsoon,Synthetic
+EPK00713,2023,2,February,Balochistan,Kech,Turbat,Diarrhea,Waterborne,306,0,305,1100000,12.5,0.3,35.0,NO,Winter,Synthetic
+EPK00234,2023,10,October,Khyber Pakhtunkhwa,Peshawar,Peshawar,Malaria,Vector-borne,601,0,588,4300000,19.2,3.1,37.4,NO,Autumn,Synthetic
+EPK00840,2023,3,March,Punjab,Rawalpindi,Rawalpindi,Dengue,Vector-borne,15,0,15,5400000,21.0,14.8,43.5,NO,Spring,Synthetic
+EPK00197,2021,12,December,Sindh,Karachi,Karachi,Leishmaniasis,Vector-borne,194,0,191,16000000,15.7,7.7,44.8,NO,Winter,Synthetic
+EPK01272,2022,12,December,Punjab,Rawalpindi,Rawalpindi,Hepatitis A,Waterborne,61,0,59,5400000,13.6,11.2,43.7,NO,Winter,Synthetic
+EPK00082,2021,4,April,Punjab,Lahore,Lahore,Hepatitis E,Waterborne,273,4,257,11000000,25.5,8.6,39.2,NO,Spring,Synthetic
+EPK01417,2021,4,April,Sindh,Karachi,Karachi,Dengue,Vector-borne,295,5,283,16000000,29.4,1.6,34.1,NO,Spring,Synthetic
+EPK00354,2023,7,July,Sindh,Hyderabad,Hyderabad,Hepatitis A,Waterborne,70,0,69,2400000,35.0,21.7,64.1,NO,Monsoon,Synthetic
+EPK01166,2021,11,November,Sindh,Karachi,Karachi,Hepatitis E,Waterborne,927,11,889,16000000,22.2,4.3,39.2,YES,Autumn,Synthetic
+EPK00112,2023,6,June,Khyber Pakhtunkhwa,Peshawar,Peshawar,Hepatitis E,Waterborne,137,2,130,4300000,30.3,1.1,29.3,No,Summer,Synthetic
+EPK01289,2023,8,August,Punjab,Lahore,Lahore,Hepatitis E,Waterborne,465,5,438,11000000,31.2,17.9,50.0,NO,Monsoon,Synthetic
+EPK01324,2021,11,November,Punjab,Lahore,Lahore,Dengue,Vector-borne,340,2,329,11000000,17.3,10.5,38.5,NO,Autumn,Synthetic
+EPK00995,2022,5,May,Punjab,Rawalpindi,Rawalpindi,Dengue,Vector-borne,45,0,44,5400000,31.6,6.4,40.1,NO,Summer,Synthetic
+EPK00383,2022,7,July,Balochistan,Quetta,Quetta,Leishmaniasis,Vector-borne,37,0,37,2600000,28.6,1.5,52.5,YES,Monsoon,Synthetic
+EPK01278,2023,3,March,Khyber Pakhtunkhwa,Swat,Mingora,Leishmaniasis,Vector-borne,58,0,55,2700000,20.2,9.2,38.0,NO,Spring,Synthetic
+EPK00662,2022,11,November,Khyber Pakhtunkhwa,Peshawar,Peshawar,Malaria,Vector-borne,571,1,558,4300000,16.9,5.8,26.2,NO,Autumn,Synthetic
+EPK00600,2022,2,February,Punjab,Lahore,Lahore,Typhoid,Waterborne,1057,4,1021,11000000,12.7,5.9,39.2,NO,Winter,Synthetic
+EPK00765,2022,3,March,Sindh,Hyderabad,Hyderabad,Hepatitis A,Waterborne,36,1,34,2400000,22.9,11.2,36.8,NO,Spring,Synthetic
+EPK00544,2023,5,May,Balochistan,Quetta,Quetta,Malaria,Vector-borne,68,1,65,2600000,32.6,8.3,31.8,NO,Summer,Synthetic
+EPK00424,2023,11,November,Balochistan,Quetta,Quetta,Malaria,Vector-borne,276,3,269,2600000,17.8,2.6,39.2,NO,Autumn,Synthetic
+EPK01121,2021,12,December,Sindh,Karachi,Karachi,Typhoid,Waterborne,1330,9,1270,16000000,15.7,7.7,44.8,NO,Winter,Synthetic
+EPK01294,2021,5,May,Punjab,Lahore,Lahore,Hepatitis E,Waterborne,102,1,97,11000000,30.2,3.2,48.6,NO,Summer,Synthetic
+EPK00395,2021,6,June,Punjab,Lahore,Lahore,Hepatitis E,Waterborne,477,4,455,11000000,34.8,9.6,38.0,NO,Summer,Synthetic
+EPK01500,2023,12,December,Balochistan,Quetta,Quetta,Dengue,Vector-borne,55,1,54,2600000,11.6,7.6,31.4,NO,Winter,Synthetic
+EPK01036,2022,5,May,Khyber Pakhtunkhwa,Peshawar,Peshawar,Diarrhea,Waterborne,5369,9,5315,4300000,29.2,6.0,35.5,NO,Summer,Synthetic
+EPK00673,2021,12,December,Balochistan,Quetta,Quetta,Hepatitis E,Waterborne,49,0,48,2600000,11.5,1.5,22.9,NO,Winter,Synthetic
+EPK01244,2023,10,October,Sindh,Karachi,Karachi,Dengue,Vector-borne,2229,19,2148,16000000,26.9,3.8,26.6,NO,Autumn,Synthetic
+EPK01286,2022,1,January,Punjab,Rawalpindi,Rawalpindi,Cholera,Waterborne,11,1,45,5400000,11.5,15.5,38.9,NO,Winter,Synthetic
+EPK01162,2021,5,May,Balochistan,Kech,Turbat,Cholera,Waterborne,14,0,13,1100000,28.3,1.4,33.0,NO,Summer,Synthetic
+EPK01088,2022,11,November,Sindh,Hyderabad,Hyderabad,Hepatitis E,Waterborne,140,2,131,2400000,22.4,2.2,29.0,NO,Autumn,Synthetic
+EPK00637,2023,12,December,Khyber Pakhtunkhwa,Swat,Mingora,Hepatitis E,Waterborne,56,1,51,2700000,11.5,16.1,37.7,NO,Winter,Synthetic
+EPK00552,2023,6,June,Balochistan,Kech,Turbat,Dengue,Vector-borne,13,0,13,1100000,30.9,2.3,39.3,NO,Summer,Synthetic
+EPK01183,2022,2,February,Balochistan,Quetta,Quetta,Leishmaniasis,Vector-borne,45,0,41,2600000,10.5,1.5,34.3,NO,Winter,Synthetic
+EPK01068,2021,2,February,Sindh,Karachi,Karachi,Diarrhea,Waterborne,3086,1,3067,16000000,18.4,9.4,35.4,NO,Winter,Synthetic
+EPK01306,2021,3,March,Punjab,Rawalpindi,Rawalpindi,Hepatitis A,Waterborne,78,0,78,5400000,21.7,5.1,39.2,NO,Spring,Synthetic
+EPK00255,2023,7,July,Balochistan,Kech,Turbat,Hepatitis A,Waterborne,47,0,45,1100000,31.8,33.5,56.7,NO,Monsoon,Synthetic
+EPK00323,2021,11,November,Sindh,Hyderabad,Hyderabad,Malaria,Vector-borne,271,0,269,2400000,22.2,0.7,26.3,NO,Autumn,Synthetic
+EPK01103,2021,1,January,Balochistan,Quetta,Quetta,Malaria,Vector-borne,56,0,55,2600000,13.2,2.2,30.7,NO,Winter,Synthetic
+EPK00863,2023,2,February,Punjab,Rawalpindi,Rawalpindi,Typhoid,Waterborne,469,2,578,5400000,15.5,12.9,39.0,NO,Winter,Synthetic
+EPK01010,2023,8,August,Balochistan,Kech,Turbat,Cholera,Waterborne,37,0,35,1100000,29.8,9.6,51.3,NO,Monsoon,Synthetic
+EPK00812,2021,3,March,Punjab,Rawalpindi,Rawalpindi,Dengue,Vector-borne,32,0,30,5400000,21.7,5.1,39.2,NO,Spring,Synthetic
+EPK01069,2023,8,August,Balochistan,Kech,Turbat,Dengue,Vector-borne,55,0,55,1100000,29.8,9.6,51.3,NO,Monsoon,Synthetic
+EPK01118,2022,8,August,Punjab,Lahore,Lahore,Leishmaniasis,Vector-borne,67,0,63,11000000,25.8,22.8,48.9,NO,Monsoon,Synthetic
+EPK00719,2023,4,April,Punjab,Rawalpindi,Rawalpindi,Hepatitis E,Waterborne,144,3,132,5400000,27.3,18.1,36.0,No,Spring,Synthetic
+EPK00087,2021,4,April,Sindh,Hyderabad,Hyderabad,Typhoid,Waterborne,103,0,101,2400000,28.5,7.6,48.9,NO,Spring,Synthetic
+EPK01434,2021,10,October,Sindh,Hyderabad,Hyderabad,Hepatitis A,Waterborne,63,1,61,2400000,26.8,7.0,36.8,NO,Autumn,Synthetic
+EPK00266,2023,1,January,Balochistan,Quetta,Quetta,Cholera,Waterborne,9,1,8,2600000,10.7,0.7,39.6,NO,Winter,Synthetic
+EPK00288,2021,3,March,Punjab,Lahore,Lahore,Leishmaniasis,Vector-borne,121,0,118,11000000,21.7,4.3,33.8,NO,Spring,Synthetic
+EPK01496,2023,2,February,Sindh,Hyderabad,Hyderabad,Hepatitis E,Waterborne,36,0,35,2400000,18.5,9.7,42.0,YES,Winter,Synthetic
+EPK00875,2023,4,April,Punjab,Rawalpindi,Rawalpindi,Hepatitis A,Waterborne,92,0,92,5400000,27.3,18.1,36.0,NO,Spring,Synthetic
+EPK01139,2022,10,October,Punjab,Lahore,Lahore,Cholera,Waterborne,263,4,249,11000000,25.0,6.8,20.7,NO,Autumn,Synthetic
+EPK00539,2021,11,November,Punjab,Lahore,Lahore,Typhoid,Waterborne,666,4,646,11000000,17.3,10.5,38.5,NO,Autumn,Synthetic
+EPK00416,2021,2,February,Balochistan,Kech,Turbat,Hepatitis E,Waterborne,12,0,12,1100000,14.0,2.1,39.3,NO,Winter,Synthetic
+EPK01409,2022,5,May,Sindh,Hyderabad,Hyderabad,Diarrhea,Waterborne,1340,0,1323,2400000,34.8,9.3,29.7,NO,Summer,Synthetic
+EPK00222,2021,6,June,Sindh,Karachi,Karachi,Malaria,Vector-borne,1139,4,1110,16000000,37.5,11.3,38.0,NO,Summer,Synthetic
+EPK00114,2022,11,November,Khyber Pakhtunkhwa,Peshawar,Peshawar,Hepatitis E,Waterborne,114,1,108,4300000,16.9,5.8,26.2,NO,Autumn,Synthetic
+EPK00579,2021,4,April,Punjab,Lahore,Lahore,Malaria,Vector-borne,265,2,258,11000000,25.5,8.6,45.3,NO,Spring,Synthetic
+EPK00590,2021,10,October,Khyber Pakhtunkhwa,Peshawar,Peshawar,Hepatitis A,Waterborne,241,0,239,4300000,23.3,14.9,52.7,NO,Autumn,Synthetic
+EPK00175,2022,4,April,Punjab,Lahore,Lahore,Dengue,Vector-borne,87,1,84,11000000,27.4,9.0,27.3,NO,Spring,Synthetic
+EPK01359,2021,4,April,Khyber Pakhtunkhwa,Peshawar,Peshawar,Hepatitis A,Waterborne,56,0,54,4300000,24.6,3.4,37.5,NO,Spring,Synthetic
+EPK00362,2021,8,August,Sindh,Karachi,Karachi,Cholera,Waterborne,640,8,601,16000000,33.3,27.1,52.1,NO,Monsoon,Synthetic
+EPK01186,2021,6,June,Khyber Pakhtunkhwa,Peshawar,Peshawar,Hepatitis A,Waterborne,146,0,142,4300000,34.0,7.3,35.5,NO,Summer,Synthetic
+EPK01024,2022,7,July,Sindh,Karachi,Karachi,Typhoid,Waterborne,12047,46,578,16000000,35.5,16.0,55.8,YES,Monsoon,Synthetic
+EPK00994,2021,3,March,Sindh,Karachi,Karachi,Hepatitis E,Waterborne,246,2,237,16000000,25.0,5.6,35.9,NO,Spring,Synthetic
+EPK00286,2023,12,December,Sindh,Hyderabad,Hyderabad,Malaria,Vector-borne,212,1,208,2400000,17.0,6.0,34.0,NO,Winter,Synthetic
+EPK01245,2023,7,July,Sindh,Karachi,Karachi,Dengue,Vector-borne,420,5,404,16000000,34.0,26.7,51.1,NO,Monsoon,Synthetic
+EPK00381,2023,3,March,Sindh,Karachi,Karachi,Diarrhea,Waterborne,11937,19,11803,16000000,22.6,11.8,38.6,NO,Spring,Synthetic
+EPK01207,2022,11,November,Punjab,Rawalpindi,Rawalpindi,Hepatitis E,Waterborne,152,1,144,5400000,16.5,12.5,39.2,Unknown,Autumn,Synthetic
+EPK00032,2022,7,July,Khyber Pakhtunkhwa,Peshawar,Peshawar,Hepatitis A,Waterborne,483,2,467,4300000,28.3,19.8,50.3,YES,Monsoon,Synthetic
+EPK00839,2022,1,January,Punjab,Rawalpindi,Rawalpindi,Hepatitis E,Waterborne,125,1,118,5400000,11.5,15.5,38.9,NO,Winter,Synthetic
+EPK00211,2022,11,November,Khyber Pakhtunkhwa,Swat,Mingora,Malaria,Vector-borne,578,1,567,2700000,14.2,5.9,34.6,NO,Autumn,Synthetic
+EPK01190,2022,8,August,Balochistan,Kech,Turbat,Diarrhea,Waterborne,1548,2,1523,1100000,31.3,20.2,50.3,Unknown,Monsoon,Synthetic
+EPK00452,2022,2,February,Balochistan,Kech,Turbat,Hepatitis A,Waterborne,12,0,10,1100000,12.8,3.5,40.1,NO,Winter,Synthetic
+EPK00819,2021,6,June,Khyber Pakhtunkhwa,Peshawar,Peshawar,Malaria,Vector-borne,327,1,313,4300000,34.0,7.3,35.5,NO,Summer,Synthetic
+EPK01044,2021,9,September,Khyber Pakhtunkhwa,Peshawar,Peshawar,Leishmaniasis,Vector-borne,31,0,31,4300000,25.5,56.4,55.1,NO,Monsoon,Synthetic
+EPK00944,2022,1,January,Khyber Pakhtunkhwa,Peshawar,Peshawar,Typhoid,Waterborne,189,0,181,4300000,9.9,13.3,40.5,NO,Winter,Synthetic
+EPK00375,2021,3,March,Khyber Pakhtunkhwa,Peshawar,Peshawar,Hepatitis A,Waterborne,40,0,39,4300000,17.4,19.6,44.3,No,Spring,Synthetic
+EPK00463,2023,11,November,Sindh,Karachi,Karachi,Malaria,Vector-borne,1345,4,1317,16000000,20.4,11.3,43.0,NO,Autumn,Synthetic
+EPK00189,2022,5,May,Punjab,Rawalpindi,Rawalpindi,Diarrhea,Waterborne,5207,3,3042,5400000,31.6,6.4,40.1,NO,Summer,Synthetic
+EPK01067,2021,9,September,Punjab,Lahore,Lahore,Diarrhea,Waterborne,17134,20,16955,11000000,31.2,39.4,50.7,NO,Monsoon,Synthetic
+EPK01000,2022,1,January,Balochistan,Quetta,Quetta,Typhoid,Waterborne,61,0,59,2600000,7.0,0.7,40.5,NO,Winter,Synthetic
+EPK01390,2023,8,August,Khyber Pakhtunkhwa,Swat,Mingora,Malaria,Vector-borne,796,1,785,2700000,25.8,95.0,79.2,NO,Monsoon,Synthetic
+EPK00382,2023,11,November,Khyber Pakhtunkhwa,Swat,Mingora,Malaria,Vector-borne,211,1,203,2700000,15.5,12.3,39.8,NO,Autumn,Synthetic
+EPK01053,2021,10,October,Sindh,Karachi,Karachi,Cholera,Waterborne,123,3,45,16000000,29.5,2.3,44.5,NO,Autumn,Synthetic
+EPK00084,2023,11,November,Khyber Pakhtunkhwa,Swat,Mingora,Hepatitis A,Waterborne,68,0,64,2700000,15.5,12.3,39.8,NO,Autumn,Synthetic
+EPK00680,2021,7,July,Punjab,Rawalpindi,Rawalpindi,Diarrhea,Waterborne,12910,9,12745,5400000,31.7,46.4,47.8,NO,Monsoon,Synthetic
+EPK00049,2022,2,February,Sindh,Hyderabad,Hyderabad,Malaria,Vector-borne,43,0,43,2400000,17.3,15.6,40.5,NO,Winter,Synthetic
+EPK01498,2022,3,March,Sindh,Karachi,Karachi,Malaria,Vector-borne,389,0,271,16000000,23.2,2.7,37.7,NO,Spring,Synthetic
+EPK00156,2022,6,June,Khyber Pakhtunkhwa,Swat,Mingora,Malaria,Vector-borne,199,0,199,2700000,28.6,4.0,22.1,NO,Summer,Synthetic
+EPK00406,2021,5,May,Sindh,Hyderabad,Hyderabad,Diarrhea,Waterborne,2270,1,2246,2400000,33.1,6.8,37.7,NO,Summer,Synthetic
+EPK01150,2022,3,March,Khyber Pakhtunkhwa,Swat,Mingora,Typhoid,Waterborne,392,3,378,2700000,16.7,9.5,45.4,NO,Spring,Synthetic
+EPK01259,2021,10,October,Khyber Pakhtunkhwa,Peshawar,Peshawar,Leishmaniasis,Vector-borne,26,0,26,4300000,23.3,14.9,52.7,NO,Autumn,Synthetic
+EPK01064,2021,12,December,Khyber Pakhtunkhwa,Swat,Mingora,Diarrhea,Waterborne,1932,1,1912,2700000,10.2,17.2,41.3,NO,Winter,Synthetic
+EPK00817,2023,9,September,Punjab,Rawalpindi,Rawalpindi,Hepatitis E,Waterborne,441,1,433,5400000,30.0,30.2,54.7,YES,Monsoon,Synthetic
+EPK01240,2021,9,September,Khyber Pakhtunkhwa,Swat,Mingora,Diarrhea,Waterborne,2772,0,2740,2700000,26.0,120.4,61.3,NO,Monsoon,Synthetic
+EPK01493,2021,2,February,Punjab,Rawalpindi,Rawalpindi,Typhoid,Waterborne,595,3,570,5400000,15.3,13.8,42.5,YES,Winter,Synthetic
+EPK00716,2023,7,July,Khyber Pakhtunkhwa,Swat,Mingora,Typhoid,Waterborne,569,1,552,2700000,27.9,8.3,39.9,NO,Monsoon,Synthetic
+EPK00180,2021,11,November,Punjab,Lahore,Lahore,Leishmaniasis,Vector-borne,75,0,71,11000000,17.3,10.5,38.5,NO,Autumn,Synthetic
+EPK00536,2021,2,February,Balochistan,Quetta,Quetta,Hepatitis A,Waterborne,57,0,56,2600000,11.1,1.1,38.2,NO,Winter,Synthetic
+EPK01334,2021,9,September,Sindh,Hyderabad,Hyderabad,Malaria,Vector-borne,361,1,356,2400000,31.2,26.0,55.3,NO,Monsoon,Synthetic
+EPK01354,2021,10,October,Sindh,Karachi,Karachi,Typhoid,Waterborne,1311,3,1264,16000000,29.5,2.3,44.5,NO,Autumn,Synthetic
+EPK01478,2021,4,April,Balochistan,Kech,Turbat,Cholera,Waterborne,1,0,1,1100000,25.4,9.3,43.2,NO,Spring,Synthetic
+EPK01048,2023,2,February,Punjab,Rawalpindi,Rawalpindi,Cholera,Waterborne,19,1,18,5400000,15.5,12.9,39.0,NO,Winter,Synthetic
+EPK00364,2021,8,August,Punjab,Lahore,Lahore,Typhoid,Waterborne,3478,20,3355,11000000,34.4,66.5,54.9,NO,Monsoon,Synthetic
+EPK01379,2023,11,November,Sindh,Hyderabad,Hyderabad,Diarrhea,Waterborne,1144,0,3042,2400000,21.6,8.3,43.0,NO,Autumn,Synthetic
+EPK01209,2021,10,October,Balochistan,Quetta,Quetta,Typhoid,Waterborne,414,3,402,2600000,20.6,0.9,30.5,NO,Autumn,Synthetic
+EPK00347,2022,9,September,Khyber Pakhtunkhwa,Peshawar,Peshawar,Hepatitis E,Waterborne,200,0,190,4300000,26.5,8.3,57.7,YES,Monsoon,Synthetic
+EPK00781,2023,9,September,Sindh,Hyderabad,Hyderabad,Typhoid,Waterborne,385,3,371,2400000,33.4,11.4,39.2,NO,Monsoon,Synthetic
+EPK00523,2022,4,April,Khyber Pakhtunkhwa,Peshawar,Peshawar,Leishmaniasis,Vector-borne,67,0,65,4300000,22.4,9.8,39.2,NO,Spring,Synthetic
+EPK00666,2021,1,January,Khyber Pakhtunkhwa,Swat,Mingora,Dengue,Vector-borne,86,2,80,2700000,8.5,12.1,40.5,NO,Winter,Synthetic
+EPK00951,2023,3,March,Sindh,Karachi,Karachi,Hepatitis A,Waterborne,475,2,464,16000000,22.6,11.8,38.6,NO,Spring,Synthetic
+EPK01028,2022,4,April,Khyber Pakhtunkhwa,Peshawar,Peshawar,Dengue,Vector-borne,39,0,37,4300000,22.4,9.8,40.1,NO,Spring,Synthetic
+EPK01152,2021,6,June,Sindh,Hyderabad,Hyderabad,Typhoid,Waterborne,403,3,578,2400000,38.7,4.0,42.0,NO,Summer,Synthetic
+EPK01233,2022,6,June,Khyber Pakhtunkhwa,Peshawar,Peshawar,Cholera,Waterborne,99,0,95,4300000,31.3,5.8,35.0,NO,Summer,Synthetic
+EPK00244,2021,11,November,Punjab,Rawalpindi,Rawalpindi,Hepatitis A,Waterborne,225,1,221,5400000,25.8,11.0,36.7,NO,Autumn,Synthetic
+EPK00814,2021,1,January,Punjab,Lahore,Lahore,Typhoid,Waterborne,555,0,543,11000000,12.5,2.9,41.4,NO,Winter,Synthetic
+EPK00545,2021,10,October,Balochistan,Kech,Turbat,Dengue,Vector-borne,155,2,146,1100000,25.8,3.7,22.1,NO,Autumn,Synthetic
+EPK01134,2023,5,May,Sindh,Karachi,Karachi,Hepatitis A,Waterborne,952,2,145,16000000,35.7,6.0,35.1,NO,Summer,Synthetic
+EPK00902,2023,8,August,Sindh,Karachi,Karachi,Diarrhea,Waterborne,19674,29,3042,16000000,36.9,16.3,45.9,NO,Monsoon,Synthetic
+EPK01051,2021,10,October,Balochistan,Quetta,Quetta,Leishmaniasis,Vector-borne,20,0,19,2600000,20.6,0.9,30.5,NO,Autumn,Synthetic
+EPK01433,2023,7,July,Khyber Pakhtunkhwa,Swat,Mingora,Diarrhea,Waterborne,3330,4,3288,2700000,27.9,8.3,39.9,NO,Monsoon,Synthetic
+EPK00553,2021,9,September,Sindh,Hyderabad,Hyderabad,Leishmaniasis,Vector-borne,3,0,3,2400000,31.2,26.0,55.3,NO,Monsoon,Synthetic
+EPK00309,2023,10,October,Punjab,Lahore,Lahore,Malaria,Vector-borne,2802,10,2724,11000000,23.2,13.2,40.7,NO,Autumn,Synthetic
+EPK00893,2022,12,December,Khyber Pakhtunkhwa,Swat,Mingora,Diarrhea,Waterborne,2017,2,2002,2700000,10.7,18.2,39.2,NO,Winter,Synthetic
+EPK00399,2022,10,October,Balochistan,Kech,Turbat,Malaria,Vector-borne,49,0,271,1100000,20.8,2.9,31.6,NO,Autumn,Synthetic
+EPK00371,2023,12,December,Balochistan,Kech,Turbat,Malaria,Vector-borne,65,0,63,1100000,12.4,4.8,34.6,NO,Winter,Synthetic
+EPK00055,2021,12,December,Balochistan,Kech,Turbat,Dengue,Vector-borne,40,1,34,1100000,10.3,2.4,42.2,NO,Winter,Synthetic
+EPK01475,2023,12,December,Balochistan,Quetta,Quetta,Malaria,Vector-borne,187,0,185,2600000,11.6,7.6,31.4,NO,Winter,Synthetic
+EPK00576,2021,9,September,Sindh,Karachi,Karachi,Leishmaniasis,Vector-borne,90,0,88,16000000,34.1,127.1,39.2,NO,Monsoon,Synthetic
+EPK00313,2023,2,February,Balochistan,Quetta,Quetta,Leishmaniasis,Vector-borne,37,0,48,2600000,13.5,3.8,39.6,NO,Winter,Synthetic
+EPK00933,2021,5,May,Sindh,Karachi,Karachi,Typhoid,Waterborne,6965,25,6717,16000000,34.9,3.4,33.1,NO,Summer,Synthetic
+EPK00110,2023,3,March,Khyber Pakhtunkhwa,Swat,Mingora,Hepatitis E,Waterborne,55,1,53,2700000,20.2,9.2,38.0,NO,Spring,Synthetic
+EPK00788,2021,3,March,Sindh,Hyderabad,Hyderabad,Cholera,Waterborne,9,0,45,2400000,21.8,1.7,37.8,NO,Spring,Synthetic
+EPK01360,2022,11,November,Khyber Pakhtunkhwa,Swat,Mingora,Dengue,Vector-borne,150,1,144,2700000,14.2,5.9,34.6,NO,Autumn,Synthetic
+EPK00101,2022,6,June,Khyber Pakhtunkhwa,Peshawar,Peshawar,Dengue,Vector-borne,60,0,60,4300000,31.3,5.8,35.0,NO,Summer,Synthetic
+EPK00916,2023,11,November,Balochistan,Quetta,Quetta,Typhoid,Waterborne,352,2,334,2600000,17.8,2.6,36.2,NO,Autumn,Synthetic
+EPK00678,2021,11,November,Balochistan,Quetta,Quetta,Dengue,Vector-borne,228,1,224,2600000,16.1,1.4,26.5,NO,Autumn,Synthetic
+EPK01388,2023,1,January,Khyber Pakhtunkhwa,Peshawar,Peshawar,Malaria,Vector-borne,142,0,140,4300000,8.6,7.6,39.2,NO,Winter,Synthetic
+EPK00267,2022,11,November,Balochistan,Quetta,Quetta,Malaria,Vector-borne,284,0,282,2600000,15.0,1.4,26.1,NO,Autumn,Synthetic
+EPK01472,2023,8,August,Sindh,Karachi,Karachi,Typhoid,Waterborne,4242,17,4087,16000000,36.9,16.3,45.9,NO,Monsoon,Synthetic
+EPK00297,2023,4,April,Punjab,Lahore,Lahore,Hepatitis A,Waterborne,353,1,343,11000000,26.7,2.7,26.1,NO,Spring,Synthetic
+EPK00535,2022,12,December,Sindh,Karachi,Karachi,Typhoid,Waterborne,1996,9,1931,16000000,18.2,8.8,25.9,NO,Winter,Synthetic
+EPK01449,2022,10,October,Balochistan,Quetta,Quetta,Dengue,Vector-borne,175,0,168,2600000,23.5,4.1,40.0,NO,Autumn,Synthetic
+EPK01180,2023,4,April,Balochistan,Quetta,Quetta,Typhoid,Waterborne,527,2,578,2600000,26.7,4.7,39.3,NO,Spring,Synthetic
+EPK00378,2023,10,October,Balochistan,Quetta,Quetta,Diarrhea,Waterborne,3478,5,3444,2600000,21.8,4.1,32.9,NO,Autumn,Synthetic
+EPK00287,2021,4,April,Khyber Pakhtunkhwa,Peshawar,Peshawar,Leishmaniasis,Vector-borne,94,0,94,4300000,24.6,3.4,37.5,NO,Spring,Synthetic
+EPK01451,2022,2,February,Punjab,Rawalpindi,Rawalpindi,Leishmaniasis,Vector-borne,113,1,105,5400000,15.5,12.1,39.2,NO,Winter,Synthetic
+EPK01371,2021,2,February,Sindh,Karachi,Karachi,Dengue,Vector-borne,207,1,199,16000000,18.4,9.4,35.4,NO,Winter,Synthetic
+EPK00127,2023,8,August,Khyber Pakhtunkhwa,Swat,Mingora,Cholera,Waterborne,54,0,50,2700000,28.1,95.0,79.2,NO,Monsoon,Synthetic
+EPK00328,2021,8,August,Punjab,Rawalpindi,Rawalpindi,Leishmaniasis,Vector-borne,25,0,24,5400000,32.4,71.0,68.3,NO,Monsoon,Synthetic
+EPK00293,2021,7,July,Balochistan,Quetta,Quetta,Malaria,Vector-borne,320,1,313,2600000,32.5,22.5,50.9,NO,Monsoon,Synthetic
+EPK00555,2021,8,August,Khyber Pakhtunkhwa,Swat,Mingora,Malaria,Vector-borne,1103,3,1084,2700000,29.5,166.3,91.8,NO,Monsoon,Synthetic
+EPK00866,2022,1,January,Khyber Pakhtunkhwa,Swat,Mingora,Hepatitis E,Waterborne,108,1,103,2700000,9.7,6.4,39.2,YES,Winter,Synthetic
+EPK00742,2021,6,June,Punjab,Lahore,Lahore,Typhoid,Waterborne,2440,14,2353,11000000,34.8,9.6,38.0,NO,Summer,Synthetic
+EPK00356,2022,9,September,Sindh,Karachi,Karachi,Leishmaniasis,Vector-borne,115,0,112,16000000,34.5,41.2,48.8,YES,Monsoon,Synthetic
+EPK00171,2021,7,July,Sindh,Hyderabad,Hyderabad,Malaria,Vector-borne,391,1,384,2400000,35.4,51.5,52.0,NO,Monsoon,Synthetic
+EPK00853,2021,12,December,Sindh,Karachi,Karachi,Diarrhea,Waterborne,5939,12,5876,16000000,15.7,7.7,44.8,NO,Winter,Synthetic
+EPK00925,2023,8,August,Punjab,Rawalpindi,Rawalpindi,Leishmaniasis,Vector-borne,61,0,60,5400000,30.8,51.0,61.5,YES,Monsoon,Synthetic
+EPK00923,2023,11,November,Punjab,Rawalpindi,Rawalpindi,Hepatitis A,Waterborne,209,0,206,5400000,18.7,5.5,33.9,NO,Autumn,Synthetic
+EPK00210,2022,4,April,Balochistan,Kech,Turbat,Leishmaniasis,Vector-borne,17,0,17,1100000,24.2,2.1,29.3,NO,Spring,Synthetic
+EPK01462,2023,8,August,Sindh,Hyderabad,Hyderabad,Hepatitis E,Waterborne,163,0,157,2400000,35.1,28.5,51.1,NO,Monsoon,Synthetic
+EPK00533,2022,10,October,Balochistan,Quetta,Quetta,Diarrhea,Waterborne,1891,1,1874,2600000,23.5,4.1,40.0,NO,Autumn,Synthetic
+EPK00141,2021,10,October,Balochistan,Quetta,Quetta,Dengue,Vector-borne,173,2,159,2600000,20.6,0.9,30.5,NO,Autumn,Synthetic
+EPK01090,2022,11,November,Khyber Pakhtunkhwa,Swat,Mingora,Hepatitis E,Waterborne,138,0,135,2700000,14.2,5.9,34.6,NO,Autumn,Synthetic
+EPK01002,2022,7,July,Khyber Pakhtunkhwa,Swat,Mingora,Hepatitis A,Waterborne,442,0,431,2700000,29.7,67.7,66.6,YES,Monsoon,Synthetic
+EPK01199,2022,8,August,Punjab,Lahore,Lahore,Hepatitis E,Waterborne,716,6,681,11000000,31.4,8.3,39.2,NO,Monsoon,Synthetic
+EPK00695,2021,11,November,Khyber Pakhtunkhwa,Swat,Mingora,Cholera,Waterborne,79,3,74,2700000,17.0,7.8,36.4,NO,Autumn,Synthetic
+EPK01415,2022,5,May,Balochistan,Quetta,Quetta,Leishmaniasis,Vector-borne,33,0,33,2600000,31.8,2.3,35.5,NO,Summer,Synthetic
+EPK01189,2023,8,August,Punjab,Rawalpindi,Rawalpindi,Hepatitis A,Waterborne,702,1,687,5400000,30.8,51.0,61.5,YES,Monsoon,Synthetic
+EPK00200,2021,6,June,Khyber Pakhtunkhwa,Swat,Mingora,Malaria,Vector-borne,202,1,196,2700000,32.3,3.1,37.1,NO,Summer,Synthetic
+EPK00901,2023,6,June,Balochistan,Quetta,Quetta,Dengue,Vector-borne,30,0,30,2600000,31.0,5.5,40.2,YES,Summer,Synthetic
+EPK01297,2022,3,March,Punjab,Lahore,Lahore,Dengue,Vector-borne,53,0,53,11000000,21.6,11.2,50.0,NO,Spring,Synthetic
+EPK00865,2022,4,April,Sindh,Karachi,Karachi,Dengue,Vector-borne,100,0,98,16000000,30.8,3.7,32.2,NO,Spring,Synthetic
+EPK01202,2022,7,July,Punjab,Lahore,Lahore,Dengue,Vector-borne,418,2,398,11000000,32.7,79.5,69.1,NO,Monsoon,Synthetic
+EPK00870,2021,3,March,Sindh,Hyderabad,Hyderabad,Malaria,Vector-borne,67,0,66,2400000,21.8,1.7,37.8,NO,Spring,Synthetic
+EPK00011,2021,4,April,Balochistan,Kech,Turbat,Malaria,Vector-borne,28,0,28,1100000,25.4,9.3,43.2,NO,Spring,Synthetic
+EPK00148,2023,12,December,Sindh,Hyderabad,Hyderabad,Diarrhea,Waterborne,1444,2,3042,2400000,17.0,6.0,34.0,NO,Winter,Synthetic
+EPK01313,2021,6,June,Punjab,Lahore,Lahore,Dengue,Vector-borne,167,1,161,11000000,34.8,9.6,38.0,NO,Summer,Synthetic
+EPK00283,2022,10,October,Sindh,Hyderabad,Hyderabad,Cholera,Waterborne,40,0,38,2400000,28.1,18.4,40.4,NO,Autumn,Synthetic
+EPK00299,2021,10,October,Khyber Pakhtunkhwa,Peshawar,Peshawar,Typhoid,Waterborne,557,1,541,4300000,23.3,14.9,52.7,NO,Autumn,Synthetic
+EPK00621,2022,10,October,Sindh,Hyderabad,Hyderabad,Hepatitis E,Waterborne,106,2,101,2400000,28.1,18.4,40.4,NO,Autumn,Synthetic
+EPK00292,2022,1,January,Punjab,Lahore,Lahore,Hepatitis E,Waterborne,118,1,112,11000000,12.5,5.4,39.2,NO,Winter,Synthetic
+EPK00515,2022,10,October,Punjab,Rawalpindi,Rawalpindi,Dengue,Vector-borne,644,6,622,5400000,27.3,2.7,31.2,NO,Autumn,Synthetic
+EPK01054,2023,7,July,Balochistan,Quetta,Quetta,Malaria,Vector-borne,1153,5,1123,2600000,30.9,8.3,61.5,YES,Monsoon,Synthetic
+EPK01050,2021,1,January,Balochistan,Kech,Turbat,Typhoid,Waterborne,93,1,88,1100000,11.7,2.7,30.7,NO,Winter,Synthetic
+EPK00577,2022,7,July,Balochistan,Quetta,Quetta,Cholera,Waterborne,200,3,185,2600000,28.6,1.5,52.5,YES,Monsoon,Synthetic
+EPK00571,2021,4,April,Punjab,Rawalpindi,Rawalpindi,Dengue,Vector-borne,26,0,26,5400000,27.5,19.6,36.1,NO,Spring,Synthetic
+EPK00130,2021,12,December,Balochistan,Kech,Turbat,Hepatitis E,Waterborne,16,0,16,1100000,10.3,2.4,42.2,NO,Winter,Synthetic
+EPK00586,2022,1,January,Punjab,Rawalpindi,Rawalpindi,Malaria,Vector-borne,167,0,161,5400000,11.5,15.5,38.9,NO,Winter,Synthetic
+EPK00332,2021,8,August,Sindh,Hyderabad,Hyderabad,Malaria,Vector-borne,342,0,330,2400000,34.8,32.7,62.0,NO,Monsoon,Synthetic
+EPK00324,2021,11,November,Balochistan,Quetta,Quetta,Leishmaniasis,Vector-borne,60,0,60,2600000,16.1,1.4,26.5,NO,Autumn,Synthetic
+EPK00811,2023,8,August,Balochistan,Quetta,Quetta,Hepatitis E,Waterborne,77,1,72,2600000,31.5,21.5,47.7,NO,Monsoon,Synthetic
+EPK00486,2023,8,August,Balochistan,Quetta,Quetta,Dengue,Vector-borne,150,1,120,2600000,31.5,8.3,47.7,NO,Monsoon,Synthetic
+EPK00568,2022,9,September,Punjab,Lahore,Lahore,Diarrhea,Waterborne,16895,15,16698,11000000,28.4,44.4,48.6,NO,Monsoon,Synthetic
+EPK00136,2023,7,July,Punjab,Rawalpindi,Rawalpindi,Cholera,Waterborne,437,9,409,5400000,35.9,15.9,57.9,YES,Monsoon,Synthetic
+EPK00514,2022,8,August,Balochistan,Quetta,Quetta,Malaria,Vector-borne,461,4,448,2600000,30.1,5.8,46.0,NO,Monsoon,Synthetic
+EPK00967,2023,1,January,Balochistan,Kech,Turbat,Diarrhea,Waterborne,205,1,201,1100000,10.9,0.8,33.4,NO,Winter,Synthetic
+EPK00888,2021,9,September,Punjab,Lahore,Lahore,Malaria,Vector-borne,3624,11,3532,11000000,31.2,39.4,50.7,NO,Monsoon,Synthetic
+EPK00436,2023,1,January,Balochistan,Quetta,Quetta,Malaria,Vector-borne,48,0,48,2600000,10.7,0.7,39.6,NO,Winter,Synthetic
+EPK00712,2023,10,October,Khyber Pakhtunkhwa,Peshawar,Peshawar,Hepatitis E,Waterborne,155,3,145,4300000,19.2,3.1,37.4,NO,Autumn,Synthetic
+EPK00665,2022,6,June,Khyber Pakhtunkhwa,Swat,Mingora,Hepatitis E,Waterborne,122,3,111,2700000,25.8,4.0,22.1,NO,Summer,Synthetic
+EPK00632,2022,8,August,Balochistan,Kech,Turbat,Cholera,Waterborne,109,1,99,1100000,31.3,20.2,50.3,YES,Monsoon,Synthetic
+EPK00783,2021,10,October,Punjab,Lahore,Lahore,Leishmaniasis,Vector-borne,67,0,64,11000000,24.1,13.3,39.7,No,Autumn,Synthetic
+EPK00159,2021,2,February,Punjab,Lahore,Lahore,Malaria,Vector-borne,237,0,271,11000000,16.1,11.1,39.2,NO,Winter,Synthetic
+EPK01442,2021,11,November,Sindh,Hyderabad,Hyderabad,Typhoid,Waterborne,253,1,242,2400000,22.2,0.7,26.3,NO,Autumn,Synthetic
+EPK01305,2021,9,September,Khyber Pakhtunkhwa,Swat,Mingora,Malaria,Vector-borne,597,2,583,2700000,26.0,120.4,61.3,NO,Monsoon,Synthetic
+EPK01346,2023,6,June,Punjab,Rawalpindi,Rawalpindi,Typhoid,Waterborne,2368,5,2283,5400000,35.2,7.5,39.2,NO,Summer,Synthetic
+EPK00353,2021,5,May,Sindh,Hyderabad,Hyderabad,Hepatitis A,Waterborne,189,1,145,2400000,33.1,6.8,37.7,NO,Summer,Synthetic
+EPK01464,2022,11,November,Sindh,Karachi,Karachi,Cholera,Waterborne,108,2,101,16000000,21.0,5.0,36.1,NO,Autumn,Synthetic
+EPK01308,2021,9,September,Sindh,Karachi,Karachi,Hepatitis A,Waterborne,783,2,145,16000000,34.1,127.1,67.3,NO,Monsoon,Synthetic
+EPK01437,2022,5,May,Balochistan,Quetta,Quetta,Typhoid,Waterborne,1194,3,1150,2600000,31.8,2.3,35.5,NO,Summer,Synthetic
+EPK01193,2021,3,March,Punjab,Rawalpindi,Rawalpindi,Hepatitis E,Waterborne,83,0,77,5400000,21.7,5.1,39.2,NO,Spring,Synthetic
+EPK00598,2023,2,February,Balochistan,Quetta,Quetta,Dengue,Vector-borne,38,0,37,2600000,13.5,3.8,39.6,NO,Winter,Synthetic
+EPK01466,2021,3,March,Punjab,Rawalpindi,Rawalpindi,Diarrhea,Waterborne,2304,4,2275,5400000,21.7,8.3,39.2,NO,Spring,Synthetic
+EPK00196,2021,4,April,Balochistan,Kech,Turbat,Hepatitis A,Waterborne,19,0,19,1100000,25.4,9.3,43.2,NO,Spring,Synthetic
+EPK01252,2021,11,November,Sindh,Hyderabad,Hyderabad,Cholera,Waterborne,43,0,37,2400000,22.2,0.7,26.3,NO,Autumn,Synthetic
+EPK00622,2023,7,July,Khyber Pakhtunkhwa,Swat,Mingora,Dengue,Vector-borne,43,0,41,2700000,27.9,8.3,39.9,NO,Monsoon,Synthetic
+EPK00439,2022,2,February,Sindh,Hyderabad,Hyderabad,Hepatitis A,Waterborne,22,0,22,2400000,17.3,15.6,40.5,NO,Winter,Synthetic
+EPK00411,2021,12,December,Punjab,Lahore,Lahore,Diarrhea,Waterborne,2699,4,2664,11000000,11.4,10.6,26.7,NO,Winter,Synthetic
+EPK00652,2023,2,February,Punjab,Lahore,Lahore,Typhoid,Waterborne,456,3,444,11000000,16.3,19.8,47.8,NO,Winter,Synthetic
+EPK01448,2022,11,November,Balochistan,Kech,Turbat,Typhoid,Waterborne,124,0,120,1100000,16.2,2.7,31.9,NO,Autumn,Synthetic
+EPK00097,2021,11,November,Punjab,Lahore,Lahore,Hepatitis A,Waterborne,531,2,516,11000000,17.3,10.5,38.5,NO,Autumn,Synthetic
+EPK00591,2023,10,October,Balochistan,Kech,Turbat,Malaria,Vector-borne,255,0,250,1100000,26.5,3.8,41.5,NO,Autumn,Synthetic
+EPK00157,2022,6,June,Sindh,Karachi,Karachi,Diarrhea,Waterborne,18725,16,3042,16000000,39.2,9.4,34.2,NO,Summer,Synthetic
+EPK00420,2023,9,September,Balochistan,Quetta,Quetta,Diarrhea,Waterborne,4969,3,4921,2600000,28.1,2.0,50.0,NO,Monsoon,Synthetic
+EPK01318,2021,4,April,Punjab,Lahore,Lahore,Diarrhea,Waterborne,10120,11,10005,11000000,25.5,8.6,45.3,NO,Spring,Synthetic
+EPK00616,2022,6,June,Balochistan,Kech,Turbat,Typhoid,Waterborne,239,1,229,1100000,32.9,6.2,31.1,No,Summer,Synthetic
+EPK00655,2022,4,April,Balochistan,Quetta,Quetta,Malaria,Vector-borne,310,0,306,2600000,24.3,3.1,32.1,YES,Spring,Synthetic
+EPK00947,2022,11,November,Punjab,Rawalpindi,Rawalpindi,Dengue,Vector-borne,297,1,291,5400000,16.5,12.5,26.8,NO,Autumn,Synthetic
+EPK00448,2021,4,April,Sindh,Karachi,Karachi,Hepatitis E,Waterborne,211,2,199,16000000,29.4,1.6,34.1,NO,Spring,Synthetic
+EPK00179,2023,1,January,Sindh,Hyderabad,Hyderabad,Leishmaniasis,Vector-borne,76,0,75,2400000,13.0,4.9,39.2,NO,Winter,Synthetic
+EPK00391,2022,2,February,Balochistan,Kech,Turbat,Cholera,Waterborne,4,0,4,1100000,12.8,3.5,40.1,NO,Winter,Synthetic
+EPK01302,2023,8,August,Punjab,Lahore,Lahore,Cholera,Waterborne,492,9,450,11000000,31.2,17.9,50.0,NO,Monsoon,Synthetic
+EPK00650,2021,9,September,Balochistan,Kech,Turbat,Hepatitis A,Waterborne,21,0,21,1100000,28.9,4.1,39.2,NO,Monsoon,Synthetic
+EPK01253,2023,7,July,Khyber Pakhtunkhwa,Peshawar,Peshawar,Typhoid,Waterborne,1604,8,1550,4300000,25.8,36.7,49.9,YES,Monsoon,Synthetic
+EPK01347,2023,1,January,Sindh,Hyderabad,Hyderabad,Dengue,Vector-borne,54,0,54,2400000,13.0,4.9,41.8,NO,Winter,Synthetic
+EPK01106,2022,9,September,Khyber Pakhtunkhwa,Peshawar,Peshawar,Leishmaniasis,Vector-borne,24,0,23,4300000,26.5,64.8,57.7,YES,Monsoon,Synthetic
+EPK01381,2022,12,December,Punjab,Rawalpindi,Rawalpindi,Malaria,Vector-borne,244,1,240,5400000,13.6,11.2,43.7,NO,Winter,Synthetic
+EPK00934,2022,11,November,Sindh,Hyderabad,Hyderabad,Hepatitis A,Waterborne,102,0,101,2400000,22.4,2.2,29.0,NO,Autumn,Synthetic
+EPK00797,2023,5,May,Khyber Pakhtunkhwa,Swat,Mingora,Diarrhea,Waterborne,2824,1,2803,2700000,30.9,8.7,36.6,NO,Summer,Synthetic
+EPK00753,2022,1,January,Balochistan,Kech,Turbat,Leishmaniasis,Vector-borne,29,0,28,1100000,7.7,12.9,34.9,NO,Winter,Synthetic
+EPK01332,2021,4,April,Khyber Pakhtunkhwa,Peshawar,Peshawar,Hepatitis E,Waterborne,102,2,94,4300000,24.6,3.4,37.5,NO,Spring,Synthetic
+EPK00295,2021,5,May,Khyber Pakhtunkhwa,Peshawar,Peshawar,Diarrhea,Waterborne,8898,2,8794,4300000,29.4,19.7,37.5,NO,Summer,Synthetic
+EPK00561,2021,1,January,Balochistan,Kech,Turbat,Leishmaniasis,Vector-borne,17,0,17,1100000,11.7,2.7,30.7,NO,Winter,Synthetic
+EPK01273,2021,5,May,Punjab,Rawalpindi,Rawalpindi,Dengue,Vector-borne,68,0,63,5400000,33.3,3.4,38.2,NO,Summer,Synthetic
+EPK00089,2021,9,September,Punjab,Rawalpindi,Rawalpindi,Leishmaniasis,Vector-borne,27,0,27,5400000,28.2,86.8,67.1,NO,Monsoon,Synthetic
+EPK00989,2023,11,November,Punjab,Rawalpindi,Rawalpindi,Typhoid,Waterborne,1193,10,1147,5400000,18.7,5.5,33.9,NO,Autumn,Synthetic
+EPK00941,2023,12,December,Sindh,Karachi,Karachi,Dengue,Vector-borne,1000,9,960,16000000,15.7,4.0,40.2,NO,Winter,Synthetic
+EPK00583,2021,5,May,Balochistan,Quetta,Quetta,Hepatitis E,Waterborne,75,0,102,2600000,32.5,9.1,35.0,NO,Summer,Synthetic
+EPK00862,2021,3,March,Khyber Pakhtunkhwa,Swat,Mingora,Typhoid,Waterborne,390,2,380,2700000,17.7,3.5,40.9,NO,Spring,Synthetic
+EPK01400,2021,1,January,Balochistan,Quetta,Quetta,Leishmaniasis,Vector-borne,56,0,48,2600000,13.2,2.2,30.7,NO,Winter,Synthetic
+EPK00705,2022,4,April,Punjab,Rawalpindi,Rawalpindi,Dengue,Vector-borne,72,0,71,5400000,26.4,4.9,37.7,NO,Spring,Synthetic
+EPK01229,2021,5,May,Khyber Pakhtunkhwa,Peshawar,Peshawar,Cholera,Waterborne,44,0,43,4300000,29.4,19.7,37.5,NO,Summer,Synthetic
+EPK00291,2022,12,December,Balochistan,Quetta,Quetta,Hepatitis A,Waterborne,52,0,51,2600000,9.3,2.8,40.9,NO,Winter,Synthetic
+EPK01431,2022,11,November,Sindh,Karachi,Karachi,Hepatitis E,Waterborne,292,2,273,16000000,25.8,5.0,36.1,NO,Autumn,Synthetic
+EPK00602,2021,1,January,Sindh,Karachi,Karachi,Hepatitis E,Waterborne,277,2,257,16000000,16.3,10.4,44.4,NO,Winter,Synthetic
+EPK00349,2021,4,April,Punjab,Rawalpindi,Rawalpindi,Hepatitis A,Waterborne,211,0,210,5400000,27.5,19.6,36.1,NO,Spring,Synthetic
+EPK00592,2021,3,March,Khyber Pakhtunkhwa,Peshawar,Peshawar,Typhoid,Waterborne,189,0,185,4300000,17.4,19.6,44.3,NO,Spring,Synthetic
+EPK01425,2023,9,September,Punjab,Lahore,Lahore,Hepatitis E,Waterborne,774,13,727,11000000,32.3,129.8,79.7,NO,Monsoon,Synthetic
+EPK01025,2021,1,January,Sindh,Hyderabad,Hyderabad,Typhoid,Waterborne,84,0,81,2400000,13.7,7.9,42.2,NO,Winter,Synthetic
+EPK01145,2022,10,October,Sindh,Karachi,Karachi,Hepatitis E,Waterborne,634,12,599,16000000,27.5,15.4,36.8,NO,Autumn,Synthetic
+EPK00606,2022,4,April,Sindh,Karachi,Karachi,Hepatitis A,Waterborne,602,0,582,16000000,30.8,8.3,32.2,NO,Spring,Synthetic
+EPK00459,2023,5,May,Sindh,Karachi,Karachi,Dengue,Vector-borne,170,3,164,16000000,35.7,6.0,35.1,NO,Summer,Synthetic
+EPK00376,2022,8,August,Punjab,Rawalpindi,Rawalpindi,Leishmaniasis,Vector-borne,67,0,65,5400000,35.1,155.9,78.5,NO,Monsoon,Synthetic
+EPK00334,2021,10,October,Khyber Pakhtunkhwa,Swat,Mingora,Diarrhea,Waterborne,2170,4,2147,2700000,25.8,23.3,41.5,NO,Autumn,Synthetic
+EPK00766,2022,9,September,Khyber Pakhtunkhwa,Swat,Mingora,Diarrhea,Waterborne,4241,6,4194,2700000,26.2,32.3,39.2,YES,Monsoon,Synthetic
+EPK01336,2022,3,March,Punjab,Lahore,Lahore,Typhoid,Waterborne,1049,5,1005,11000000,21.6,11.2,50.0,NO,Spring,Synthetic
+EPK01424,2023,6,June,Khyber Pakhtunkhwa,Peshawar,Peshawar,Cholera,Waterborne,81,1,75,4300000,30.3,1.1,29.3,NO,Summer,Synthetic
+EPK01402,2021,5,May,Khyber Pakhtunkhwa,Swat,Mingora,Malaria,Vector-borne,156,0,154,2700000,29.6,22.5,33.3,NO,Summer,Synthetic
+EPK00681,2022,4,April,Punjab,Lahore,Lahore,Hepatitis E,Waterborne,175,2,168,11000000,27.4,9.0,27.3,NO,Spring,Synthetic
+EPK00329,2022,8,August,Balochistan,Quetta,Quetta,Dengue,Vector-borne,190,2,180,2600000,30.1,5.8,46.0,NO,Monsoon,Synthetic
+EPK00319,2023,12,December,Punjab,Rawalpindi,Rawalpindi,Hepatitis E,Waterborne,115,0,112,5400000,12.7,11.4,44.9,NO,Winter,Synthetic
+EPK01405,2021,10,October,Balochistan,Quetta,Quetta,Cholera,Waterborne,24,0,45,2600000,20.6,0.9,30.5,NO,Autumn,Synthetic
+EPK00964,2022,9,September,Punjab,Rawalpindi,Rawalpindi,Diarrhea,Waterborne,4918,7,4869,5400000,30.6,7.8,52.9,NO,Monsoon,Synthetic
+EPK00013,2021,11,November,Balochistan,Kech,Turbat,Hepatitis E,Waterborne,33,1,26,1100000,15.5,5.3,28.0,NO,Autumn,Synthetic
+EPK00172,2023,7,July,Balochistan,Quetta,Quetta,Hepatitis A,Waterborne,543,1,528,2600000,30.9,47.4,61.5,YES,Monsoon,Synthetic
+EPK00261,2021,8,August,Sindh,Hyderabad,Hyderabad,Cholera,Waterborne,48,0,45,2400000,34.8,32.7,62.0,NO,Monsoon,Synthetic
+EPK00830,2022,2,February,Khyber Pakhtunkhwa,Swat,Mingora,Leishmaniasis,Vector-borne,50,0,49,2700000,25.8,5.3,22.0,NO,Winter,Synthetic
+EPK01375,2022,12,December,Balochistan,Kech,Turbat,Dengue,Vector-borne,62,0,61,1100000,12.3,4.3,37.8,NO,Winter,Synthetic
+EPK01491,2021,2,February,Khyber Pakhtunkhwa,Peshawar,Peshawar,Malaria,Vector-borne,57,1,54,4300000,9.5,6.3,39.2,NO,Winter,Synthetic
+EPK00139,2023,5,May,Punjab,Rawalpindi,Rawalpindi,Dengue,Vector-borne,99,1,95,5400000,32.1,16.2,41.2,NO,Summer,Synthetic
+EPK00550,2023,2,February,Sindh,Karachi,Karachi,Hepatitis A,Waterborne,220,0,216,16000000,17.9,3.2,39.6,NO,Winter,Synthetic
+EPK00620,2023,11,November,Khyber Pakhtunkhwa,Peshawar,Peshawar,Diarrhea,Waterborne,3180,2,3142,4300000,12.7,14.8,29.1,NO,Autumn,Synthetic
+EPK00856,2022,9,September,Balochistan,Kech,Turbat,Dengue,Vector-borne,58,1,57,1100000,28.5,6.9,35.5,NO,Monsoon,Synthetic
+EPK01135,2022,4,April,Punjab,Lahore,Lahore,Malaria,Vector-borne,258,1,255,11000000,27.4,9.0,27.3,NO,Spring,Synthetic
+EPK00559,2022,2,February,Punjab,Lahore,Lahore,Hepatitis E,Waterborne,67,1,63,11000000,12.7,5.9,36.0,NO,Winter,Synthetic
+EPK00140,2021,4,April,Khyber Pakhtunkhwa,Peshawar,Peshawar,Dengue,Vector-borne,36,0,35,4300000,24.6,3.4,37.5,NO,Spring,Synthetic
+EPK01322,2023,10,October,Khyber Pakhtunkhwa,Swat,Mingora,Hepatitis E,Waterborne,130,1,123,2700000,24.8,11.6,54.2,NO,Autumn,Synthetic
+EPK00883,2022,3,March,Khyber Pakhtunkhwa,Swat,Mingora,Dengue,Vector-borne,24,0,23,2700000,16.7,9.5,45.4,NO,Spring,Synthetic
+EPK00225,2022,11,November,Punjab,Lahore,Lahore,Typhoid,Waterborne,975,4,940,11000000,16.0,5.4,36.1,NO,Autumn,Synthetic
+EPK00835,2021,10,October,Sindh,Hyderabad,Hyderabad,Leishmaniasis,Vector-borne,22,1,21,2400000,26.8,7.0,36.8,NO,Autumn,Synthetic
+EPK00410,2022,8,August,Sindh,Karachi,Karachi,Cholera,Waterborne,2711,50,2510,16000000,36.0,55.3,62.6,Yes,Monsoon,Synthetic
+EPK00326,2023,5,May,Khyber Pakhtunkhwa,Swat,Mingora,Dengue,Vector-borne,46,0,46,2700000,30.9,8.7,36.6,NO,Summer,Synthetic
+EPK00300,2023,2,February,Punjab,Lahore,Lahore,Dengue,Vector-borne,127,2,121,11000000,16.3,19.8,47.8,NO,Winter,Synthetic
+EPK01097,2023,5,May,Khyber Pakhtunkhwa,Peshawar,Peshawar,Typhoid,Waterborne,1628,6,1571,4300000,27.7,6.7,45.0,NO,Summer,Synthetic
+EPK00747,2021,10,October,Punjab,Lahore,Lahore,Hepatitis A,Waterborne,372,0,364,11000000,24.1,13.3,39.7,NO,Autumn,Synthetic
+EPK00679,2023,10,October,Sindh,Hyderabad,Hyderabad,Hepatitis E,Waterborne,39,1,37,2400000,29.5,7.5,36.1,NO,Autumn,Synthetic
+EPK01403,2021,12,December,Punjab,Rawalpindi,Rawalpindi,Malaria,Vector-borne,402,0,384,5400000,12.1,4.8,32.3,NO,Winter,Synthetic
+EPK01094,2022,9,September,Balochistan,Kech,Turbat,Cholera,Waterborne,36,0,36,1100000,28.5,6.9,35.5,NO,Monsoon,Synthetic
+EPK00882,2023,1,January,Punjab,Rawalpindi,Rawalpindi,Leishmaniasis,Vector-borne,64,0,64,5400000,14.1,5.0,36.2,NO,Winter,Synthetic
+EPK00574,2022,4,April,Khyber Pakhtunkhwa,Swat,Mingora,Dengue,Vector-borne,30,1,27,2700000,22.1,13.7,34.7,NO,Spring,Synthetic
+EPK00504,2021,7,July,Sindh,Hyderabad,Hyderabad,Diarrhea,Waterborne,2294,1,2269,2400000,35.4,51.5,52.0,NO,Monsoon,Synthetic
+EPK01494,2021,10,October,Punjab,Lahore,Lahore,Diarrhea,Waterborne,2394,0,2372,11000000,24.1,13.3,39.7,NO,Autumn,Synthetic
+EPK00004,2021,1,January,Khyber Pakhtunkhwa,Swat,Mingora,Hepatitis E,Waterborne,70,1,66,2700000,8.5,12.1,40.5,NO,Winter,Synthetic
+EPK00756,2023,6,June,Khyber Pakhtunkhwa,Peshawar,Peshawar,Malaria,Vector-borne,244,0,241,4300000,30.3,1.1,29.3,NO,Summer,Synthetic
+EPK00468,2023,12,December,Khyber Pakhtunkhwa,Peshawar,Peshawar,Cholera,Waterborne,16,0,12,4300000,7.6,19.2,34.7,Unknown,Winter,Synthetic
+EPK00322,2021,9,September,Punjab,Rawalpindi,Rawalpindi,Typhoid,Waterborne,1990,8,1921,5400000,28.2,86.8,67.1,NO,Monsoon,Synthetic
+EPK00006,2021,7,July,Sindh,Karachi,Karachi,Malaria,Vector-borne,5423,11,5274,16000000,34.1,14.7,66.1,YES,Monsoon,Synthetic
+EPK00985,2021,12,December,Khyber Pakhtunkhwa,Peshawar,Peshawar,Leishmaniasis,Vector-borne,50,0,48,4300000,25.8,10.7,50.1,NO,Winter,Synthetic
+EPK00548,2023,11,November,Balochistan,Quetta,Quetta,Diarrhea,Waterborne,903,1,894,2600000,17.8,2.6,36.2,NO,Autumn,Synthetic
+EPK00040,2022,1,January,Sindh,Hyderabad,Hyderabad,Malaria,Vector-borne,216,1,211,2400000,14.7,8.3,30.7,NO,Winter,Synthetic
+EPK00543,2021,12,December,Sindh,Hyderabad,Hyderabad,Dengue,Vector-borne,69,0,65,2400000,13.8,12.5,39.2,NO,Winter,Synthetic
+EPK00243,2021,4,April,Balochistan,Quetta,Quetta,Cholera,Waterborne,29,0,27,2600000,24.8,1.2,32.4,NO,Spring,Synthetic
+EPK00137,2021,8,August,Khyber Pakhtunkhwa,Peshawar,Peshawar,Malaria,Vector-borne,1525,4,1491,4300000,28.6,62.9,58.5,NO,Monsoon,Synthetic
+EPK01197,2023,9,September,Balochistan,Kech,Turbat,Typhoid,Waterborne,144,0,140,1100000,24.3,8.2,30.4,NO,Monsoon,Synthetic
+EPK00809,2023,6,June,Khyber Pakhtunkhwa,Swat,Mingora,Typhoid,Waterborne,644,3,623,2700000,29.6,4.3,38.3,NO,Summer,Synthetic
+EPK00782,2023,10,October,Punjab,Rawalpindi,Rawalpindi,Leishmaniasis,Vector-borne,48,0,44,5400000,27.8,6.4,27.7,NO,Autumn,Synthetic
+EPK01495,2023,2,February,Sindh,Hyderabad,Hyderabad,Typhoid,Waterborne,525,3,508,2400000,18.5,9.7,42.0,YES,Winter,Synthetic
+EPK01138,2022,10,October,Khyber Pakhtunkhwa,Swat,Mingora,Leishmaniasis,Vector-borne,20,0,20,2700000,21.3,15.5,40.6,NO,Autumn,Synthetic
+EPK01378,2023,9,September,Punjab,Lahore,Lahore,Leishmaniasis,Vector-borne,71,0,68,11000000,32.3,129.8,79.7,NO,Monsoon,Synthetic
+EPK00582,2021,9,September,Punjab,Lahore,Lahore,Leishmaniasis,Vector-borne,94,0,92,11000000,31.2,39.4,50.7,NO,Monsoon,Synthetic
+EPK01487,2022,1,January,Khyber Pakhtunkhwa,Peshawar,Peshawar,Dengue,Vector-borne,127,1,124,4300000,9.9,13.3,40.5,NO,Winter,Synthetic
+EPK01168,2021,6,June,Balochistan,Quetta,Quetta,Typhoid,Waterborne,986,4,954,2600000,35.8,1.4,26.6,NO,Summer,Synthetic
+EPK01401,2021,10,October,Balochistan,Kech,Turbat,Malaria,Vector-borne,237,1,233,1100000,23.8,3.7,22.1,NO,Autumn,Synthetic
+EPK00377,2022,3,March,Khyber Pakhtunkhwa,Swat,Mingora,Hepatitis E,Waterborne,67,0,65,2700000,16.7,9.5,45.4,NO,Spring,Synthetic
+EPK00315,2022,8,August,Punjab,Rawalpindi,Rawalpindi,Dengue,Vector-borne,788,7,757,5400000,35.1,155.9,78.5,NO,Monsoon,Synthetic
+EPK00443,2023,9,September,Balochistan,Quetta,Quetta,Hepatitis A,Waterborne,137,0,133,2600000,28.1,2.0,39.2,NO,Monsoon,Synthetic
+EPK00320,2023,9,September,Balochistan,Quetta,Quetta,Cholera,Waterborne,86,1,78,2600000,28.1,2.0,50.0,NO,Monsoon,Synthetic
+EPK01468,2022,1,January,Sindh,Hyderabad,Hyderabad,Hepatitis E,Waterborne,65,0,64,2400000,14.7,3.1,30.7,NO,Winter,Synthetic
+EPK00803,2021,10,October,Punjab,Rawalpindi,Rawalpindi,Cholera,Waterborne,110,2,101,5400000,25.4,3.5,35.0,NO,Autumn,Synthetic
+EPK01141,2023,1,January,Sindh,Karachi,Karachi,Diarrhea,Waterborne,4201,5,4162,16000000,17.4,8.3,36.0,Yes,Winter,Synthetic
+EPK00425,2023,2,February,Punjab,Rawalpindi,Rawalpindi,Hepatitis A,Waterborne,28,0,26,5400000,15.5,12.9,39.0,NO,Winter,Synthetic
+EPK00554,2022,12,December,Punjab,Lahore,Lahore,Hepatitis E,Waterborne,126,1,121,11000000,12.7,2.3,29.1,NO,Winter,Synthetic
+EPK00595,2021,10,October,Khyber Pakhtunkhwa,Swat,Mingora,Dengue,Vector-borne,205,1,200,2700000,19.0,23.3,41.5,NO,Autumn,Synthetic
+EPK00905,2021,9,September,Balochistan,Kech,Turbat,Typhoid,Waterborne,409,3,391,1100000,28.9,4.1,48.2,NO,Monsoon,Synthetic
+EPK00918,2023,5,May,Sindh,Karachi,Karachi,Diarrhea,Waterborne,3334,3,3301,16000000,35.7,6.0,35.1,NO,Summer,Synthetic
+EPK01213,2021,6,June,Punjab,Lahore,Lahore,Hepatitis A,Waterborne,810,0,803,11000000,34.8,9.6,38.0,NO,Summer,Synthetic
+EPK01228,2021,4,April,Punjab,Lahore,Lahore,Hepatitis A,Waterborne,87,0,86,11000000,25.5,8.6,45.3,NO,Spring,Synthetic
+EPK01342,2023,5,May,Balochistan,Quetta,Quetta,Leishmaniasis,Vector-borne,80,0,78,2600000,32.6,0.2,31.8,NO,Summer,Synthetic
+EPK00228,2021,2,February,Sindh,Karachi,Karachi,Hepatitis E,Waterborne,141,1,133,16000000,18.4,9.4,35.4,NO,Winter,Synthetic
+EPK00723,2021,10,October,Sindh,Hyderabad,Hyderabad,Diarrhea,Waterborne,1875,1,1859,2400000,26.8,7.0,36.8,NO,Autumn,Synthetic
+EPK00820,2021,5,May,Punjab,Rawalpindi,Rawalpindi,Diarrhea,Waterborne,1039,1,1027,5400000,33.3,3.4,38.2,NO,Summer,Synthetic
+EPK00991,2022,7,July,Balochistan,Quetta,Quetta,Hepatitis E,Waterborne,209,1,198,2600000,28.6,1.5,52.5,YES,Monsoon,Synthetic
+EPK01099,2021,2,February,Sindh,Karachi,Karachi,Malaria,Vector-borne,195,0,193,16000000,25.8,9.4,35.4,NO,Winter,Synthetic
+EPK00067,2023,11,November,Sindh,Hyderabad,Hyderabad,Hepatitis A,Waterborne,179,0,145,2400000,21.6,2.1,43.0,NO,Autumn,Synthetic
+EPK00394,2022,10,October,Khyber Pakhtunkhwa,Swat,Mingora,Typhoid,Waterborne,433,0,418,2700000,21.3,15.5,40.6,NO,Autumn,Synthetic
+EPK00580,2021,9,September,Balochistan,Quetta,Quetta,Diarrhea,Waterborne,2809,2,2782,2600000,28.1,27.1,39.4,NO,Monsoon,Synthetic
+EPK01001,2021,12,December,Punjab,Lahore,Lahore,Cholera,Waterborne,26,0,26,11000000,11.4,10.6,26.7,No,Winter,Synthetic
+EPK00212,2022,8,August,Punjab,Lahore,Lahore,Cholera,Waterborne,512,7,479,11000000,31.4,8.3,48.9,NO,Monsoon,Synthetic
+EPK01169,2021,9,September,Balochistan,Quetta,Quetta,Malaria,Vector-borne,816,4,792,2600000,28.1,27.1,39.4,NO,Monsoon,Synthetic
+EPK01157,2023,11,November,Balochistan,Quetta,Quetta,Leishmaniasis,Vector-borne,16,0,16,2600000,17.8,2.6,36.2,NO,Autumn,Synthetic
+EPK00537,2023,11,November,Khyber Pakhtunkhwa,Swat,Mingora,Hepatitis E,Waterborne,44,0,43,2700000,15.5,12.3,39.8,NO,Autumn,Synthetic
+EPK00725,2022,2,February,Punjab,Rawalpindi,Rawalpindi,Cholera,Waterborne,17,0,15,5400000,15.5,12.1,43.4,NO,Winter,Synthetic
+EPK00670,2022,5,May,Punjab,Lahore,Lahore,Dengue,Vector-borne,164,2,155,11000000,34.4,34.2,31.9,NO,Summer,Synthetic
+EPK00086,2021,7,July,Khyber Pakhtunkhwa,Swat,Mingora,Typhoid,Waterborne,999,4,968,2700000,29.6,44.4,52.8,NO,Monsoon,Synthetic
+EPK01362,2023,3,March,Balochistan,Kech,Turbat,Malaria,Vector-borne,30,0,271,1100000,18.9,1.1,44.0,NO,Spring,Synthetic
+EPK00273,2023,9,September,Balochistan,Kech,Turbat,Hepatitis E,Waterborne,53,1,50,1100000,24.3,8.3,30.4,NO,Monsoon,Synthetic
+EPK00927,2023,4,April,Punjab,Lahore,Lahore,Cholera,Waterborne,51,0,45,11000000,26.7,2.7,26.1,NO,Spring,Synthetic
+EPK00669,2021,5,May,Khyber Pakhtunkhwa,Peshawar,Peshawar,Malaria,Vector-borne,86,0,82,4300000,29.4,19.7,37.5,NO,Summer,Synthetic
+EPK01363,2022,11,November,Sindh,Karachi,Karachi,Hepatitis A,Waterborne,1673,3,1630,16000000,21.0,5.0,36.1,NO,Autumn,Synthetic
+EPK00631,2022,6,June,Sindh,Hyderabad,Hyderabad,Dengue,Vector-borne,57,1,54,2400000,37.2,4.2,40.8,NO,Summer,Synthetic
+EPK01076,2022,3,March,Khyber Pakhtunkhwa,Swat,Mingora,Leishmaniasis,Vector-borne,130,0,125,2700000,25.8,9.5,45.4,NO,Spring,Synthetic
+EPK01443,2023,5,May,Punjab,Lahore,Lahore,Diarrhea,Waterborne,7305,7,7224,11000000,34.2,6.0,35.1,NO,Summer,Synthetic
+EPK01008,2021,11,November,Balochistan,Kech,Turbat,Dengue,Vector-borne,117,0,115,1100000,15.5,5.3,28.0,NO,Autumn,Synthetic
+EPK00274,2021,3,March,Khyber Pakhtunkhwa,Swat,Mingora,Cholera,Waterborne,3,0,3,2700000,17.7,3.5,40.9,NO,Spring,Synthetic
+EPK00731,2022,5,May,Khyber Pakhtunkhwa,Peshawar,Peshawar,Typhoid,Waterborne,544,2,524,4300000,29.2,6.0,35.5,NO,Summer,Synthetic
+EPK00363,2022,12,December,Balochistan,Quetta,Quetta,Diarrhea,Waterborne,720,0,716,2600000,9.3,2.8,39.2,NO,Winter,Synthetic
+EPK00623,2021,8,August,Punjab,Rawalpindi,Rawalpindi,Typhoid,Waterborne,3238,14,3115,5400000,32.4,71.0,39.2,NO,Monsoon,Synthetic
+EPK00003,2022,11,November,Punjab,Rawalpindi,Rawalpindi,Malaria,Vector-borne,601,3,585,5400000,16.5,12.5,26.8,NO,Autumn,Synthetic
+EPK00007,2022,7,July,Punjab,Lahore,Lahore,Leishmaniasis,Vector-borne,219,0,211,11000000,32.7,79.5,69.1,NO,Monsoon,Synthetic
+EPK00312,2021,3,March,Balochistan,Kech,Turbat,Cholera,Waterborne,3,0,3,1100000,18.2,3.6,45.5,NO,Spring,Synthetic
+EPK00671,2021,10,October,Khyber Pakhtunkhwa,Rawalpindi,Rawalpindi,Hepatitis E,Waterborne,243,2,232,5400000,25.4,3.5,35.0,NO,Autumn,Synthetic
+EPK00950,2023,2,February,Sindh,Karachi,Karachi,Typhoid,Waterborne,1346,10,1292,16000000,17.9,3.2,39.6,NO,Winter,Synthetic
+EPK01490,2023,3,March,Sindh,Hyderabad,Hyderabad,Typhoid,Waterborne,483,3,465,2400000,22.7,3.8,30.2,NO,Spring,Synthetic
+EPK00216,2023,8,August,Punjab,Rawalpindi,Rawalpindi,Dengue,Vector-borne,523,9,502,5400000,30.8,51.0,61.5,YES,Monsoon,Synthetic
+EPK00692,2021,6,June,Sindh,Hyderabad,Hyderabad,Cholera,Waterborne,20,2,17,2400000,25.8,4.0,42.0,NO,Summer,Synthetic
+EPK00028,2023,12,December,Khyber Pakhtunkhwa,Peshawar,Peshawar,Typhoid,Waterborne,262,1,258,4300000,7.6,19.2,34.7,NO,Winter,Synthetic
+EPK01089,2022,8,August,Sindh,Hyderabad,Hyderabad,Typhoid,Waterborne,1248,2,1213,2400000,36.0,8.3,39.2,YES,Monsoon,Synthetic
+EPK01133,2022,6,June,Sindh,Karachi,Karachi,Hepatitis A,Waterborne,1081,3,1058,16000000,39.2,9.4,34.2,NO,Summer,Synthetic
+EPK01177,2022,12,December,Balochistan,Quetta,Quetta,Dengue,Vector-borne,93,0,89,2600000,9.3,2.8,40.9,NO,Winter,Synthetic
+EPK00639,2022,4,April,Sindh,Hyderabad,Hyderabad,Hepatitis E,Waterborne,20,1,18,2400000,30.8,10.3,27.5,NO,Spring,Synthetic
+EPK00760,2021,9,September,Balochistan,Kech,Turbat,Hepatitis E,Waterborne,49,1,46,1100000,25.8,4.1,48.2,NO,Monsoon,Synthetic
+EPK00837,2021,5,May,Sindh,Karachi,Karachi,Diarrhea,Waterborne,14377,12,14227,16000000,34.9,3.4,33.1,NO,Summer,Synthetic
+EPK00625,2021,1,January,Khyber Pakhtunkhwa,Peshawar,Peshawar,Cholera,Waterborne,17,0,15,4300000,8.7,4.6,35.2,NO,Winter,Synthetic
+EPK00860,2021,6,June,Khyber Pakhtunkhwa,Swat,Mingora,Hepatitis A,Waterborne,136,2,131,2700000,32.3,3.1,37.1,NO,Summer,Synthetic
+EPK00257,2021,9,September,Sindh,Karachi,Karachi,Diarrhea,Waterborne,17450,13,17281,16000000,34.1,127.1,67.3,NO,Monsoon,Synthetic
+EPK00026,2023,12,December,Sindh,Hyderabad,Hyderabad,Leishmaniasis,Vector-borne,45,0,43,2400000,17.0,6.0,34.0,NO,Winter,Synthetic
+EPK00337,2023,11,November,Punjab,Rawalpindi,Rawalpindi,Malaria,Vector-borne,305,2,297,5400000,18.7,8.3,33.9,NO,Autumn,Synthetic
+EPK00573,2023,12,December,Punjab,Lahore,Lahore,Diarrhea,Waterborne,3217,1,3180,11000000,12.2,10.5,48.8,NO,Winter,Synthetic
+EPK00048,2023,9,September,Balochistan,Kech,Turbat,Diarrhea,Waterborne,2225,3,2198,1100000,24.3,8.2,30.4,NO,Monsoon,Synthetic
+EPK00107,2022,11,November,Sindh,Karachi,Karachi,Malaria,Vector-borne,1464,8,271,16000000,21.0,5.0,36.1,NO,Autumn,Synthetic
+EPK00350,2021,3,March,Khyber Pakhtunkhwa,Swat,Mingora,Malaria,Vector-borne,75,0,74,2700000,17.7,3.5,40.9,NO,Spring,Synthetic
+EPK00056,2021,12,December,Punjab,Lahore,Lahore,Hepatitis A,Waterborne,117,0,110,11000000,11.4,10.6,26.7,NO,Winter,Synthetic
+EPK00818,2021,6,June,Sindh,Karachi,Karachi,Hepatitis A,Waterborne,1101,3,1079,16000000,37.5,11.3,38.0,NO,Summer,Synthetic
+EPK00214,2022,5,May,Punjab,Lahore,Lahore,Diarrhea,Waterborne,12498,13,12362,11000000,34.4,34.2,31.9,NO,Summer,Synthetic
+EPK00121,2021,8,August,Punjab,Rawalpindi,Rawalpindi,Dengue,Vector-borne,359,2,346,5400000,32.4,71.0,68.3,NO,Monsoon,Synthetic
+EPK00880,2021,8,August,Sindh,Hyderabad,Hyderabad,Hepatitis E,Waterborne,93,1,87,2400000,34.8,32.7,62.0,NO,Monsoon,Synthetic
+EPK00744,2021,5,May,Punjab,Rawalpindi,Rawalpindi,Typhoid,Waterborne,1039,4,1002,5400000,33.3,3.4,38.2,NO,Summer,Synthetic
+EPK00073,2022,10,October,Sindh,Karachi,Karachi,Diarrhea,Waterborne,8367,8,8282,16000000,27.5,15.4,36.8,NO,Autumn,Synthetic
+EPK00789,2023,9,September,Punjab,Rawalpindi,Rawalpindi,Leishmaniasis,Vector-borne,13,0,13,5400000,30.0,30.2,54.7,YES,Monsoon,Synthetic
+EPK01027,2023,6,June,Punjab,Rawalpindi,Rawalpindi,Diarrhea,Waterborne,3703,2,3664,5400000,35.2,7.5,22.2,NO,Summer,Synthetic
+EPK00046,2023,11,November,Punjab,Lahore,Lahore,Diarrhea,Waterborne,8229,4,8137,11000000,17.6,8.3,39.9,NO,Autumn,Synthetic
+EPK01427,2021,9,September,Punjab,Rawalpindi,Rawalpindi,Hepatitis A,Waterborne,393,1,387,5400000,28.2,86.8,67.1,NO,Monsoon,Synthetic
+EPK00524,2023,12,December,Khyber Pakhtunkhwa,Swat,Mingora,Leishmaniasis,Vector-borne,46,0,45,2700000,11.5,16.1,37.7,NO,Winter,Synthetic
+EPK01217,2021,1,January,Punjab,Rawalpindi,Rawalpindi,Malaria,Vector-borne,175,0,170,5400000,10.0,8.3,37.0,NO,Winter,Synthetic
+EPK00800,2022,10,October,Punjab,Lahore,Lahore,Dengue,Vector-borne,337,3,323,11000000,25.0,6.8,20.7,NO,Autumn,Synthetic
+EPK00874,2023,8,August,Sindh,Hyderabad,Hyderabad,Leishmaniasis,Vector-borne,30,0,28,2400000,35.1,28.5,51.1,NO,Monsoon,Synthetic
+EPK00940,2021,2,February,Khyber Pakhtunkhwa,Swat,Mingora,Hepatitis A,Waterborne,30,0,29,2700000,13.2,6.2,41.7,NO,Winter,Synthetic
+EPK00534,2023,6,June,Sindh,Hyderabad,Hyderabad,Malaria,Vector-borne,178,0,170,2400000,36.7,26.2,39.1,NO,Summer,Synthetic
+EPK01146,2023,10,October,Balochistan,Quetta,Quetta,Typhoid,Waterborne,792,1,763,2600000,21.8,4.1,32.9,NO,Autumn,Synthetic
+EPK00604,2021,6,June,Balochistan,Kech,Turbat,Dengue,Vector-borne,7,0,6,1100000,33.5,6.8,32.8,NO,Summer,Synthetic
+EPK00466,2022,4,April,Punjab,Rawalpindi,Rawalpindi,Malaria,Vector-borne,131,0,129,5400000,26.4,4.9,37.7,NO,Spring,Synthetic
+EPK00825,2021,5,May,Punjab,Rawalpindi,Rawalpindi,Leishmaniasis,Vector-borne,123,0,117,5400000,33.3,3.4,38.2,NO,Summer,Synthetic
+EPK01290,2023,3,March,Khyber Pakhtunkhwa,Peshawar,Peshawar,Hepatitis E,Waterborne,71,1,67,4300000,16.1,7.0,51.4,NO,Spring,Synthetic
+EPK00786,2023,10,October,Khyber Pakhtunkhwa,Swat,Mingora,Hepatitis A,Waterborne,174,1,145,2700000,24.8,11.6,54.2,NO,Autumn,Synthetic
+EPK00959,2022,12,December,Khyber Pakhtunkhwa,Swat,Mingora,Typhoid,Waterborne,175,0,166,2700000,10.7,18.2,41.4,NO,Winter,Synthetic
+EPK00061,2021,9,September,Khyber Pakhtunkhwa,Peshawar,Peshawar,Cholera,Waterborne,190,2,177,4300000,25.5,56.4,55.1,NO,Monsoon,Synthetic
+EPK01108,2022,4,April,Sindh,Hyderabad,Hyderabad,Hepatitis A,Waterborne,69,0,69,2400000,30.8,10.3,27.5,NO,Spring,Synthetic
+EPK00093,2023,9,September,Punjab,Rawalpindi,Rawalpindi,Typhoid,Waterborne,3446,8,3336,5400000,30.0,30.2,54.7,YES,Monsoon,Synthetic
+EPK00667,2023,8,August,Punjab,Rawalpindi,Rawalpindi,Hepatitis E,Waterborne,355,1,340,5400000,30.8,51.0,61.5,YES,Monsoon,Synthetic
+EPK00794,2021,5,May,Balochistan,Kech,Turbat,Malaria,Vector-borne,48,0,46,1100000,28.3,1.4,33.0,NO,Summer,Synthetic
+EPK00195,2023,7,July,Sindh,Karachi,Karachi,Malaria,Vector-borne,3139,7,3070,16000000,34.0,26.7,51.1,NO,Monsoon,Synthetic
+EPK00281,2023,12,December,Khyber Pakhtunkhwa,Peshawar,Peshawar,Leishmaniasis,Vector-borne,71,0,67,4300000,7.6,19.2,34.7,NO,Winter,Synthetic
+EPK00696,2023,5,May,Punjab,Rawalpindi,Rawalpindi,Cholera,Waterborne,79,2,75,5400000,32.1,16.2,41.2,NO,Summer,Synthetic
+EPK00360,2023,6,June,Balochistan,Kech,Turbat,Typhoid,Waterborne,247,2,241,1100000,30.9,2.3,39.3,NO,Summer,Synthetic
+EPK00520,2023,7,July,Punjab,Rawalpindi,Rawalpindi,Dengue,Vector-borne,234,1,229,5400000,35.9,15.9,57.9,YES,Monsoon,Synthetic
+EPK01243,2021,10,October,Punjab,Lahore,Lahore,Typhoid,Waterborne,2587,13,2509,11000000,24.1,13.3,39.7,NO,Autumn,Synthetic
+EPK01456,2021,2,February,Balochistan,Kech,Turbat,Dengue,Vector-borne,39,0,39,1100000,14.0,2.1,39.3,NO,Winter,Synthetic
+EPK00183,2021,1,January,Balochistan,Quetta,Quetta,Hepatitis A,Waterborne,41,1,40,2600000,13.2,2.2,30.7,NO,Winter,Synthetic
+EPK01035,2023,11,November,Sindh,Karachi,Karachi,Cholera,Waterborne,258,1,247,16000000,20.4,11.3,43.0,NO,Autumn,Synthetic
+EPK00111,2023,5,May,Punjab,Lahore,Lahore,Hepatitis A,Waterborne,370,0,364,11000000,34.2,6.0,35.1,NO,Summer,Synthetic
+EPK00043,2022,4,April,Khyber Pakhtunkhwa,Swat,Mingora,Hepatitis E,Waterborne,22,0,21,2700000,25.8,13.7,34.7,NO,Spring,Synthetic
+EPK00926,2023,8,August,Sindh,Hyderabad,Hyderabad,Typhoid,Waterborne,1163,4,1125,2400000,35.1,28.5,51.1,NO,Monsoon,Synthetic
+EPK00205,2023,10,October,Sindh,Hyderabad,Hyderabad,Diarrhea,Waterborne,1911,3,1890,2400000,29.5,7.5,36.1,NO,Autumn,Synthetic
+EPK01120,2021,1,January,Sindh,Hyderabad,Hyderabad,Leishmaniasis,Vector-borne,17,0,17,2400000,13.7,7.9,42.2,NO,Winter,Synthetic
+EPK00053,2023,1,January,Khyber Pakhtunkhwa,Swat,Mingora,Malaria,Vector-borne,174,0,170,2700000,7.4,17.5,30.9,NO,Winter,Synthetic
+EPK00546,2021,2,February,Sindh,Karachi,Karachi,Leishmaniasis,Vector-borne,75,0,73,16000000,18.4,9.4,35.4,NO,Winter,Synthetic
+EPK01326,2023,10,October,Sindh,Hyderabad,Hyderabad,Dengue,Vector-borne,148,2,143,2400000,29.5,7.5,36.1,NO,Autumn,Synthetic
+EPK00906,2021,11,November,Punjab,Rawalpindi,Rawalpindi,Malaria,Vector-borne,517,2,506,5400000,18.3,11.0,36.7,NO,Autumn,Synthetic
+EPK01031,2023,2,February,Punjab,Rawalpindi,Rawalpindi,Leishmaniasis,Vector-borne,56,1,52,5400000,15.5,12.9,39.0,NO,Winter,Synthetic
+EPK01081,2021,3,March,Balochistan,Quetta,Quetta,Dengue,Vector-borne,21,0,19,2600000,19.7,3.6,39.2,NO,Spring,Synthetic
+EPK00184,2022,12,December,Punjab,Lahore,Lahore,Cholera,Waterborne,25,3,22,11000000,12.7,2.3,29.1,NO,Winter,Synthetic
+EPK00138,2023,4,April,Balochistan,Quetta,Quetta,Hepatitis A,Waterborne,80,0,78,2600000,26.7,4.7,39.3,NO,Spring,Synthetic
+EPK00983,2021,5,May,Khyber Pakhtunkhwa,Quetta,Quetta,Dengue,Vector-borne,34,0,32,2600000,32.5,9.1,35.0,NO,Summer,Synthetic
+EPK00081,2021,11,November,Khyber Pakhtunkhwa,Peshawar,Peshawar,Leishmaniasis,Vector-borne,30,0,30,4300000,14.0,14.0,39.7,NO,Autumn,Synthetic
+EPK01223,2022,10,October,Khyber Pakhtunkhwa,Peshawar,Peshawar,Hepatitis E,Waterborne,221,2,211,4300000,26.8,15.0,44.6,NO,Autumn,Synthetic
+EPK00106,2022,3,March,Sindh,Karachi,Karachi,Hepatitis A,Waterborne,341,1,334,16000000,23.2,2.7,37.7,NO,Spring,Synthetic
+EPK00542,2023,11,November,Khyber Pakhtunkhwa,Swat,Mingora,Cholera,Waterborne,14,0,12,2700000,15.5,12.3,39.8,NO,Autumn,Synthetic
+EPK01481,2022,12,December,Sindh,Karachi,Karachi,Hepatitis A,Waterborne,952,1,930,16000000,18.2,8.8,25.9,NO,Winter,Synthetic
+EPK00481,2023,2,February,Punjab,Lahore,Lahore,Hepatitis E,Waterborne,105,0,98,11000000,16.3,19.8,47.8,NO,Winter,Synthetic
+EPK00166,2022,6,June,Khyber Pakhtunkhwa,Peshawar,Peshawar,Hepatitis E,Waterborne,176,0,172,4300000,31.3,5.8,35.0,NO,Summer,Synthetic
+EPK00249,2022,5,May,Balochistan,Quetta,Quetta,Hepatitis A,Waterborne,85,0,83,2600000,31.8,2.3,35.5,NO,Summer,Synthetic
+EPK00308,2021,3,March,Balochistan,Quetta,Quetta,Diarrhea,Waterborne,983,0,971,2600000,19.7,8.3,39.2,Unknown,Spring,Synthetic
+EPK00447,2022,2,February,Khyber Pakhtunkhwa,Peshawar,Peshawar,Dengue,Vector-borne,43,0,42,4300000,11.5,3.6,38.6,NO,Winter,Synthetic
+EPK00755,2023,7,July,Punjab,Lahore,Lahore,Hepatitis E,Waterborne,1365,11,1294,11000000,35.3,100.1,74.5,NO,Monsoon,Synthetic
+EPK00335,2022,4,April,Sindh,Karachi,Karachi,Cholera,Waterborne,91,3,84,16000000,30.8,3.7,32.2,NO,Spring,Synthetic
+EPK00098,2023,6,June,Balochistan,Quetta,Quetta,Hepatitis A,Waterborne,341,1,337,2600000,31.0,5.5,40.2,YES,Summer,Synthetic
+EPK01079,2022,3,March,Punjab,Rawalpindi,Rawalpindi,Dengue,Vector-borne,38,0,38,5400000,20.5,3.9,28.5,NO,Spring,Synthetic
+EPK00738,2021,4,April,Punjab,Lahore,Lahore,Typhoid,Waterborne,1343,4,1301,11000000,25.5,8.6,45.3,NO,Spring,Synthetic
+EPK00847,2022,4,April,Punjab,Lahore,Lahore,Hepatitis A,Waterborne,442,0,436,11000000,27.4,9.0,27.3,NO,Spring,Synthetic
+EPK01236,2021,7,July,Khyber Pakhtunkhwa,Peshawar,Peshawar,Hepatitis A,Waterborne,773,0,761,4300000,31.2,75.7,63.1,YES,Monsoon,Synthetic
+EPK00103,2023,2,February,Punjab,Rawalpindi,Rawalpindi,Dengue,Vector-borne,64,0,61,5400000,25.8,12.9,39.0,NO,Winter,Synthetic
+EPK00435,2021,1,January,Balochistan,Quetta,Quetta,Diarrhea,Waterborne,614,0,608,2600000,13.2,2.2,30.7,NO,Winter,Synthetic
+EPK00075,2023,10,October,Balochistan,Quetta,Quetta,Hepatitis A,Waterborne,121,0,121,2600000,21.8,4.1,32.9,NO,Autumn,Synthetic
+EPK01353,2021,7,July,Khyber Pakhtunkhwa,Swat,Mingora,Cholera,Waterborne,113,4,105,2700000,29.6,44.4,52.8,NO,Monsoon,Synthetic
+EPK00887,2021,3,March,Punjab,Rawalpindi,Rawalpindi,Cholera,Waterborne,29,1,28,5400000,21.7,5.1,39.2,NO,Spring,Synthetic
+EPK01372,2022,8,August,Khyber Pakhtunkhwa,Peshawar,Peshawar,Malaria,Vector-borne,1580,1,1551,4300000,27.1,162.3,93.7,NO,Monsoon,Synthetic
+EPK00303,2021,4,April,Khyber Pakhtunkhwa,Swat,Mingora,Diarrhea,Waterborne,2276,2,2237,2700000,25.8,4.9,42.6,NO,Spring,Synthetic
+EPK01275,2023,4,April,Khyber Pakhtunkhwa,Peshawar,Peshawar,Dengue,Vector-borne,46,0,45,4300000,23.1,8.3,38.2,NO,Spring,Synthetic
+EPK01234,2021,9,September,Khyber Pakhtunkhwa,Peshawar,Peshawar,Dengue,Vector-borne,470,3,454,4300000,25.5,56.4,55.1,NO,Monsoon,Synthetic
+EPK00763,2023,9,September,Khyber Pakhtunkhwa,Swat,Mingora,Diarrhea,Waterborne,3034,3,2999,2700000,28.3,11.5,40.9,NO,Monsoon,Synthetic
+EPK00734,2021,8,August,Punjab,Rawalpindi,Rawalpindi,Malaria,Vector-borne,1701,8,1669,5400000,32.4,71.0,68.3,NO,Monsoon,Synthetic
+EPK00389,2023,8,August,Punjab,Lahore,Lahore,Diarrhea,Waterborne,15618,16,15453,11000000,31.2,17.9,50.0,NO,Monsoon,Synthetic
+EPK00236,2022,9,September,Punjab,Lahore,Lahore,Hepatitis E,Waterborne,578,9,548,11000000,28.4,44.4,48.6,NO,Monsoon,Synthetic
+EPK01264,2023,12,December,Sindh,Hyderabad,Hyderabad,Hepatitis E,Waterborne,50,0,50,2400000,17.0,6.0,34.0,NO,Winter,Synthetic
+EPK00268,2021,2,February,Punjab,Rawalpindi,Rawalpindi,Hepatitis E,Waterborne,208,2,197,5400000,15.3,13.8,42.5,YES,Winter,Synthetic
+EPK00306,2022,5,May,Khyber Pakhtunkhwa,Swat,Mingora,Leishmaniasis,Vector-borne,86,1,81,2700000,27.3,8.3,39.2,NO,Summer,Synthetic
+EPK00118,2023,9,September,Khyber Pakhtunkhwa,Swat,Mingora,Hepatitis A,Waterborne,278,1,273,2700000,28.3,11.5,40.9,NO,Monsoon,Synthetic
+EPK01222,2022,7,July,Sindh,Hyderabad,Hyderabad,Malaria,Vector-borne,261,1,252,2400000,33.8,17.7,51.1,NO,Monsoon,Synthetic
+EPK00674,2022,5,May,Khyber Pakhtunkhwa,Swat,Mingora,Hepatitis A,Waterborne,117,0,117,2700000,27.3,12.6,32.9,NO,Summer,Synthetic
+EPK00250,2021,10,October,Sindh,Karachi,Karachi,Malaria,Vector-borne,1762,6,1717,16000000,29.5,2.3,44.5,NO,Autumn,Synthetic
+EPK01101,2022,1,January,Punjab,Rawalpindi,Rawalpindi,Diarrhea,Waterborne,2399,2,2372,5400000,11.5,15.5,38.9,NO,Winter,Synthetic
+EPK01086,2023,4,April,Balochistan,Quetta,Quetta,Diarrhea,Waterborne,1916,1,1893,2600000,26.7,4.7,39.3,NO,Spring,Synthetic
+EPK00072,2022,1,January,Khyber Pakhtunkhwa,Swat,Mingora,Typhoid,Waterborne,420,0,405,2700000,9.7,6.4,25.6,YES,Winter,Synthetic
+EPK00095,2021,6,June,Khyber Pakhtunkhwa,Swat,Mingora,Leishmaniasis,Vector-borne,7,0,48,2700000,32.3,3.1,37.1,NO,Summer,Synthetic
+EPK01285,2022,3,March,Punjab,Rawalpindi,Rawalpindi,Malaria,Vector-borne,105,0,102,5400000,20.5,3.9,28.5,NO,Spring,Synthetic
+EPK00034,2023,2,February,Balochistan,Kech,Turbat,Typhoid,Waterborne,35,0,31,1100000,12.5,0.3,35.0,NO,Winter,Synthetic
+EPK01109,2023,4,April,Sindh,Karachi,Karachi,Diarrhea,Waterborne,4336,4,4282,16000000,30.4,5.3,36.7,NO,Spring,Synthetic
+EPK00449,2023,1,January,Balochistan,Kech,Turbat,Typhoid,Waterborne,101,1,98,1100000,10.9,0.8,33.4,NO,Winter,Synthetic
+EPK00446,2023,3,March,Balochistan,Kech,Turbat,Dengue,Vector-borne,4,0,4,1100000,18.9,1.1,39.2,NO,Spring,Synthetic
+EPK00772,2021,12,December,Balochistan,Quetta,Quetta,Cholera,Waterborne,5,0,5,2600000,11.5,1.5,22.9,NO,Winter,Synthetic
+EPK00717,2022,6,June,Sindh,Karachi,Karachi,Typhoid,Waterborne,8585,24,8294,16000000,39.2,9.4,34.2,NO,Summer,Synthetic
+EPK01453,2023,4,April,Balochistan,Kech,Turbat,Dengue,Vector-borne,14,0,14,1100000,26.1,0.8,43.0,NO,Spring,Synthetic
+EPK01408,2022,1,January,Khyber Pakhtunkhwa,Peshawar,Peshawar,Hepatitis A,Waterborne,138,0,135,4300000,9.9,13.3,40.5,NO,Winter,Synthetic
+EPK01091,2022,12,December,Khyber Pakhtunkhwa,Peshawar,Peshawar,Typhoid,Waterborne,475,2,456,4300000,9.7,11.2,38.3,NO,Winter,Synthetic
+EPK01042,2021,8,August,Khyber Pakhtunkhwa,Swat,Mingora,Dengue,Vector-borne,338,2,120,2700000,29.5,166.3,91.8,NO,Monsoon,Synthetic
+EPK00078,2021,3,March,Punjab,Lahore,Lahore,Malaria,Vector-borne,208,0,205,11000000,21.7,4.3,33.8,NO,Spring,Synthetic
+EPK00085,2021,5,May,Balochistan,Quetta,Quetta,Hepatitis A,Waterborne,132,0,130,2600000,32.5,9.1,35.0,NO,Summer,Synthetic
+EPK00845,2023,2,February,Punjab,Lahore,Lahore,Malaria,Vector-borne,213,1,208,11000000,16.3,19.8,47.8,NO,Winter,Synthetic
+EPK00083,2022,9,September,Punjab,Rawalpindi,Rawalpindi,Cholera,Waterborne,99,2,94,5400000,30.6,7.8,52.9,NO,Monsoon,Synthetic
+EPK00458,2023,3,March,Punjab,Rawalpindi,Rawalpindi,Typhoid,Waterborne,518,6,495,5400000,21.0,14.8,43.5,NO,Spring,Synthetic
+EPK01392,2021,11,November,Sindh,Hyderabad,Hyderabad,Diarrhea,Waterborne,1531,3,3042,2400000,22.2,0.7,26.3,NO,Autumn,Synthetic
+EPK00677,2021,7,July,Balochistan,Quetta,Quetta,Hepatitis E,Waterborne,54,0,54,2600000,32.5,22.5,50.9,NO,Monsoon,Synthetic
+EPK01432,2021,9,September,Sindh,Karachi,Karachi,Dengue,Vector-borne,1683,8,1612,16000000,34.1,127.1,67.3,No,Monsoon,Synthetic
+EPK01084,2021,8,August,Khyber Pakhtunkhwa,Swat,Mingora,Typhoid,Waterborne,2195,7,2110,2700000,29.5,166.3,91.8,NO,Monsoon,Synthetic
+EPK00437,2023,10,October,Balochistan,Kech,Turbat,Hepatitis E,Waterborne,40,0,39,1100000,26.5,3.8,41.5,NO,Autumn,Synthetic
+EPK00771,2021,8,August,Balochistan,Kech,Turbat,Diarrhea,Waterborne,2007,1,1988,1100000,32.6,44.3,66.6,NO,Monsoon,Synthetic
+EPK00645,2023,6,June,Sindh,Karachi,Karachi,Typhoid,Waterborne,8697,29,8401,16000000,36.2,4.5,27.1,NO,Summer,Synthetic
+EPK00949,2023,3,March,Punjab,Lahore,Lahore,Typhoid,Waterborne,1772,5,1713,11000000,22.8,8.7,40.1,NO,Spring,Synthetic
+EPK00917,2022,7,July,Punjab,Rawalpindi,Rawalpindi,Dengue,Vector-borne,176,2,169,5400000,33.0,42.3,46.2,NO,Monsoon,Synthetic
+EPK01204,2022,2,February,Khyber Pakhtunkhwa,Peshawar,Peshawar,Leishmaniasis,Vector-borne,91,0,85,4300000,11.5,3.6,38.6,NO,Winter,Synthetic
+EPK00405,2022,10,October,Balochistan,Kech,Turbat,Dengue,Vector-borne,72,0,71,1100000,20.8,2.9,31.6,NO,Autumn,Synthetic
+EPK01316,2021,12,December,Punjab,Rawalpindi,Rawalpindi,Typhoid,Waterborne,342,0,330,5400000,12.1,4.8,32.3,NO,Winter,Synthetic
+EPK00945,2023,3,March,Punjab,Lahore,Lahore,Hepatitis A,Waterborne,345,1,145,11000000,22.8,8.7,40.1,NO,Spring,Synthetic
+EPK01143,2023,1,January,Sindh,Karachi,Karachi,Hepatitis E,Waterborne,324,0,307,16000000,17.4,8.3,36.0,YES,Winter,Synthetic
+EPK00105,2023,2,February,Balochistan,Quetta,Quetta,Typhoid,Waterborne,169,0,160,2600000,13.5,3.8,39.6,NO,Winter,Synthetic
+EPK00610,2022,5,May,Punjab,Rawalpindi,Rawalpindi,Typhoid,Waterborne,1064,4,1030,5400000,31.6,6.4,40.1,NO,Summer,Synthetic
+EPK00842,2021,7,July,Sindh,Hyderabad,Hyderabad,Dengue,Vector-borne,83,1,79,2400000,35.4,51.5,52.0,NO,Monsoon,Synthetic
+EPK00689,2023,8,August,Balochistan,Kech,Turbat,Typhoid,Waterborne,399,2,386,1100000,29.8,9.6,51.3,NO,Monsoon,Synthetic
+EPK01489,2023,2,February,Sindh,Hyderabad,Hyderabad,Dengue,Vector-borne,57,1,54,2400000,18.5,9.7,42.0,YES,Winter,Synthetic
+EPK00943,2023,12,December,Balochistan,Quetta,Quetta,Hepatitis E,Waterborne,31,0,29,2600000,11.6,7.6,31.4,NO,Winter,Synthetic
+EPK00063,2022,9,September,Sindh,Hyderabad,Hyderabad,Cholera,Waterborne,157,5,147,2400000,33.6,94.6,67.9,NO,Monsoon,Synthetic
+EPK00282,2022,11,November,Balochistan,Quetta,Quetta,Diarrhea,Waterborne,1100,0,1088,2600000,15.0,8.3,26.1,NO,Autumn,Synthetic
+EPK00779,2022,9,September,Balochistan,Quetta,Quetta,Malaria,Vector-borne,362,3,352,2600000,28.4,7.0,55.4,NO,Monsoon,Synthetic
+EPK01023,2021,5,May,Sindh,Hyderabad,Hyderabad,Malaria,Vector-borne,115,0,271,2400000,33.1,6.8,37.7,NO,Summer,Synthetic
+EPK00239,2022,5,May,Punjab,Lahore,Lahore,Hepatitis A,Waterborne,180,0,176,11000000,34.4,8.3,39.2,NO,Summer,Synthetic
+EPK00224,2023,8,August,Punjab,Rawalpindi,Rawalpindi,Diarrhea,Waterborne,24140,19,23875,5400000,30.8,51.0,61.5,YES,Monsoon,Synthetic
+EPK00146,2021,7,July,Khyber Pakhtunkhwa,Peshawar,Peshawar,Cholera,Waterborne,248,4,232,4300000,31.2,75.7,63.1,YES,Monsoon,Synthetic
+EPK01411,2021,1,January,Khyber Pakhtunkhwa,Swat,Mingora,Leishmaniasis,Vector-borne,25,0,23,2700000,8.5,12.1,40.5,NO,Winter,Synthetic
+EPK00374,2021,10,October,Khyber Pakhtunkhwa,Peshawar,Peshawar,Dengue,Vector-borne,356,2,348,4300000,23.3,14.9,52.7,NO,Autumn,Synthetic
+EPK00119,2021,3,March,Balochistan,Quetta,Quetta,Hepatitis A,Waterborne,50,0,50,2600000,19.7,3.6,27.2,NO,Spring,Synthetic
+EPK01250,2022,8,August,Khyber Pakhtunkhwa,Peshawar,Peshawar,Cholera,Waterborne,379,6,351,4300000,27.1,162.3,39.2,NO,Monsoon,Synthetic
+EPK00251,2022,4,April,Khyber Pakhtunkhwa,Peshawar,Peshawar,Diarrhea,Waterborne,5024,5,4965,4300000,22.4,9.8,40.1,NO,Spring,Synthetic
+EPK01457,2021,4,April,Punjab,Rawalpindi,Rawalpindi,Hepatitis E,Waterborne,129,0,123,5400000,27.5,19.6,36.1,NO,Spring,Synthetic
+EPK01235,2021,3,March,Sindh,Hyderabad,Hyderabad,Hepatitis E,Waterborne,41,0,38,2400000,21.8,1.7,37.8,NO,Spring,Synthetic
+EPK01167,2023,7,July,Sindh,Karachi,Karachi,Diarrhea,Waterborne,23733,33,23443,16000000,34.0,26.7,51.1,NO,Monsoon,Synthetic
+EPK00010,2022,8,August,Sindh,Hyderabad,Hyderabad,Dengue,Vector-borne,190,1,184,2400000,36.0,51.5,58.4,YES,Monsoon,Synthetic
+EPK00450,2021,12,December,Balochistan,Quetta,Quetta,Leishmaniasis,Vector-borne,43,0,42,2600000,11.5,1.5,39.2,NO,Winter,Synthetic
+EPK00894,2022,10,October,Sindh,Hyderabad,Hyderabad,Typhoid,Waterborne,263,1,255,2400000,28.1,18.4,40.4,NO,Autumn,Synthetic
+EPK00709,2021,12,December,Khyber Pakhtunkhwa,Peshawar,Peshawar,Dengue,Vector-borne,273,3,266,4300000,9.8,10.7,50.1,NO,Winter,Synthetic
+EPK00256,2023,11,November,Balochistan,Kech,Turbat,Cholera,Waterborne,15,0,14,1100000,14.4,3.9,31.9,NO,Autumn,Synthetic
+EPK00594,2022,2,February,Sindh,Hyderabad,Hyderabad,Diarrhea,Waterborne,833,1,826,2400000,17.3,15.6,40.5,NO,Winter,Synthetic
+EPK00390,2021,9,September,Punjab,Lahore,Lahore,Typhoid,Waterborne,2382,10,2320,11000000,31.2,39.4,39.2,NO,Monsoon,Synthetic
+EPK00969,2023,12,December,Balochistan,Kech,Turbat,Diarrhea,Waterborne,634,0,3042,1100000,12.4,4.8,34.6,NO,Winter,Synthetic
+EPK01211,2021,3,March,Punjab,Lahore,Lahore,Diarrhea,Waterborne,3385,7,3334,11000000,21.7,4.3,33.8,NO,Spring,Synthetic
+EPK00558,2023,4,April,Balochistan,Kech,Turbat,Leishmaniasis,Vector-borne,15,0,15,1100000,26.1,0.8,43.0,NO,Spring,Synthetic
+EPK01300,2021,3,March,Punjab,Rawalpindi,Rawalpindi,Typhoid,Waterborne,757,4,578,5400000,21.7,5.1,39.2,NO,Spring,Synthetic
+EPK00850,2023,11,November,Balochistan,Kech,Turbat,Dengue,Vector-borne,151,0,150,1100000,14.4,3.9,31.9,NO,Autumn,Synthetic
+EPK00461,2023,11,November,Balochistan,Quetta,Quetta,Hepatitis A,Waterborne,73,1,67,2600000,17.8,2.6,36.2,NO,Autumn,Synthetic
+EPK00724,2021,3,March,Khyber Pakhtunkhwa,Swat,Mingora,Leishmaniasis,Vector-borne,52,1,49,2700000,17.7,3.5,40.9,NO,Spring,Synthetic
+EPK01394,2022,8,August,Sindh,Karachi,Karachi,Leishmaniasis,Vector-borne,87,0,83,16000000,36.0,55.3,62.6,YES,Monsoon,Synthetic
+EPK00145,2023,8,August,Sindh,Hyderabad,Hyderabad,Malaria,Vector-borne,386,1,379,2400000,35.1,28.5,51.1,NO,Monsoon,Synthetic
+EPK00502,2022,6,June,Punjab,Lahore,Lahore,Diarrhea,Waterborne,14834,12,14672,11000000,34.2,8.3,29.4,NO,Summer,Synthetic
+EPK01107,2021,2,February,Balochistan,Quetta,Quetta,Diarrhea,Waterborne,719,0,713,2600000,11.1,1.1,38.2,NO,Winter,Synthetic
+EPK00740,2023,11,November,Punjab,Rawalpindi,Rawalpindi,Leishmaniasis,Vector-borne,30,0,26,5400000,18.7,5.5,33.9,NO,Autumn,Synthetic
+EPK01499,2022,9,September,Khyber Pakhtunkhwa,Swat,Mingora,Malaria,Vector-borne,1028,1,1017,2700000,26.2,32.3,50.7,YES,Monsoon,Synthetic
+EPK00732,2022,5,May,Balochistan,Quetta,Quetta,Malaria,Vector-borne,79,0,78,2600000,31.8,2.3,35.5,NO,Summer,Synthetic
+EPK00540,2022,10,October,Khyber Pakhtunkhwa,Swat,Mingora,Dengue,Vector-borne,144,3,136,2700000,21.3,15.5,40.6,NO,Autumn,Synthetic
+EPK00178,2022,7,July,Sindh,Hyderabad,Hyderabad,Hepatitis A,Waterborne,165,0,160,2400000,33.8,17.7,51.1,NO,Monsoon,Synthetic
+EPK01459,2021,9,September,Khyber Pakhtunkhwa,Peshawar,Peshawar,Diarrhea,Waterborne,4232,4,4186,4300000,25.5,56.4,55.1,NO,Monsoon,Synthetic
+EPK00698,2021,6,June,Khyber Pakhtunkhwa,Peshawar,Peshawar,Cholera,Waterborne,69,0,45,4300000,34.0,7.3,35.5,NO,Summer,Synthetic
+EPK01325,2021,1,January,Punjab,Lahore,Lahore,Hepatitis A,Waterborne,149,1,147,11000000,12.5,2.9,41.4,NO,Winter,Synthetic
+EPK01056,2022,3,March,Punjab,Rawalpindi,Rawalpindi,Cholera,Waterborne,12,0,12,5400000,20.5,3.9,28.5,NO,Spring,Synthetic
+EPK00999,2021,11,November,Balochistan,Quetta,Quetta,Hepatitis E,Waterborne,83,0,77,2600000,16.1,1.4,26.5,NO,Autumn,Synthetic
+EPK00910,2023,9,September,Balochistan,Quetta,Quetta,Leishmaniasis,Vector-borne,17,0,16,2600000,28.1,2.0,50.0,NO,Monsoon,Synthetic
+EPK00008,2021,7,July,Balochistan,Kech,Turbat,Cholera,Waterborne,25,0,45,1100000,29.9,25.3,68.2,NO,Monsoon,Synthetic
+EPK01030,2022,5,May,Khyber Pakhtunkhwa,Peshawar,Peshawar,Cholera,Waterborne,93,0,87,4300000,29.2,6.0,35.5,NO,Summer,Synthetic
+EPK00668,2023,11,November,Punjab,Rawalpindi,Rawalpindi,Cholera,Waterborne,66,0,62,5400000,18.7,5.5,33.9,NO,Autumn,Synthetic
+EPK01170,2023,2,February,Balochistan,Quetta,Quetta,Malaria,Vector-borne,142,0,141,2600000,13.5,3.8,39.6,NO,Winter,Synthetic
+EPK00358,2022,8,August,Punjab,Lahore,Lahore,Dengue,Vector-borne,806,5,777,11000000,31.4,22.8,48.9,NO,Monsoon,Synthetic
+EPK00784,2022,5,May,Sindh,Hyderabad,Hyderabad,Leishmaniasis,Vector-borne,42,0,41,2400000,34.8,9.3,29.7,NO,Summer,Synthetic
+EPK00736,2022,7,July,Balochistan,Kech,Turbat,Hepatitis A,Waterborne,82,0,80,1100000,28.2,21.6,61.2,YES,Monsoon,Synthetic
+EPK00330,2023,7,July,Balochistan,Kech,Turbat,Malaria,Vector-borne,243,2,237,1100000,31.8,33.5,56.7,NO,Monsoon,Synthetic
+EPK01062,2021,12,December,Punjab,Lahore,Lahore,Typhoid,Waterborne,974,3,944,11000000,11.4,10.6,26.7,NO,Winter,Synthetic
+EPK01158,2021,4,April,Balochistan,Quetta,Quetta,Hepatitis A,Waterborne,29,0,28,2600000,24.8,1.2,32.4,NO,Spring,Synthetic
+EPK01126,2021,6,June,Punjab,Lahore,Lahore,Malaria,Vector-borne,901,4,879,11000000,25.8,9.6,38.0,NO,Summer,Synthetic
+EPK00259,2022,3,March,Sindh,Hyderabad,Hyderabad,Malaria,Vector-borne,23,0,23,2400000,22.9,11.2,36.8,NO,Spring,Synthetic
+EPK01188,2021,11,November,Khyber Pakhtunkhwa,Swat,Mingora,Typhoid,Waterborne,402,0,385,2700000,17.0,7.8,36.4,NO,Autumn,Synthetic
+EPK00373,2022,8,August,Khyber Pakhtunkhwa,Swat,Mingora,Leishmaniasis,Vector-borne,22,0,20,2700000,31.0,55.5,52.3,YES,Monsoon,Synthetic
+EPK01112,2021,10,October,Punjab,Rawalpindi,Rawalpindi,Dengue,Vector-borne,555,2,538,5400000,25.4,3.5,35.0,NO,Autumn,Synthetic
+EPK00937,2022,8,August,Sindh,Karachi,Karachi,Dengue,Vector-borne,1041,10,120,16000000,36.0,55.3,62.6,YES,Monsoon,Synthetic
+EPK00143,2023,2,February,Balochistan,Quetta,Quetta,Hepatitis A,Waterborne,34,0,33,2600000,13.5,3.8,39.6,NO,Winter,Synthetic
+EPK00526,2021,5,May,Balochistan,Kech,Turbat,Hepatitis E,Waterborne,30,1,27,1100000,28.3,1.4,33.0,NO,Summer,Synthetic
+EPK01147,2022,12,December,Sindh,Hyderabad,Hyderabad,Malaria,Vector-borne,172,0,168,2400000,14.7,8.3,35.6,NO,Winter,Synthetic
+EPK01019,2022,5,May,Punjab,Rawalpindi,Rawalpindi,Hepatitis E,Waterborne,95,0,92,5400000,31.6,6.4,40.1,NO,Summer,Synthetic
+EPK01492,2021,7,July,Balochistan,Quetta,Quetta,Typhoid,Waterborne,344,0,337,2600000,32.5,22.5,50.9,NO,Monsoon,Synthetic
+EPK01436,2022,11,November,Sindh,Karachi,Karachi,Typhoid,Waterborne,788,1,760,16000000,21.0,5.0,36.1,NO,Autumn,Synthetic
+EPK00441,2022,5,May,Sindh,Karachi,Karachi,Cholera,Waterborne,293,2,277,16000000,32.8,9.9,38.5,NO,Summer,Synthetic
+EPK00532,2022,9,September,Sindh,Karachi,Karachi,Malaria,Vector-borne,7399,18,7235,16000000,34.5,41.2,48.8,YES,Monsoon,Synthetic
+EPK01212,2022,2,February,Punjab,Rawalpindi,Rawalpindi,Hepatitis A,Waterborne,69,0,68,5400000,15.5,12.1,43.4,NO,Winter,Synthetic
+EPK00227,2023,4,April,Sindh,Karachi,Karachi,Typhoid,Waterborne,1150,2,1119,16000000,30.4,5.3,36.7,NO,Spring,Synthetic
+EPK01043,2021,4,April,Khyber Pakhtunkhwa,Swat,Mingora,Hepatitis E,Waterborne,24,0,23,2700000,23.4,4.9,42.6,NO,Spring,Synthetic
+EPK00229,2023,4,April,Punjab,Rawalpindi,Rawalpindi,Leishmaniasis,Vector-borne,164,0,158,5400000,27.3,8.3,36.0,NO,Spring,Synthetic
+EPK01327,2021,8,August,Sindh,Karachi,Karachi,Hepatitis A,Waterborne,508,1,496,16000000,33.3,27.1,52.1,NO,Monsoon,Synthetic
+EPK01310,2021,12,December,Sindh,Karachi,Karachi,Hepatitis A,Waterborne,532,1,520,16000000,15.7,7.7,44.8,NO,Winter,Synthetic
+EPK00213,2023,12,December,Khyber Pakhtunkhwa,Swat,Mingora,Diarrhea,Waterborne,1511,3,1500,2700000,11.5,16.1,37.7,NO,Winter,Synthetic
+EPK00886,2022,10,October,Khyber Pakhtunkhwa,Swat,Mingora,Hepatitis A,Waterborne,190,0,186,2700000,21.3,15.5,40.6,NO,Autumn,Synthetic
+EPK00080,2021,12,December,Khyber Pakhtunkhwa,Swat,Mingora,Cholera,Waterborne,35,0,33,2700000,10.2,17.2,41.3,No,Winter,Synthetic
+EPK00149,2023,8,August,Sindh,Hyderabad,Hyderabad,Hepatitis A,Waterborne,72,1,68,2400000,35.1,28.5,51.1,NO,Monsoon,Synthetic
+EPK00815,2022,6,June,Khyber Pakhtunkhwa,Swat,Mingora,Hepatitis A,Waterborne,149,1,144,2700000,28.6,4.0,22.1,NO,Summer,Synthetic
+EPK01398,2021,9,September,Punjab,Rawalpindi,Rawalpindi,Dengue,Vector-borne,882,12,843,5400000,28.2,86.8,67.1,NO,Monsoon,Synthetic
+EPK00924,2023,1,January,Sindh,Karachi,Karachi,Dengue,Vector-borne,922,5,893,16000000,25.8,6.6,36.0,YES,Winter,Synthetic
+EPK00672,2023,5,May,Balochistan,Quetta,Quetta,Typhoid,Waterborne,522,2,505,2600000,32.6,0.2,31.8,NO,Summer,Synthetic
+EPK01165,2022,4,April,Punjab,Rawalpindi,Rawalpindi,Cholera,Waterborne,17,0,16,5400000,26.4,4.9,37.7,NO,Spring,Synthetic
+EPK00556,2022,9,September,Punjab,Lahore,Lahore,Dengue,Vector-borne,720,1,701,11000000,28.4,44.4,48.6,NO,Monsoon,Synthetic
+EPK00919,2023,3,March,Sindh,Hyderabad,Hyderabad,Diarrhea,Waterborne,773,2,768,2400000,22.7,3.8,39.2,NO,Spring,Synthetic
+EPK00134,2023,4,April,Khyber Pakhtunkhwa,Peshawar,Peshawar,Diarrhea,Waterborne,4009,4,3042,4300000,23.1,8.3,38.2,NO,Spring,Synthetic
+EPK00824,2021,7,July,Balochistan,Quetta,Quetta,Leishmaniasis,Vector-borne,36,0,32,2600000,32.5,22.5,50.9,NO,Monsoon,Synthetic
+EPK00409,2023,6,June,Punjab,Lahore,Lahore,Diarrhea,Waterborne,23996,20,23738,11000000,25.8,14.6,35.3,NO,Summer,Synthetic
+EPK00369,2022,9,September,Khyber Pakhtunkhwa,Swat,Mingora,Typhoid,Waterborne,812,1,790,2700000,26.2,32.3,50.7,YES,Monsoon,Synthetic
+EPK00508,2021,7,July,Punjab,Lahore,Lahore,Hepatitis A,Waterborne,816,3,801,11000000,32.8,19.1,63.0,NO,Monsoon,Synthetic
+EPK01192,2023,6,June,Sindh,Karachi,Karachi,Dengue,Vector-borne,173,1,166,16000000,36.2,4.5,27.1,NO,Summer,Synthetic
+EPK00505,2023,12,December,Khyber Pakhtunkhwa,Swat,Mingora,Cholera,Waterborne,24,0,18,2700000,11.5,16.1,37.7,NO,Winter,Synthetic
+EPK01345,2021,11,November,Sindh,Karachi,Karachi,Dengue,Vector-borne,1972,15,1896,16000000,22.2,4.3,34.5,YES,Autumn,Synthetic
+EPK00348,2023,2,February,Balochistan,Kech,Turbat,Hepatitis E,Waterborne,12,0,12,1100000,12.5,0.3,35.0,NO,Winter,Synthetic
+EPK00387,2021,8,August,Balochistan,Kech,Turbat,Dengue,Vector-borne,33,0,32,1100000,32.6,44.3,66.6,Unknown,Monsoon,Synthetic
+EPK00001,2023,2,February,Khyber Pakhtunkhwa,Swat,Mingora,Cholera,Waterborne,7,0,7,2700000,10.5,8.6,35.1,NO,Winter,Synthetic
+EPK00361,2023,4,April,Khyber Pakhtunkhwa,Peshawar,Peshawar,Typhoid,Waterborne,632,0,613,4300000,23.1,8.3,38.2,NO,Spring,Synthetic
+EPK00895,2023,12,December,Punjab,Lahore,Lahore,Leishmaniasis,Vector-borne,134,0,132,11000000,12.2,10.5,48.8,NO,Winter,Synthetic
+EPK00829,2022,4,April,Balochistan,Quetta,Quetta,Typhoid,Waterborne,501,1,484,2600000,24.3,3.1,32.1,YES,Spring,Synthetic
+EPK01428,2021,4,April,Khyber Pakhtunkhwa,Swat,Mingora,Cholera,Waterborne,38,0,36,2700000,23.4,4.9,42.6,NO,Spring,Synthetic
+EPK00476,2022,12,December,Sindh,Karachi,Karachi,Diarrhea,Waterborne,9016,11,8911,16000000,18.2,8.8,25.9,NO,Winter,Synthetic
+EPK01293,2021,3,March,Khyber Pakhtunkhwa,Swat,Mingora,Hepatitis A,Waterborne,84,0,82,2700000,17.7,3.5,40.9,NO,Spring,Synthetic
+EPK00058,2023,2,February,Balochistan,Quetta,Quetta,Hepatitis E,Waterborne,27,2,21,2600000,13.5,3.8,39.6,NO,Winter,Synthetic
+EPK00638,2023,5,May,Balochistan,Quetta,Quetta,Cholera,Waterborne,36,1,35,2600000,32.6,8.3,31.8,NO,Summer,Synthetic
+EPK01319,2021,9,September,Balochistan,Kech,Turbat,Dengue,Vector-borne,67,0,67,1100000,28.9,4.1,48.2,NO,Monsoon,Synthetic
+EPK01358,2022,10,October,Punjab,Rawalpindi,Rawalpindi,Leishmaniasis,Vector-borne,46,0,45,5400000,27.3,2.7,31.2,NO,Autumn,Synthetic
+EPK00965,2022,6,June,Khyber Pakhtunkhwa,Swat,Mingora,Dengue,Vector-borne,30,0,120,2700000,28.6,4.0,22.1,NO,Summer,Synthetic
+EPK00173,2022,1,January,Khyber Pakhtunkhwa,Peshawar,Peshawar,Leishmaniasis,Vector-borne,117,0,112,4300000,9.9,13.3,40.5,NO,Winter,Synthetic
+EPK00451,2021,12,December,Khyber Pakhtunkhwa,Peshawar,Peshawar,Cholera,Waterborne,19,0,19,4300000,9.8,10.7,50.1,NO,Winter,Synthetic
+EPK00126,2022,2,February,Khyber Pakhtunkhwa,Swat,Mingora,Typhoid,Waterborne,255,1,246,2700000,13.0,5.3,22.0,NO,Winter,Synthetic
+EPK01132,2023,2,February,Sindh,Karachi,Karachi,Hepatitis E,Waterborne,111,3,105,16000000,17.9,3.2,39.6,Unknown,Winter,Synthetic
+EPK00531,2021,2,February,Balochistan,Kech,Turbat,Diarrhea,Waterborne,669,1,663,1100000,14.0,2.1,39.3,NO,Winter,Synthetic
+EPK00858,2021,9,September,Punjab,Rawalpindi,Rawalpindi,Malaria,Vector-borne,772,1,750,5400000,25.8,8.3,67.1,NO,Monsoon,Synthetic
+EPK00714,2023,1,January,Sindh,Karachi,Karachi,Malaria,Vector-borne,1193,3,1164,16000000,17.4,6.6,36.0,YES,Winter,Synthetic
+EPK00091,2021,10,October,Punjab,Lahore,Lahore,Dengue,Vector-borne,563,2,541,11000000,24.1,13.3,39.7,NO,Autumn,Synthetic
+EPK01463,2023,2,February,Punjab,Rawalpindi,Rawalpindi,Diarrhea,Waterborne,2125,4,2102,5400000,15.5,12.9,39.0,NO,Winter,Synthetic
+EPK00182,2023,8,August,Khyber Pakhtunkhwa,Swat,Mingora,Typhoid,Waterborne,1236,7,1188,2700000,28.1,95.0,79.2,NO,Monsoon,Synthetic
+EPK00876,2023,6,June,Khyber Pakhtunkhwa,Swat,Mingora,Dengue,Vector-borne,18,3,14,2700000,29.6,4.3,38.3,NO,Summer,Synthetic
+EPK01214,2022,11,November,Punjab,Rawalpindi,Rawalpindi,Typhoid,Waterborne,1223,4,1185,5400000,16.5,12.5,26.8,NO,Autumn,Synthetic
+EPK00787,2023,6,June,Khyber Pakhtunkhwa,Swat,Mingora,Hepatitis E,Waterborne,68,0,66,2700000,29.6,4.3,38.3,NO,Summer,Synthetic
+EPK00415,2022,3,March,Punjab,Rawalpindi,Rawalpindi,Typhoid,Waterborne,887,4,852,5400000,20.5,8.3,28.5,NO,Spring,Synthetic
+EPK00252,2023,2,February,Khyber Pakhtunkhwa,Peshawar,Peshawar,Cholera,Waterborne,32,0,31,4300000,10.1,21.3,30.4,NO,Winter,Synthetic
+EPK00070,2021,10,October,Sindh,Karachi,Karachi,Hepatitis E,Waterborne,422,6,393,16000000,29.5,2.3,44.5,NO,Autumn,Synthetic
+EPK00804,2022,4,April,Khyber Pakhtunkhwa,Swat,Mingora,Cholera,Waterborne,17,0,17,2700000,22.1,13.7,34.7,NO,Spring,Synthetic
+EPK00132,2023,3,March,Punjab,Lahore,Lahore,Malaria,Vector-borne,225,0,271,11000000,22.8,8.7,40.1,NO,Spring,Synthetic
+EPK00301,2021,3,March,Punjab,Lahore,Lahore,Cholera,Waterborne,36,1,32,11000000,21.7,8.3,33.8,NO,Spring,Synthetic
+EPK01032,2021,1,January,Khyber Pakhtunkhwa,Swat,Mingora,Diarrhea,Waterborne,854,1,842,2700000,8.5,12.1,40.5,NO,Winter,Synthetic
+EPK00327,2021,12,December,Khyber Pakhtunkhwa,Swat,Mingora,Typhoid,Waterborne,209,1,201,2700000,10.2,17.2,41.3,NO,Winter,Synthetic
+EPK01477,2021,3,March,Khyber Pakhtunkhwa,Peshawar,Peshawar,Dengue,Vector-borne,60,1,58,4300000,17.4,19.6,44.3,NO,Spring,Synthetic
+EPK01122,2022,3,March,Khyber Pakhtunkhwa,Quetta,Quetta,Leishmaniasis,Vector-borne,22,0,22,2600000,18.6,3.9,29.0,NO,Spring,Synthetic
+EPK00500,2021,5,May,Khyber Pakhtunkhwa,Swat,Mingora,Cholera,Waterborne,8,1,7,2700000,29.6,22.5,33.3,NO,Summer,Synthetic
+EPK00342,2021,8,August,Sindh,Karachi,Karachi,Leishmaniasis,Vector-borne,135,0,133,16000000,33.3,27.1,52.1,NO,Monsoon,Synthetic
+EPK00833,2022,12,December,Balochistan,Kech,Turbat,Hepatitis E,Waterborne,16,0,14,1100000,12.3,4.3,37.8,NO,Winter,Synthetic
+EPK00365,2022,1,January,Balochistan,Quetta,Quetta,Hepatitis A,Waterborne,59,0,145,2600000,7.0,0.7,40.5,NO,Winter,Synthetic
+EPK00496,2023,1,January,Punjab,Rawalpindi,Rawalpindi,Diarrhea,Waterborne,1905,1,1883,5400000,14.1,5.0,36.2,NO,Winter,Synthetic
+EPK01407,2022,9,September,Punjab,Lahore,Lahore,Cholera,Waterborne,169,4,158,11000000,28.4,44.4,48.6,NO,Monsoon,Synthetic
+EPK00339,2021,7,July,Sindh,Hyderabad,Hyderabad,Cholera,Waterborne,138,5,128,2400000,35.4,51.5,52.0,NO,Monsoon,Synthetic
+EPK00422,2023,6,June,Khyber Pakhtunkhwa,Swat,Mingora,Diarrhea,Waterborne,5447,1,5390,2700000,29.6,8.3,38.3,NO,Summer,Synthetic
+EPK00165,2023,3,March,Balochistan,Kech,Turbat,Hepatitis A,Waterborne,8,0,7,1100000,18.9,1.1,44.0,NO,Spring,Synthetic
+EPK00029,2023,2,February,Khyber Pakhtunkhwa,Swat,Mingora,Diarrhea,Waterborne,1429,3,1408,2700000,10.5,8.6,35.1,NO,Winter,Synthetic
+EPK00517,2021,10,October,Sindh,Karachi,Karachi,Leishmaniasis,Vector-borne,154,0,151,16000000,29.5,2.3,44.5,NO,Autumn,Synthetic
+EPK00194,2023,8,August,Punjab,Lahore,Lahore,Leishmaniasis,Vector-borne,75,0,74,11000000,31.2,17.9,50.0,NO,Monsoon,Synthetic
+EPK00984,2021,4,April,Khyber Pakhtunkhwa,Peshawar,Peshawar,Typhoid,Waterborne,868,4,846,4300000,24.6,3.4,37.5,NO,Spring,Synthetic
+EPK01374,2023,3,March,Balochistan,Kech,Turbat,Leishmaniasis,Vector-borne,38,0,37,1100000,18.9,1.1,44.0,NO,Spring,Synthetic
+EPK00946,2023,9,September,Balochistan,Kech,Turbat,Malaria,Vector-borne,208,0,206,1100000,24.3,8.2,30.4,NO,Monsoon,Synthetic
+EPK01373,2023,4,April,Khyber Pakhtunkhwa,Peshawar,Peshawar,Hepatitis E,Waterborne,68,1,66,4300000,23.1,8.3,38.2,NO,Spring,Synthetic
+EPK00170,2023,7,July,Punjab,Rawalpindi,Rawalpindi,Hepatitis E,Waterborne,536,2,513,5400000,35.9,15.9,57.9,YES,Monsoon,Synthetic
+EPK00168,2023,12,December,Balochistan,Quetta,Quetta,Typhoid,Waterborne,70,0,66,2600000,11.6,7.6,31.4,NO,Winter,Synthetic
+EPK00653,2022,4,April,Sindh,Karachi,Karachi,Typhoid,Waterborne,4085,9,3949,16000000,30.8,3.7,32.2,NO,Spring,Synthetic
+EPK00174,2021,3,March,Sindh,Hyderabad,Hyderabad,Dengue,Vector-borne,50,0,47,2400000,21.8,1.7,37.8,NO,Spring,Synthetic
+EPK00519,2023,7,July,Khyber Pakhtunkhwa,Peshawar,Peshawar,Diarrhea,Waterborne,8689,8,8584,4300000,31.3,36.7,49.9,YES,Monsoon,Synthetic
+EPK01224,2023,8,August,Khyber Pakhtunkhwa,Peshawar,Peshawar,Malaria,Vector-borne,497,0,485,4300000,30.5,148.2,83.9,NO,Monsoon,Synthetic
+EPK01191,2022,4,April,Sindh,Hyderabad,Hyderabad,Cholera,Waterborne,12,0,11,2400000,30.8,10.3,27.5,NO,Spring,Synthetic
+EPK00913,2023,1,January,Sindh,Hyderabad,Hyderabad,Diarrhea,Waterborne,555,1,550,2400000,13.0,4.9,41.8,NO,Winter,Synthetic
+EPK00492,2022,5,May,Sindh,Karachi,Karachi,Diarrhea,Waterborne,12640,16,12515,16000000,32.8,9.9,38.5,NO,Summer,Synthetic
+EPK00954,2023,7,July,Sindh,Karachi,Karachi,Leishmaniasis,Vector-borne,264,0,255,16000000,34.0,26.7,51.1,NO,Monsoon,Synthetic
+EPK00074,2023,9,September,Khyber Pakhtunkhwa,Swat,Mingora,Leishmaniasis,Vector-borne,9,0,8,2700000,28.3,11.5,40.9,NO,Monsoon,Synthetic
+EPK01367,2021,3,March,Sindh,Karachi,Karachi,Cholera,Waterborne,93,3,86,16000000,25.0,5.6,35.9,NO,Spring,Synthetic
+EPK00588,2021,4,April,Punjab,Rawalpindi,Rawalpindi,Leishmaniasis,Vector-borne,116,0,116,5400000,27.5,19.6,36.1,NO,Spring,Synthetic
+EPK00751,2023,7,July,Balochistan,Kech,Turbat,Diarrhea,Waterborne,1543,0,1521,1100000,31.8,33.5,56.7,NO,Monsoon,Synthetic
+EPK00658,2022,10,October,Punjab,Lahore,Lahore,Diarrhea,Waterborne,13950,11,13802,11000000,25.8,6.8,20.7,NO,Autumn,Synthetic
+EPK00843,2022,11,November,Punjab,Rawalpindi,Rawalpindi,Leishmaniasis,Vector-borne,43,0,42,5400000,16.5,12.5,26.8,NO,Autumn,Synthetic
+EPK00235,2021,2,February,Khyber Pakhtunkhwa,Swat,Mingora,Dengue,Vector-borne,34,0,34,2700000,13.2,6.2,41.7,NO,Winter,Synthetic
+EPK00733,2021,1,January,Khyber Pakhtunkhwa,Peshawar,Peshawar,Leishmaniasis,Vector-borne,101,0,98,4300000,8.7,4.6,35.2,NO,Winter,Synthetic
+EPK00215,2023,5,May,Khyber Pakhtunkhwa,Swat,Mingora,Malaria,Vector-borne,59,0,58,2700000,30.9,8.7,36.6,NO,Summer,Synthetic
+EPK00163,2023,10,October,Punjab,Lahore,Lahore,Dengue,Vector-borne,408,3,394,11000000,23.2,13.2,40.7,NO,Autumn,Synthetic
+EPK00133,2022,6,June,Sindh,Karachi,Karachi,Leishmaniasis,Vector-borne,60,0,59,16000000,39.2,9.4,34.2,NO,Summer,Synthetic
+EPK01113,2023,5,May,Balochistan,Kech,Turbat,Typhoid,Waterborne,215,3,205,1100000,31.0,4.2,42.2,NO,Summer,Synthetic
+EPK00223,2023,3,March,Khyber Pakhtunkhwa,Peshawar,Peshawar,Dengue,Vector-borne,78,0,75,4300000,16.1,7.0,51.4,NO,Spring,Synthetic
+EPK01238,2021,8,August,Sindh,Hyderabad,Hyderabad,Dengue,Vector-borne,145,0,142,2400000,34.8,32.7,62.0,NO,Monsoon,Synthetic
+EPK00935,2022,2,February,Khyber Pakhtunkhwa,Peshawar,Peshawar,Diarrhea,Waterborne,2370,3,2340,4300000,11.5,3.6,38.6,NO,Winter,Synthetic
+EPK00186,2022,8,August,Balochistan,Quetta,Quetta,Typhoid,Waterborne,302,3,297,2600000,30.1,5.8,46.0,NO,Monsoon,Synthetic
+EPK00042,2023,6,June,Balochistan,Kech,Turbat,Hepatitis E,Waterborne,10,0,10,1100000,30.9,2.3,39.3,NO,Summer,Synthetic
+EPK00693,2021,9,September,Khyber Pakhtunkhwa,Swat,Mingora,Hepatitis E,Waterborne,186,1,102,2700000,26.0,120.4,61.3,NO,Monsoon,Synthetic
+EPK00109,2023,9,September,Punjab,Rawalpindi,Rawalpindi,Diarrhea,Waterborne,11408,6,11296,5400000,30.0,30.2,54.7,YES,Monsoon,Synthetic
+EPK00039,2021,4,April,Balochistan,Quetta,Quetta,Leishmaniasis,Vector-borne,34,0,32,2600000,24.8,1.2,32.4,NO,Spring,Synthetic
+EPK00569,2023,6,June,Punjab,Lahore,Lahore,Cholera,Waterborne,273,6,250,11000000,35.3,14.6,35.3,NO,Summer,Synthetic
+EPK01006,2021,9,September,Khyber Pakhtunkhwa,Swat,Mingora,Dengue,Vector-borne,840,6,806,2700000,26.0,120.4,61.3,NO,Monsoon,Synthetic
+EPK01279,2022,9,September,Balochistan,Kech,Turbat,Diarrhea,Waterborne,2116,1,3042,1100000,28.5,6.9,35.5,NO,Monsoon,Synthetic
+EPK01454,2021,2,February,Khyber Pakhtunkhwa,Swat,Mingora,Malaria,Vector-borne,94,0,92,2700000,13.2,6.2,41.7,NO,Winter,Synthetic
+EPK00484,2021,4,April,Khyber Pakhtunkhwa,Swat,Mingora,Dengue,Vector-borne,7,0,7,2700000,23.4,4.9,42.6,NO,Spring,Synthetic
+EPK00469,2023,7,July,Khyber Pakhtunkhwa,Swat,Mingora,Leishmaniasis,Vector-borne,31,0,29,2700000,27.9,8.3,39.9,NO,Monsoon,Synthetic
+EPK00891,2022,1,January,Punjab,Rawalpindi,Rawalpindi,Dengue,Vector-borne,152,1,147,5400000,11.5,15.5,38.9,NO,Winter,Synthetic
+EPK00948,2022,8,August,Khyber Pakhtunkhwa,Swat,Mingora,Typhoid,Waterborne,1071,9,1033,2700000,31.0,55.5,52.3,YES,Monsoon,Synthetic
+EPK00025,2023,3,March,Balochistan,Quetta,Quetta,Typhoid,Waterborne,342,2,334,2600000,18.8,7.8,43.7,NO,Spring,Synthetic
+EPK01203,2022,8,August,Sindh,Karachi,Karachi,Diarrhea,Waterborne,36424,38,36037,16000000,36.0,55.3,62.6,YES,Monsoon,Synthetic
+EPK00069,2023,1,January,Sindh,Hyderabad,Hyderabad,Typhoid,Waterborne,162,0,578,2400000,13.0,4.9,41.8,NO,Winter,Synthetic
+EPK00885,2021,11,November,Khyber Pakhtunkhwa,Swat,Mingora,Leishmaniasis,Vector-borne,30,0,27,2700000,17.0,8.3,36.4,NO,Autumn,Synthetic
+EPK01277,2023,6,June,Balochistan,Quetta,Quetta,Malaria,Vector-borne,363,0,358,2600000,31.0,5.5,40.2,YES,Summer,Synthetic
+EPK00367,2023,2,February,Khyber Pakhtunkhwa,Peshawar,Peshawar,Diarrhea,Waterborne,2051,1,2036,4300000,10.1,21.3,30.4,NO,Winter,Synthetic
+EPK00506,2023,8,August,Khyber Pakhtunkhwa,Peshawar,Peshawar,Dengue,Vector-borne,836,8,804,4300000,30.5,148.2,83.9,NO,Monsoon,Synthetic
+EPK00851,2023,5,May,Khyber Pakhtunkhwa,Peshawar,Peshawar,Hepatitis A,Waterborne,248,0,243,4300000,27.7,6.7,45.0,NO,Summer,Synthetic
+EPK01328,2021,1,January,Punjab,Lahore,Lahore,Dengue,Vector-borne,88,0,87,11000000,12.5,2.9,41.4,NO,Winter,Synthetic
+EPK00384,2023,3,March,Balochistan,Quetta,Quetta,Diarrhea,Waterborne,1400,1,1386,2600000,18.8,7.8,43.7,NO,Spring,Synthetic
+EPK00735,2022,12,December,Sindh,Karachi,Karachi,Cholera,Waterborne,72,2,65,16000000,18.2,8.8,25.9,NO,Winter,Synthetic
+EPK00718,2022,7,July,Sindh,Karachi,Karachi,Leishmaniasis,Vector-borne,217,0,211,16000000,35.5,16.0,55.8,YES,Monsoon,Synthetic
+EPK01348,2021,5,May,Balochistan,Kech,Turbat,Typhoid,Waterborne,217,2,209,1100000,28.3,1.4,33.0,NO,Summer,Synthetic
+EPK00455,2023,10,October,Balochistan,Kech,Turbat,Cholera,Waterborne,50,0,45,1100000,26.5,3.8,41.5,NO,Autumn,Synthetic
+EPK00265,2023,1,January,Sindh,Karachi,Karachi,Cholera,Waterborne,182,4,170,16000000,17.4,6.6,39.2,YES,Winter,Synthetic
+EPK00076,2022,11,November,Punjab,Lahore,Lahore,Malaria,Vector-borne,2538,10,2477,11000000,16.0,5.4,36.1,NO,Autumn,Synthetic
+EPK00915,2023,5,May,Sindh,Karachi,Karachi,Hepatitis E,Waterborne,507,7,477,16000000,35.7,6.0,35.1,NO,Summer,Synthetic
+EPK00233,2021,2,February,Punjab,Rawalpindi,Rawalpindi,Diarrhea,Waterborne,2787,6,2754,5400000,15.3,13.8,42.5,YES,Winter,Synthetic
+EPK00445,2021,8,August,Punjab,Rawalpindi,Rawalpindi,Diarrhea,Waterborne,15008,15,14854,5400000,32.4,71.0,68.3,NO,Monsoon,Synthetic
+EPK00396,2021,7,July,Balochistan,Kech,Turbat,Dengue,Vector-borne,45,0,45,1100000,29.9,25.3,68.2,NO,Monsoon,Synthetic
+EPK00612,2021,5,May,Punjab,Rawalpindi,Rawalpindi,Malaria,Vector-borne,269,1,264,5400000,33.3,3.4,38.2,NO,Summer,Synthetic
+EPK00177,2023,4,April,Punjab,Rawalpindi,Rawalpindi,Dengue,Vector-borne,21,0,20,5400000,27.3,18.1,36.0,NO,Spring,Synthetic
+EPK00019,2023,2,February,Khyber Pakhtunkhwa,Swat,Mingora,Malaria,Vector-borne,79,0,77,2700000,10.5,8.6,35.1,NO,Winter,Synthetic
+EPK01323,2022,12,December,Khyber Pakhtunkhwa,Peshawar,Peshawar,Malaria,Vector-borne,280,0,267,4300000,9.7,11.2,38.3,NO,Winter,Synthetic
+EPK01174,2022,1,January,Khyber Pakhtunkhwa,Swat,Mingora,Dengue,Vector-borne,239,3,232,2700000,9.7,6.4,25.6,YES,Winter,Synthetic
+EPK01227,2021,10,October,Sindh,Karachi,Karachi,Dengue,Vector-borne,3588,24,3453,16000000,29.5,2.3,44.5,NO,Autumn,Synthetic
+EPK00596,2021,5,May,Punjab,Lahore,Lahore,Cholera,Waterborne,144,2,137,11000000,30.2,3.2,48.6,No,Summer,Synthetic
+EPK00062,2021,5,May,Sindh,Hyderabad,Hyderabad,Typhoid,Waterborne,294,1,286,2400000,33.1,6.8,39.2,NO,Summer,Synthetic
+EPK00873,2021,10,October,Khyber Pakhtunkhwa,Peshawar,Peshawar,Malaria,Vector-borne,516,1,506,4300000,23.3,14.9,52.7,NO,Autumn,Synthetic
+EPK01129,2023,10,October,Sindh,Karachi,Karachi,Hepatitis E,Waterborne,529,7,505,16000000,26.9,3.8,26.6,NO,Autumn,Synthetic
+EPK01419,2023,2,February,Sindh,Karachi,Karachi,Leishmaniasis,Vector-borne,256,1,247,16000000,17.9,3.2,39.6,NO,Winter,Synthetic
+EPK00279,2021,10,October,Sindh,Hyderabad,Hyderabad,Typhoid,Waterborne,496,4,478,2400000,26.8,7.0,36.8,NO,Autumn,Synthetic
+EPK00037,2021,7,July,Balochistan,Quetta,Quetta,Hepatitis A,Waterborne,204,0,203,2600000,32.5,22.5,50.9,NO,Monsoon,Synthetic
+EPK00663,2023,1,January,Khyber Pakhtunkhwa,Swat,Mingora,Leishmaniasis,Vector-borne,45,0,48,2700000,7.4,17.5,30.9,NO,Winter,Synthetic
+EPK01452,2022,7,July,Balochistan,Quetta,Quetta,Malaria,Vector-borne,1155,6,1136,2600000,28.6,1.5,52.5,YES,Monsoon,Synthetic
+EPK00978,2021,12,December,Balochistan,Quetta,Quetta,Dengue,Vector-borne,132,1,129,2600000,11.5,1.5,22.9,NO,Winter,Synthetic
+EPK00739,2023,10,October,Balochistan,Quetta,Quetta,Malaria,Vector-borne,396,2,387,2600000,21.8,4.1,32.9,NO,Autumn,Synthetic
+EPK00192,2021,4,April,Sindh,Karachi,Karachi,Hepatitis A,Waterborne,609,1,594,16000000,29.4,1.6,34.1,NO,Spring,Synthetic
+EPK00920,2022,11,November,Khyber Pakhtunkhwa,Peshawar,Peshawar,Typhoid,Waterborne,420,1,412,4300000,16.9,5.8,26.2,NO,Autumn,Synthetic
+EPK00457,2023,5,May,Khyber Pakhtunkhwa,Peshawar,Peshawar,Diarrhea,Waterborne,4010,6,3967,4300000,27.7,6.7,45.0,NO,Summer,Synthetic
+EPK00676,2022,1,January,Khyber Pakhtunkhwa,Swat,Mingora,Diarrhea,Waterborne,1410,3,1393,2700000,9.7,6.4,25.6,YES,Winter,Synthetic
+EPK00761,2022,9,September,Punjab,Lahore,Lahore,Malaria,Vector-borne,3578,6,3517,11000000,28.4,44.4,48.6,NO,Monsoon,Synthetic
+EPK01365,2021,1,January,Sindh,Hyderabad,Hyderabad,Cholera,Waterborne,8,0,7,2400000,13.7,7.9,42.2,NO,Winter,Synthetic
+EPK00729,2023,7,July,Sindh,Hyderabad,Hyderabad,Diarrhea,Waterborne,2530,6,2503,2400000,35.0,21.7,64.1,NO,Monsoon,Synthetic
+EPK00413,2022,6,June,Sindh,Hyderabad,Hyderabad,Typhoid,Waterborne,719,4,578,2400000,37.2,4.2,40.8,NO,Summer,Synthetic
+EPK00826,2023,6,June,Sindh,Hyderabad,Hyderabad,Dengue,Vector-borne,28,0,28,2400000,36.7,26.2,39.1,NO,Summer,Synthetic
+EPK00617,2022,2,February,Sindh,Karachi,Karachi,Leishmaniasis,Vector-borne,380,0,373,16000000,16.5,2.7,34.5,NO,Winter,Synthetic
+EPK00115,2021,5,May,Khyber Pakhtunkhwa,Peshawar,Peshawar,Typhoid,Waterborne,1358,3,1309,4300000,29.4,8.3,37.5,NO,Summer,Synthetic
+EPK00418,2021,3,March,Balochistan,Kech,Turbat,Diarrhea,Waterborne,1013,2,1003,1100000,18.2,3.6,45.5,NO,Spring,Synthetic
+EPK01441,2021,2,February,Sindh,Hyderabad,Hyderabad,Hepatitis E,Waterborne,40,1,37,2400000,17.0,4.8,31.0,NO,Winter,Synthetic
+EPK00970,2023,12,December,Balochistan,Kech,Turbat,Dengue,Vector-borne,56,0,55,1100000,12.4,4.8,34.6,NO,Winter,Synthetic
+EPK00605,2021,9,September,Sindh,Hyderabad,Hyderabad,Typhoid,Waterborne,793,5,769,2400000,31.2,26.0,55.3,NO,Monsoon,Synthetic
+EPK01447,2021,6,June,Khyber Pakhtunkhwa,Peshawar,Peshawar,Leishmaniasis,Vector-borne,61,0,48,4300000,34.0,7.3,35.5,NO,Summer,Synthetic
+EPK00090,2021,7,July,Khyber Pakhtunkhwa,Peshawar,Peshawar,Malaria,Vector-borne,1284,3,1264,4300000,31.2,75.7,63.1,YES,Monsoon,Synthetic
+EPK00849,2021,7,July,Khyber Pakhtunkhwa,Swat,Mingora,Diarrhea,Waterborne,2783,1,2758,2700000,29.6,44.4,52.8,NO,Monsoon,Synthetic
+EPK01260,2021,5,May,Khyber Pakhtunkhwa,Peshawar,Peshawar,Leishmaniasis,Vector-borne,94,0,92,4300000,29.4,19.7,37.5,NO,Summer,Synthetic
+EPK01446,2022,11,November,Khyber Pakhtunkhwa,Peshawar,Peshawar,Leishmaniasis,Vector-borne,49,0,48,4300000,16.9,5.8,26.2,NO,Autumn,Synthetic
+EPK00754,2023,11,November,Khyber Pakhtunkhwa,Peshawar,Peshawar,Cholera,Waterborne,92,3,86,4300000,12.7,14.8,29.1,NO,Autumn,Synthetic
+EPK00499,2023,4,April,Khyber Pakhtunkhwa,Peshawar,Peshawar,Malaria,Vector-borne,65,0,65,4300000,23.1,8.3,38.2,NO,Spring,Synthetic
+EPK00012,2023,3,March,Sindh,Karachi,Karachi,Hepatitis E,Waterborne,234,2,225,16000000,22.6,11.8,38.6,NO,Spring,Synthetic
+EPK00397,2021,6,June,Balochistan,Quetta,Quetta,Malaria,Vector-borne,199,1,195,2600000,35.8,1.4,26.6,NO,Summer,Synthetic
+EPK00285,2021,6,June,Punjab,Rawalpindi,Rawalpindi,Hepatitis E,Waterborne,213,4,102,5400000,31.9,7.2,29.5,NO,Summer,Synthetic
+EPK00691,2022,5,May,Sindh,Karachi,Karachi,Leishmaniasis,Vector-borne,170,1,163,16000000,32.8,9.9,39.2,NO,Summer,Synthetic
+EPK01241,2022,7,July,Balochistan,Quetta,Quetta,Typhoid,Waterborne,931,2,903,2600000,28.6,1.5,39.2,YES,Monsoon,Synthetic
+EPK01416,2021,4,April,Khyber Pakhtunkhwa,Swat,Mingora,Malaria,Vector-borne,63,0,62,2700000,23.4,4.9,42.6,NO,Spring,Synthetic
+EPK00690,2022,7,July,Khyber Pakhtunkhwa,Peshawar,Peshawar,Diarrhea,Waterborne,8400,4,8327,4300000,28.3,19.8,50.3,YES,Monsoon,Synthetic
+EPK00852,2023,9,September,Khyber Pakhtunkhwa,Peshawar,Peshawar,Typhoid,Waterborne,824,5,794,4300000,27.3,38.3,41.8,NO,Monsoon,Synthetic
+EPK00160,2022,7,July,Khyber Pakhtunkhwa,Peshawar,Peshawar,Malaria,Vector-borne,2229,8,2181,4300000,28.3,19.8,50.3,YES,Monsoon,Synthetic
+EPK00896,2023,6,June,Sindh,Karachi,Karachi,Hepatitis E,Waterborne,331,2,320,16000000,36.2,4.5,27.1,NO,Summer,Synthetic
+EPK01200,2023,6,June,Punjab,Lahore,Lahore,Malaria,Vector-borne,723,4,703,11000000,35.3,14.6,35.3,NO,Summer,Synthetic
+EPK00258,2023,10,October,Punjab,Rawalpindi,Rawalpindi,Diarrhea,Waterborne,5512,6,5433,5400000,27.8,6.4,27.7,NO,Autumn,Synthetic
+EPK00336,2023,10,October,Punjab,Rawalpindi,Rawalpindi,Hepatitis A,Waterborne,115,0,109,5400000,27.8,6.4,27.7,NO,Autumn,Synthetic
+EPK01420,2022,12,December,Punjab,Lahore,Lahore,Dengue,Vector-borne,404,1,388,11000000,12.7,2.3,29.1,NO,Winter,Synthetic
+EPK01040,2022,6,June,Balochistan,Quetta,Quetta,Diarrhea,Waterborne,1671,2,1652,2600000,31.6,2.6,34.2,NO,Summer,Synthetic
+EPK00516,2023,1,January,Punjab,Lahore,Lahore,Dengue,Vector-borne,125,0,122,11000000,12.5,10.4,30.6,NO,Winter,Synthetic
+EPK01016,2023,2,February,Sindh,Karachi,Karachi,Dengue,Vector-borne,264,2,253,16000000,17.9,3.2,39.6,NO,Winter,Synthetic
+EPK00769,2022,8,August,Punjab,Rawalpindi,Rawalpindi,Diarrhea,Waterborne,7840,8,7743,5400000,35.1,155.9,78.5,NO,Monsoon,Synthetic
+EPK01329,2023,3,March,Balochistan,Kech,Turbat,Cholera,Waterborne,5,0,5,1100000,18.9,1.1,44.0,NO,Spring,Synthetic
+EPK00762,2023,8,August,Punjab,Lahore,Lahore,Dengue,Vector-borne,669,7,644,11000000,31.2,17.9,50.0,NO,Monsoon,Synthetic
+EPK01111,2022,4,April,Balochistan,Quetta,Quetta,Diarrhea,Waterborne,3880,4,3841,2600000,24.3,3.1,32.1,YES,Spring,Synthetic
+EPK00522,2022,3,March,Sindh,Karachi,Karachi,Hepatitis E,Waterborne,232,3,222,16000000,23.2,2.7,37.7,NO,Spring,Synthetic
+EPK00023,2023,8,August,Balochistan,Kech,Turbat,Hepatitis A,Waterborne,64,0,63,1100000,29.8,9.6,51.3,NO,Monsoon,Synthetic
+EPK00357,2022,2,February,Sindh,Hyderabad,Hyderabad,Dengue,Vector-borne,32,1,30,2400000,17.3,15.6,40.5,NO,Winter,Synthetic
+EPK01284,2022,6,June,Sindh,Hyderabad,Hyderabad,Malaria,Vector-borne,91,1,90,2400000,37.2,4.2,40.8,NO,Summer,Synthetic
+EPK00341,2023,5,May,Khyber Pakhtunkhwa,Peshawar,Peshawar,Dengue,Vector-borne,27,0,26,4300000,27.7,6.7,45.0,NO,Summer,Synthetic
+EPK00432,2023,1,January,Punjab,Rawalpindi,Rawalpindi,Hepatitis A,Waterborne,112,0,110,5400000,14.1,5.0,36.2,NO,Winter,Synthetic
+EPK00474,2021,5,May,Khyber Pakhtunkhwa,Swat,Mingora,Hepatitis A,Waterborne,136,0,132,2700000,29.6,22.5,33.3,NO,Summer,Synthetic
+EPK00218,2022,5,May,Khyber Pakhtunkhwa,Swat,Mingora,Cholera,Waterborne,47,0,43,2700000,27.3,12.6,32.9,NO,Summer,Synthetic
+EPK00912,2022,6,June,Balochistan,Quetta,Quetta,Leishmaniasis,Vector-borne,54,0,53,2600000,31.6,2.6,34.2,NO,Summer,Synthetic
+EPK01215,2023,7,July,Balochistan,Kech,Turbat,Typhoid,Waterborne,409,1,578,1100000,31.8,33.5,56.7,NO,Monsoon,Synthetic
+EPK01012,2022,12,December,Sindh,Hyderabad,Hyderabad,Dengue,Vector-borne,93,2,86,2400000,14.7,6.6,35.6,NO,Winter,Synthetic
+EPK01471,2023,7,July,Punjab,Rawalpindi,Rawalpindi,Hepatitis A,Waterborne,405,0,393,5400000,35.9,15.9,57.9,Yes,Monsoon,Synthetic
+EPK00094,2021,7,July,Khyber Pakhtunkhwa,Peshawar,Peshawar,Leishmaniasis,Vector-borne,43,0,42,4300000,31.2,75.7,63.1,YES,Monsoon,Synthetic
+EPK01009,2022,6,June,Khyber Pakhtunkhwa,Swat,Mingora,Cholera,Waterborne,83,2,78,2700000,28.6,4.0,22.1,NO,Summer,Synthetic
+EPK01071,2023,10,October,Punjab,Rawalpindi,Rawalpindi,Typhoid,Waterborne,791,3,770,5400000,27.8,6.4,27.7,NO,Autumn,Synthetic
+EPK01093,2021,7,July,Balochistan,Kech,Turbat,Typhoid,Waterborne,316,0,309,1100000,29.9,25.3,68.2,NO,Monsoon,Synthetic
+EPK00697,2023,2,February,Punjab,Lahore,Lahore,Leishmaniasis,Vector-borne,128,0,126,11000000,16.3,19.8,47.8,NO,Winter,Synthetic
+EPK00997,2023,4,April,Punjab,Lahore,Lahore,Diarrhea,Waterborne,16255,15,16070,11000000,26.7,8.3,26.1,NO,Spring,Synthetic
+EPK00154,2021,6,June,Balochistan,Quetta,Quetta,Cholera,Waterborne,38,1,33,2600000,35.8,1.4,26.6,NO,Summer,Synthetic
+EPK01100,2023,12,December,Punjab,Rawalpindi,Rawalpindi,Typhoid,Waterborne,413,1,401,5400000,12.7,11.4,44.9,NO,Winter,Synthetic
+EPK01312,2023,6,June,Balochistan,Quetta,Quetta,Diarrhea,Waterborne,6990,8,6923,2600000,31.0,5.5,40.2,YES,Summer,Synthetic
+EPK00790,2023,4,April,Khyber Pakhtunkhwa,Peshawar,Peshawar,Hepatitis A,Waterborne,121,0,118,4300000,23.1,8.3,38.2,NO,Spring,Synthetic
+EPK00581,2022,10,October,Sindh,Karachi,Karachi,Cholera,Waterborne,532,7,498,16000000,27.5,15.4,39.2,NO,Autumn,Synthetic
+EPK00704,2021,5,May,Punjab,Lahore,Lahore,Dengue,Vector-borne,70,2,63,11000000,30.2,3.2,48.6,NO,Summer,Synthetic
+EPK01271,2021,12,December,Sindh,Karachi,Karachi,Hepatitis E,Waterborne,389,6,371,16000000,15.7,7.7,44.8,NO,Winter,Synthetic
+EPK00488,2022,7,July,Khyber Pakhtunkhwa,Peshawar,Peshawar,Dengue,Vector-borne,133,0,130,4300000,28.3,19.8,50.3,YES,Monsoon,Synthetic
+EPK00560,2021,2,February,Punjab,Lahore,Lahore,Leishmaniasis,Vector-borne,190,0,186,11000000,16.1,11.1,39.2,NO,Winter,Synthetic
+EPK00802,2021,7,July,Punjab,Rawalpindi,Rawalpindi,Malaria,Vector-borne,508,2,494,5400000,31.7,46.4,47.8,NO,Monsoon,Synthetic
+EPK00513,2021,6,June,Balochistan,Kech,Turbat,Malaria,Vector-borne,64,0,63,1100000,33.5,6.8,32.8,NO,Summer,Synthetic
+EPK00634,2021,4,April,Sindh,Karachi,Karachi,Diarrhea,Waterborne,32072,33,31760,16000000,29.4,1.6,34.1,NO,Spring,Synthetic
+EPK01119,2021,11,November,Sindh,Hyderabad,Hyderabad,Dengue,Vector-borne,251,1,247,2400000,22.2,0.7,26.3,NO,Autumn,Synthetic
+EPK01350,2023,3,March,Punjab,Lahore,Lahore,Hepatitis E,Waterborne,103,0,97,11000000,22.8,8.7,40.1,NO,Spring,Synthetic
+EPK00791,2022,4,April,Sindh,Hyderabad,Hyderabad,Malaria,Vector-borne,52,0,51,2400000,30.8,10.3,27.5,NO,Spring,Synthetic
+EPK00117,2021,2,February,Khyber Pakhtunkhwa,Peshawar,Peshawar,Cholera,Waterborne,20,0,20,4300000,9.5,6.3,40.1,No,Winter,Synthetic
+EPK00741,2021,10,October,Balochistan,Kech,Turbat,Typhoid,Waterborne,186,2,183,1100000,23.8,3.7,22.1,NO,Autumn,Synthetic
+EPK01082,2021,3,March,Khyber Pakhtunkhwa,Peshawar,Peshawar,Hepatitis E,Waterborne,70,0,66,4300000,17.4,19.6,44.3,NO,Spring,Synthetic
+EPK00831,2022,4,April,Khyber Pakhtunkhwa,Peshawar,Peshawar,Typhoid,Waterborne,347,1,336,4300000,22.4,9.8,40.1,NO,Spring,Synthetic
+EPK00120,2023,8,August,Khyber Pakhtunkhwa,Swat,Mingora,Dengue,Vector-borne,129,2,120,2700000,28.1,95.0,39.2,NO,Monsoon,Synthetic
+EPK00657,2022,7,July,Punjab,Rawalpindi,Rawalpindi,Hepatitis E,Waterborne,243,1,102,5400000,33.0,42.3,46.2,NO,Monsoon,Synthetic
+EPK00636,2023,2,February,Sindh,Karachi,Karachi,Cholera,Waterborne,52,0,49,16000000,17.9,3.2,39.6,NO,Winter,Synthetic
+EPK00370,2022,12,December,Punjab,Rawalpindi,Rawalpindi,Leishmaniasis,Vector-borne,140,0,137,5400000,13.6,11.2,43.7,NO,Winter,Synthetic
+EPK00269,2022,3,March,Sindh,Hyderabad,Hyderabad,Dengue,Vector-borne,33,0,120,2400000,22.9,11.2,36.8,NO,Spring,Synthetic
+EPK00656,2022,2,February,Punjab,Rawalpindi,Rawalpindi,Diarrhea,Waterborne,3463,2,3424,5400000,15.5,12.1,43.4,NO,Winter,Synthetic
+EPK00936,2021,2,February,Khyber Pakhtunkhwa,Peshawar,Peshawar,Dengue,Vector-borne,95,0,91,4300000,9.5,6.3,39.2,NO,Winter,Synthetic
+EPK00823,2022,2,February,Balochistan,Quetta,Quetta,Diarrhea,Waterborne,886,0,872,2600000,10.5,1.5,34.3,NO,Winter,Synthetic
+EPK00867,2021,3,March,Balochistan,Kech,Turbat,Hepatitis A,Waterborne,24,0,24,1100000,18.2,3.6,45.5,NO,Spring,Synthetic
+EPK00047,2023,8,August,Punjab,Rawalpindi,Rawalpindi,Cholera,Waterborne,890,18,828,5400000,30.8,8.3,61.5,YES,Monsoon,Synthetic
+EPK01303,2023,1,January,Balochistan,Kech,Turbat,Hepatitis E,Waterborne,10,0,9,1100000,10.9,0.8,33.4,NO,Winter,Synthetic
+EPK00992,2022,8,August,Khyber Pakhtunkhwa,Swat,Mingora,Hepatitis A,Waterborne,331,0,325,2700000,31.0,55.5,52.3,YES,Monsoon,Synthetic
+EPK00877,2021,6,June,Balochistan,Quetta,Quetta,Hepatitis A,Waterborne,166,0,145,2600000,35.8,1.4,26.6,NO,Summer,Synthetic
+EPK00774,2022,1,January,Sindh,Karachi,Karachi,Hepatitis E,Waterborne,235,3,223,16000000,15.3,15.4,42.3,NO,Winter,Synthetic
+EPK00005,2022,10,October,Balochistan,Quetta,Quetta,Malaria,Vector-borne,206,0,204,2600000,23.5,4.1,40.0,NO,Autumn,Synthetic
+EPK01004,2022,7,July,Balochistan,Kech,Turbat,Typhoid,Waterborne,324,3,310,1100000,28.2,21.6,61.2,YES,Monsoon,Synthetic
+EPK01314,2023,5,May,Khyber Pakhtunkhwa,Peshawar,Peshawar,Hepatitis E,Waterborne,190,3,179,4300000,27.7,6.7,45.0,NO,Summer,Synthetic
+EPK00264,2022,8,August,Balochistan,Quetta,Quetta,Cholera,Waterborne,127,3,122,2600000,30.1,5.8,46.0,NO,Monsoon,Synthetic
+EPK01194,2023,6,June,Sindh,Karachi,Karachi,Cholera,Waterborne,111,0,106,16000000,36.2,4.5,27.1,NO,Summer,Synthetic
+EPK01382,2023,12,December,Sindh,Hyderabad,Hyderabad,Dengue,Vector-borne,135,1,120,2400000,17.0,6.0,34.0,NO,Winter,Synthetic
+EPK00444,2021,1,January,Sindh,Karachi,Karachi,Leishmaniasis,Vector-borne,204,1,190,16000000,25.8,10.4,44.4,NO,Winter,Synthetic
+EPK01003,2022,1,January,Balochistan,Quetta,Quetta,Dengue,Vector-borne,79,0,120,2600000,7.0,0.7,40.5,NO,Winter,Synthetic
+EPK01078,2023,4,April,Sindh,Karachi,Karachi,Hepatitis A,Waterborne,564,1,550,16000000,30.4,5.3,36.7,NO,Spring,Synthetic
+EPK00838,2022,7,July,Khyber Pakhtunkhwa,Swat,Mingora,Cholera,Waterborne,364,10,334,2700000,29.7,67.7,66.6,YES,Monsoon,Synthetic
+EPK01352,2023,10,October,Punjab,Rawalpindi,Rawalpindi,Malaria,Vector-borne,759,4,737,5400000,27.8,6.4,39.2,NO,Autumn,Synthetic
+EPK00305,2021,8,August,Khyber Pakhtunkhwa,Peshawar,Peshawar,Cholera,Waterborne,309,7,287,4300000,28.6,62.9,58.5,NO,Monsoon,Synthetic
+EPK01355,2023,12,December,Khyber Pakhtunkhwa,Swat,Mingora,Hepatitis A,Waterborne,65,0,63,2700000,11.5,16.1,37.7,No,Winter,Synthetic
+EPK00314,2021,10,October,Balochistan,Kech,Turbat,Cholera,Waterborne,38,0,33,1100000,25.8,3.7,22.1,NO,Autumn,Synthetic
+EPK00150,2023,3,March,Khyber Pakhtunkhwa,Peshawar,Peshawar,Malaria,Vector-borne,87,0,87,4300000,16.1,7.0,51.4,NO,Spring,Synthetic
+EPK01149,2023,9,September,Sindh,Karachi,Karachi,Dengue,Vector-borne,4343,21,4195,16000000,34.8,3.4,50.6,YES,Monsoon,Synthetic
+EPK00575,2021,6,June,Balochistan,Kech,Turbat,Diarrhea,Waterborne,620,1,616,1100000,33.5,6.8,32.8,NO,Summer,Synthetic
+EPK00051,2021,12,December,Balochistan,Quetta,Quetta,Hepatitis A,Waterborne,41,0,40,2600000,11.5,1.5,22.9,NO,Winter,Synthetic
+EPK01413,2021,2,February,Khyber Pakhtunkhwa,Swat,Mingora,Typhoid,Waterborne,223,0,217,2700000,13.2,6.2,41.7,NO,Winter,Synthetic
+EPK00727,2021,1,January,Khyber Pakhtunkhwa,Peshawar,Peshawar,Dengue,Vector-borne,117,0,115,4300000,8.7,4.6,39.2,NO,Winter,Synthetic
+EPK00834,2022,9,September,Sindh,Karachi,Karachi,Typhoid,Waterborne,12318,52,11877,16000000,34.5,41.2,48.8,YES,Monsoon,Synthetic
+EPK01116,2021,5,May,Sindh,Hyderabad,Hyderabad,Dengue,Vector-borne,21,0,20,2400000,33.1,6.8,37.7,NO,Summer,Synthetic
+EPK00471,2023,10,October,Sindh,Karachi,Karachi,Typhoid,Waterborne,2010,4,1951,16000000,26.9,3.8,26.6,NO,Autumn,Synthetic
+EPK00972,2022,9,September,Balochistan,Quetta,Quetta,Typhoid,Waterborne,723,6,699,2600000,28.4,7.0,55.4,NO,Monsoon,Synthetic
+EPK00654,2021,10,October,Punjab,Rawalpindi,Rawalpindi,Diarrhea,Waterborne,10288,5,10191,5400000,25.4,3.5,35.0,NO,Autumn,Synthetic
+EPK00400,2022,2,February,Sindh,Hyderabad,Hyderabad,Cholera,Waterborne,8,0,8,2400000,17.3,15.6,40.5,NO,Winter,Synthetic
+EPK00512,2022,7,July,Balochistan,Kech,Turbat,Cholera,Waterborne,178,4,163,1100000,28.2,21.6,61.2,YES,Monsoon,Synthetic
+EPK00321,2023,9,September,Punjab,Lahore,Lahore,Cholera,Waterborne,513,12,479,11000000,32.3,129.8,79.7,NO,Monsoon,Synthetic
+EPK00020,2022,2,February,Khyber Pakhtunkhwa,Peshawar,Peshawar,Hepatitis A,Waterborne,30,0,30,4300000,11.5,3.6,38.6,NO,Winter,Synthetic
+EPK00685,2022,11,November,Balochistan,Kech,Turbat,Hepatitis E,Waterborne,21,0,21,1100000,16.2,2.7,31.9,No,Autumn,Synthetic
+EPK00036,2023,1,January,Khyber Pakhtunkhwa,Peshawar,Peshawar,Dengue,Vector-borne,40,0,39,4300000,8.6,7.6,40.6,NO,Winter,Synthetic
+EPK00903,2023,11,November,Balochistan,Quetta,Quetta,Dengue,Vector-borne,199,0,194,2600000,17.8,2.6,36.2,NO,Autumn,Synthetic
+EPK00828,2021,4,April,Balochistan,Quetta,Quetta,Hepatitis E,Waterborne,65,1,60,2600000,24.8,1.2,32.4,NO,Spring,Synthetic
+EPK01357,2022,12,December,Khyber Pakhtunkhwa,Swat,Mingora,Malaria,Vector-borne,109,0,106,2700000,10.7,18.2,41.4,NO,Winter,Synthetic
+EPK00408,2023,1,January,Khyber Pakhtunkhwa,Swat,Mingora,Dengue,Vector-borne,30,1,29,2700000,7.4,17.5,30.9,NO,Winter,Synthetic
+EPK00921,2021,10,October,Punjab,Rawalpindi,Rawalpindi,Leishmaniasis,Vector-borne,23,0,23,5400000,25.4,3.5,35.0,NO,Autumn,Synthetic
+EPK00538,2023,10,October,Khyber Pakhtunkhwa,Peshawar,Peshawar,Leishmaniasis,Vector-borne,6,0,6,4300000,19.2,3.1,39.2,NO,Autumn,Synthetic
+EPK00759,2022,2,February,Khyber Pakhtunkhwa,Swat,Mingora,Diarrhea,Waterborne,1127,0,1113,2700000,13.0,5.3,22.0,NO,Winter,Synthetic
+EPK01063,2022,4,April,Balochistan,Kech,Turbat,Malaria,Vector-borne,15,0,14,1100000,24.2,2.1,29.3,NO,Spring,Synthetic
+EPK00246,2022,3,March,Khyber Pakhtunkhwa,Peshawar,Peshawar,Hepatitis E,Waterborne,46,0,40,4300000,18.8,9.5,37.0,NO,Spring,Synthetic
+EPK01128,2022,5,May,Balochistan,Kech,Turbat,Malaria,Vector-borne,46,1,45,1100000,29.5,2.8,26.0,NO,Summer,Synthetic
+EPK00785,2022,1,January,Punjab,Lahore,Lahore,Hepatitis A,Waterborne,357,0,351,11000000,12.5,5.4,37.5,NO,Winter,Synthetic
+EPK00490,2023,3,March,Khyber Pakhtunkhwa,Peshawar,Peshawar,Diarrhea,Waterborne,675,0,664,4300000,16.1,7.0,51.4,NO,Spring,Synthetic
+EPK00155,2022,12,December,Sindh,Karachi,Karachi,Dengue,Vector-borne,641,6,615,16000000,18.2,8.8,25.9,NO,Winter,Synthetic
+EPK00962,2023,2,February,Khyber Pakhtunkhwa,Swat,Mingora,Leishmaniasis,Vector-borne,60,1,48,2700000,10.5,8.6,35.1,NO,Winter,Synthetic
+EPK00854,2023,6,June,Sindh,Karachi,Karachi,Malaria,Vector-borne,1688,5,1640,16000000,36.2,4.5,27.1,NO,Summer,Synthetic
+EPK00626,2022,6,June,Sindh,Karachi,Karachi,Cholera,Waterborne,201,1,188,16000000,39.2,9.4,34.2,NO,Summer,Synthetic
+EPK00686,2022,5,May,Balochistan,Kech,Turbat,Leishmaniasis,Vector-borne,12,0,11,1100000,29.5,2.8,26.0,NO,Summer,Synthetic
+EPK00570,2022,7,July,Sindh,Hyderabad,Hyderabad,Diarrhea,Waterborne,2403,5,2375,2400000,33.8,17.7,51.1,NO,Monsoon,Synthetic
+EPK01439,2021,1,January,Balochistan,Kech,Turbat,Hepatitis E,Waterborne,2,0,2,1100000,11.7,2.7,30.7,NO,Winter,Synthetic
+EPK00018,2021,9,September,Khyber Pakhtunkhwa,Peshawar,Peshawar,Hepatitis E,Waterborne,251,3,241,4300000,25.8,56.4,55.1,Unknown,Monsoon,Synthetic
+EPK00128,2023,7,July,Khyber Pakhtunkhwa,Peshawar,Peshawar,Hepatitis E,Waterborne,607,2,588,4300000,31.3,36.7,49.9,YES,Monsoon,Synthetic
+EPK01486,2022,12,December,Khyber Pakhtunkhwa,Peshawar,Peshawar,Hepatitis E,Waterborne,85,1,79,4300000,9.7,11.2,38.3,NO,Winter,Synthetic
+EPK00928,2022,5,May,Balochistan,Quetta,Quetta,Diarrhea,Waterborne,3069,1,3042,2600000,31.8,2.3,35.5,NO,Summer,Synthetic
+EPK00981,2023,3,March,Khyber Pakhtunkhwa,Swat,Mingora,Dengue,Vector-borne,19,0,18,2700000,20.2,9.2,38.0,NO,Spring,Synthetic
+EPK01482,2022,2,February,Sindh,Hyderabad,Hyderabad,Typhoid,Waterborne,137,0,133,2400000,17.3,15.6,40.5,NO,Winter,Synthetic
+EPK00191,2021,2,February,Punjab,Lahore,Lahore,Hepatitis A,Waterborne,270,1,260,11000000,16.1,11.1,39.2,NO,Winter,Synthetic
+EPK01140,2023,7,July,Khyber Pakhtunkhwa,Peshawar,Peshawar,Dengue,Vector-borne,143,0,139,4300000,31.3,36.7,49.9,YES,Monsoon,Synthetic
+EPK00993,2023,4,April,Punjab,Lahore,Lahore,Typhoid,Waterborne,938,2,900,11000000,26.7,2.7,26.1,NO,Spring,Synthetic
+EPK01476,2022,4,April,Sindh,Karachi,Karachi,Leishmaniasis,Vector-borne,258,0,247,16000000,30.8,3.7,32.2,NO,Spring,Synthetic
+EPK01263,2023,3,March,Balochistan,Kech,Turbat,Hepatitis E,Waterborne,13,0,13,1100000,18.9,1.1,44.0,NO,Spring,Synthetic
+EPK00607,2021,10,October,Balochistan,Kech,Turbat,Hepatitis E,Waterborne,32,0,31,1100000,23.8,3.7,22.1,NO,Autumn,Synthetic
+EPK00181,2023,11,November,Sindh,Hyderabad,Hyderabad,Hepatitis E,Waterborne,90,0,87,2400000,21.6,2.1,43.0,NO,Autumn,Synthetic
+EPK00302,2023,1,January,Punjab,Lahore,Lahore,Leishmaniasis,Vector-borne,309,1,299,11000000,12.5,10.4,30.6,NO,Winter,Synthetic
+EPK00497,2021,1,January,Punjab,Rawalpindi,Rawalpindi,Dengue,Vector-borne,238,0,234,5400000,10.0,8.3,37.0,NO,Winter,Synthetic
+EPK01304,2022,12,December,Balochistan,Quetta,Quetta,Malaria,Vector-borne,96,0,95,2600000,9.3,2.8,40.9,NO,Winter,Synthetic
+EPK01469,2021,3,March,Punjab,Lahore,Lahore,Hepatitis E,Waterborne,133,3,123,11000000,21.7,4.3,33.8,NO,Spring,Synthetic
+EPK01248,2023,11,November,Sindh,Hyderabad,Hyderabad,Malaria,Vector-borne,283,3,274,2400000,21.6,2.1,43.0,NO,Autumn,Synthetic
+EPK00518,2023,7,July,Balochistan,Quetta,Quetta,Cholera,Waterborne,237,5,219,2600000,30.9,47.4,61.5,YES,Monsoon,Synthetic
+EPK01070,2022,3,March,Sindh,Karachi,Karachi,Typhoid,Waterborne,1354,3,1311,16000000,23.2,2.7,37.7,NO,Spring,Synthetic
+EPK00477,2023,6,June,Khyber Pakhtunkhwa,Peshawar,Peshawar,Dengue,Vector-borne,33,0,120,4300000,30.3,1.1,29.3,NO,Summer,Synthetic
+EPK00158,2023,10,October,Sindh,Karachi,Karachi,Cholera,Waterborne,445,9,414,16000000,26.9,3.8,26.6,NO,Autumn,Synthetic
+EPK01196,2022,10,October,Khyber Pakhtunkhwa,Peshawar,Peshawar,Malaria,Vector-borne,615,0,602,4300000,26.8,15.0,44.6,NO,Autumn,Synthetic
+EPK00017,2022,6,June,Balochistan,Kech,Turbat,Leishmaniasis,Vector-borne,22,0,22,1100000,32.9,6.2,31.1,NO,Summer,Synthetic
+EPK01073,2022,1,January,Punjab,Lahore,Lahore,Malaria,Vector-borne,174,0,169,11000000,12.5,5.4,37.5,NO,Winter,Synthetic
+EPK00547,2023,8,August,Sindh,Hyderabad,Hyderabad,Cholera,Waterborne,130,2,115,2400000,35.1,28.5,51.1,NO,Monsoon,Synthetic
+EPK00659,2023,8,August,Khyber Pakhtunkhwa,Peshawar,Peshawar,Typhoid,Waterborne,1273,6,1224,4300000,30.5,148.2,83.9,NO,Monsoon,Synthetic
+EPK01237,2022,3,March,Sindh,Hyderabad,Hyderabad,Typhoid,Waterborne,365,2,355,2400000,22.9,11.2,36.8,NO,Spring,Synthetic
+EPK01020,2021,3,March,Khyber Pakhtunkhwa,Peshawar,Peshawar,Leishmaniasis,Vector-borne,65,0,62,4300000,17.4,19.6,44.3,NO,Spring,Synthetic
+EPK01269,2023,7,July,Sindh,Hyderabad,Hyderabad,Hepatitis E,Waterborne,118,2,111,2400000,35.0,21.7,64.1,NO,Monsoon,Synthetic
+EPK00960,2023,11,November,Khyber Pakhtunkhwa,Swat,Mingora,Typhoid,Waterborne,378,0,364,2700000,15.5,12.3,39.8,NO,Autumn,Synthetic
+EPK01422,2022,6,June,Punjab,Rawalpindi,Rawalpindi,Cholera,Waterborne,111,3,103,5400000,35.5,31.6,45.2,NO,Summer,Synthetic
+EPK00284,2021,8,August,Khyber Pakhtunkhwa,Peshawar,Peshawar,Dengue,Vector-borne,263,1,253,4300000,28.6,62.9,58.5,NO,Monsoon,Synthetic
+EPK00798,2022,3,March,Balochistan,Quetta,Quetta,Dengue,Vector-borne,29,0,28,2600000,18.6,3.9,29.0,NO,Spring,Synthetic
+EPK00226,2023,6,June,Balochistan,Quetta,Quetta,Cholera,Waterborne,82,2,77,2600000,31.0,5.5,40.2,YES,Summer,Synthetic
+EPK00027,2021,7,July,Balochistan,Quetta,Quetta,Cholera,Waterborne,71,1,68,2600000,32.5,22.5,50.9,NO,Monsoon,Synthetic
+EPK00438,2022,7,July,Sindh,Hyderabad,Hyderabad,Typhoid,Waterborne,538,1,525,2400000,33.8,17.7,51.1,NO,Monsoon,Synthetic
+EPK01470,2021,2,February,Sindh,Karachi,Karachi,Cholera,Waterborne,61,1,59,16000000,18.4,9.4,35.4,NO,Winter,Synthetic
+EPK00038,2021,1,January,Sindh,Hyderabad,Hyderabad,Dengue,Vector-borne,86,1,84,2400000,13.7,7.9,42.2,NO,Winter,Synthetic
+EPK00750,2023,7,July,Punjab,Lahore,Lahore,Leishmaniasis,Vector-borne,49,0,49,11000000,35.3,100.1,74.5,NO,Monsoon,Synthetic
+EPK01046,2023,4,April,Punjab,Rawalpindi,Rawalpindi,Malaria,Vector-borne,239,1,232,5400000,27.3,18.1,36.0,NO,Spring,Synthetic
+EPK00470,2021,4,April,Sindh,Karachi,Karachi,Typhoid,Waterborne,2594,14,2508,16000000,29.4,8.3,34.1,NO,Spring,Synthetic
+EPK01291,2021,1,January,Punjab,Rawalpindi,Rawalpindi,Hepatitis E,Waterborne,63,0,61,5400000,10.0,8.3,37.0,NO,Winter,Synthetic
+EPK01485,2021,2,February,Khyber Pakhtunkhwa,Peshawar,Peshawar,Diarrhea,Waterborne,2744,0,3042,4300000,9.5,6.3,40.1,NO,Winter,Synthetic
+EPK00688,2022,11,November,Khyber Pakhtunkhwa,Peshawar,Peshawar,Diarrhea,Waterborne,2817,3,2782,4300000,16.9,5.8,26.2,NO,Autumn,Synthetic
+EPK01450,2023,5,May,Punjab,Lahore,Lahore,Dengue,Vector-borne,63,1,59,11000000,34.2,6.0,35.1,NO,Summer,Synthetic
+EPK00640,2023,4,April,Khyber Pakhtunkhwa,Swat,Mingora,Leishmaniasis,Vector-borne,51,0,50,2700000,25.8,23.0,46.6,NO,Spring,Synthetic
+EPK01343,2023,8,August,Sindh,Karachi,Karachi,Hepatitis E,Waterborne,984,10,940,16000000,36.9,16.3,45.9,NO,Monsoon,Synthetic
+EPK01219,2021,4,April,Sindh,Karachi,Karachi,Leishmaniasis,Vector-borne,278,1,271,16000000,29.4,1.6,39.2,NO,Spring,Synthetic
+EPK01159,2022,12,December,Khyber Pakhtunkhwa,Swat,Mingora,Dengue,Vector-borne,146,2,142,2700000,10.7,18.2,39.2,NO,Winter,Synthetic
+EPK01262,2021,2,February,Sindh,Hyderabad,Hyderabad,Cholera,Waterborne,20,1,19,2400000,17.0,4.8,31.0,NO,Winter,Synthetic
+EPK01376,2022,10,October,Balochistan,Quetta,Quetta,Hepatitis A,Waterborne,108,0,108,2600000,23.5,4.1,40.0,NO,Autumn,Synthetic
+EPK00801,2021,6,June,Khyber Pakhtunkhwa,Karachi,Karachi,Leishmaniasis,Vector-borne,125,0,116,16000000,37.5,11.3,38.0,NO,Summer,Synthetic
+EPK00161,2021,3,March,Balochistan,Kech,Turbat,Hepatitis E,Waterborne,14,0,14,1100000,18.2,3.6,39.2,Unknown,Spring,Synthetic
+EPK00957,2021,8,August,Balochistan,Quetta,Quetta,Hepatitis E,Waterborne,189,4,178,2600000,29.9,7.7,54.7,NO,Monsoon,Synthetic
+EPK01187,2023,7,July,Sindh,Hyderabad,Hyderabad,Malaria,Vector-borne,136,1,134,2400000,35.0,21.7,39.2,NO,Monsoon,Synthetic
+EPK00822,2023,9,September,Sindh,Hyderabad,Hyderabad,Hepatitis A,Waterborne,344,1,333,2400000,33.4,11.4,59.9,NO,Monsoon,Synthetic
+EPK01339,2023,3,March,Khyber Pakhtunkhwa,Peshawar,Peshawar,Leishmaniasis,Vector-borne,80,0,79,4300000,16.1,7.0,51.4,NO,Spring,Synthetic
+EPK00878,2021,4,April,Sindh,Hyderabad,Hyderabad,Malaria,Vector-borne,32,0,31,2400000,28.5,7.6,48.9,NO,Spring,Synthetic
+EPK00914,2022,10,October,Khyber Pakhtunkhwa,Peshawar,Peshawar,Cholera,Waterborne,105,3,99,4300000,26.8,15.0,44.6,NO,Autumn,Synthetic
+EPK00153,2021,9,September,Sindh,Karachi,Karachi,Hepatitis E,Waterborne,427,3,407,16000000,34.1,127.1,67.3,NO,Monsoon,Synthetic
+EPK01386,2022,5,May,Punjab,Lahore,Lahore,Typhoid,Waterborne,2974,12,2876,11000000,34.4,34.2,31.9,NO,Summer,Synthetic
+EPK00510,2022,6,June,Sindh,Hyderabad,Hyderabad,Cholera,Waterborne,38,2,35,2400000,25.8,4.2,40.8,NO,Summer,Synthetic
+EPK01136,2022,5,May,Balochistan,Quetta,Quetta,Cholera,Waterborne,58,0,56,2600000,31.8,2.3,35.5,NO,Summer,Synthetic
+EPK01251,2022,10,October,Sindh,Karachi,Karachi,Malaria,Vector-borne,1919,6,1869,16000000,27.5,15.4,36.8,NO,Autumn,Synthetic
+EPK01270,2023,3,March,Sindh,Hyderabad,Hyderabad,Hepatitis A,Waterborne,39,0,39,2400000,22.7,3.8,30.2,NO,Spring,Synthetic
+EPK00104,2023,2,February,Balochistan,Kech,Turbat,Cholera,Waterborne,4,0,3,1100000,12.5,0.3,35.0,NO,Winter,Synthetic
+EPK00587,2023,5,May,Sindh,Karachi,Karachi,Cholera,Waterborne,201,5,181,16000000,35.7,6.0,35.1,NO,Summer,Synthetic
+EPK01341,2022,2,February,Punjab,Rawalpindi,Rawalpindi,Typhoid,Waterborne,229,2,218,5400000,15.5,12.1,43.4,NO,Winter,Synthetic
+EPK01144,2023,12,December,Balochistan,Kech,Turbat,Typhoid,Waterborne,82,1,79,1100000,12.4,4.8,34.6,NO,Winter,Synthetic
+EPK00054,2023,1,January,Punjab,Rawalpindi,Rawalpindi,Cholera,Waterborne,16,0,15,5400000,14.1,5.0,36.2,NO,Winter,Synthetic
+EPK00152,2021,12,December,Balochistan,Kech,Turbat,Leishmaniasis,Vector-borne,12,0,12,1100000,10.3,2.4,42.2,NO,Winter,Synthetic
+EPK00404,2021,2,February,Khyber Pakhtunkhwa,Peshawar,Peshawar,Hepatitis A,Waterborne,70,0,69,4300000,9.5,6.3,40.1,NO,Winter,Synthetic
+EPK01467,2022,3,March,Punjab,Lahore,Lahore,Hepatitis A,Waterborne,445,0,439,11000000,21.6,11.2,50.0,NO,Spring,Synthetic
+EPK00208,2021,2,February,Punjab,Lahore,Lahore,Dengue,Vector-borne,131,0,128,11000000,16.1,11.1,39.2,NO,Winter,Synthetic
+EPK01430,2023,7,July,Khyber Pakhtunkhwa,Swat,Mingora,Cholera,Waterborne,167,6,150,2700000,27.9,8.3,39.9,NO,Monsoon,Synthetic
+EPK01123,2022,12,December,Punjab,Rawalpindi,Rawalpindi,Cholera,Waterborne,21,0,21,5400000,13.6,11.2,43.7,NO,Winter,Synthetic
+EPK01331,2021,9,September,Khyber Pakhtunkhwa,Peshawar,Peshawar,Hepatitis A,Waterborne,264,3,255,4300000,25.5,56.4,55.1,NO,Monsoon,Synthetic
+EPK00009,2023,8,August,Khyber Pakhtunkhwa,Peshawar,Peshawar,Cholera,Waterborne,301,6,277,4300000,25.8,148.2,83.9,NO,Monsoon,Synthetic
+EPK01015,2023,4,April,Sindh,Karachi,Karachi,Dengue,Vector-borne,147,2,143,16000000,30.4,5.3,36.7,NO,Spring,Synthetic
+EPK01356,2021,10,October,Khyber Pakhtunkhwa,Swat,Mingora,Malaria,Vector-borne,196,0,195,2700000,19.0,8.3,41.5,NO,Autumn,Synthetic
+EPK01061,2023,2,February,Punjab,Rawalpindi,Rawalpindi,Hepatitis E,Waterborne,90,1,89,5400000,15.5,12.9,39.0,NO,Winter,Synthetic
+EPK00453,2023,11,November,Punjab,Rawalpindi,Rawalpindi,Diarrhea,Waterborne,3111,4,3081,5400000,18.7,5.5,33.9,NO,Autumn,Synthetic
+EPK00254,2022,9,September,Sindh,Karachi,Karachi,Dengue,Vector-borne,2038,17,1966,16000000,34.5,41.2,48.8,YES,Monsoon,Synthetic
+EPK00897,2021,12,December,Punjab,Lahore,Lahore,Malaria,Vector-borne,1174,7,1144,11000000,11.4,10.6,26.7,NO,Winter,Synthetic
+EPK01321,2021,8,August,Balochistan,Quetta,Quetta,Leishmaniasis,Vector-borne,11,0,48,2600000,29.9,7.7,39.2,NO,Monsoon,Synthetic
+EPK00881,2022,11,November,Balochistan,Quetta,Quetta,Leishmaniasis,Vector-borne,24,0,23,2600000,15.0,1.4,26.1,NO,Autumn,Synthetic
+EPK01426,2021,6,June,Sindh,Hyderabad,Hyderabad,Diarrhea,Waterborne,3837,3,3800,2400000,38.7,4.0,39.2,NO,Summer,Synthetic
+EPK00624,2021,2,February,Punjab,Rawalpindi,Rawalpindi,Malaria,Vector-borne,476,1,469,5400000,15.3,13.8,42.5,YES,Winter,Synthetic
+EPK00346,2023,7,July,Punjab,Lahore,Lahore,Diarrhea,Waterborne,15872,15,3042,11000000,35.3,100.1,74.5,NO,Monsoon,Synthetic
+EPK01299,2022,2,February,Punjab,Rawalpindi,Rawalpindi,Hepatitis E,Waterborne,37,0,36,5400000,15.5,12.1,43.4,NO,Winter,Synthetic
+EPK00263,2023,4,April,Sindh,Karachi,Karachi,Malaria,Vector-borne,217,1,210,16000000,30.4,5.3,36.7,NO,Spring,Synthetic
+EPK00151,2021,5,May,Punjab,Lahore,Lahore,Hepatitis A,Waterborne,386,0,374,11000000,30.2,3.2,48.6,NO,Summer,Synthetic
+EPK00473,2022,12,December,Khyber Pakhtunkhwa,Swat,Mingora,Cholera,Waterborne,13,0,13,2700000,10.7,18.2,41.4,NO,Winter,Synthetic
+EPK00641,2023,4,April,Balochistan,Kech,Turbat,Cholera,Waterborne,4,0,4,1100000,26.1,0.8,43.0,NO,Spring,Synthetic
+EPK01497,2022,8,August,Punjab,Rawalpindi,Rawalpindi,Malaria,Vector-borne,3529,9,3446,5400000,35.1,155.9,39.2,NO,Monsoon,Synthetic
+EPK01423,2023,12,December,Khyber Pakhtunkhwa,Peshawar,Peshawar,Diarrhea,Waterborne,2741,1,2714,4300000,7.6,19.2,34.7,NO,Winter,Synthetic
+EPK00551,2022,9,September,Khyber Pakhtunkhwa,Peshawar,Peshawar,Hepatitis A,Waterborne,478,1,472,4300000,26.5,64.8,57.7,YES,Monsoon,Synthetic
+EPK00929,2022,3,March,Balochistan,Kech,Turbat,Cholera,Waterborne,13,0,13,1100000,17.4,5.0,29.2,NO,Spring,Synthetic
+EPK00489,2021,11,November,Khyber Pakhtunkhwa,Peshawar,Peshawar,Typhoid,Waterborne,677,5,654,4300000,14.0,14.0,39.7,NO,Autumn,Synthetic
+EPK01172,2022,4,April,Sindh,Karachi,Karachi,Malaria,Vector-borne,121,0,119,16000000,30.8,3.7,32.2,NO,Spring,Synthetic
+EPK00147,2022,11,November,Balochistan,Quetta,Quetta,Cholera,Waterborne,7,0,7,2600000,15.0,8.3,26.1,NO,Autumn,Synthetic
+EPK00403,2021,4,April,Khyber Pakhtunkhwa,Swat,Mingora,Leishmaniasis,Vector-borne,95,0,93,2700000,23.4,4.9,42.6,NO,Spring,Synthetic
+EPK00955,2021,12,December,Punjab,Rawalpindi,Rawalpindi,Cholera,Waterborne,19,0,19,5400000,12.1,4.8,39.2,NO,Winter,Synthetic
+EPK01418,2022,6,June,Balochistan,Kech,Turbat,Cholera,Waterborne,16,0,15,1100000,32.9,6.2,31.1,NO,Summer,Synthetic
+EPK00660,2021,7,July,Balochistan,Kech,Turbat,Leishmaniasis,Vector-borne,5,0,5,1100000,29.9,25.3,68.2,NO,Monsoon,Synthetic
+EPK00464,2022,9,September,Khyber Pakhtunkhwa,Peshawar,Peshawar,Typhoid,Waterborne,1876,7,1818,4300000,26.5,64.8,57.7,YES,Monsoon,Synthetic
+EPK00187,2023,10,October,Balochistan,Quetta,Quetta,Leishmaniasis,Vector-borne,11,0,11,2600000,21.8,4.1,32.9,NO,Autumn,Synthetic
+EPK01148,2023,3,March,Punjab,Rawalpindi,Rawalpindi,Diarrhea,Waterborne,4060,1,4017,5400000,21.0,14.8,43.5,NO,Spring,Synthetic
+EPK01225,2022,2,February,Khyber Pakhtunkhwa,Peshawar,Peshawar,Cholera,Waterborne,17,0,16,4300000,11.5,3.6,38.6,NO,Winter,Synthetic
+EPK00609,2023,3,March,Balochistan,Quetta,Quetta,Dengue,Vector-borne,43,0,42,2600000,18.8,7.8,43.7,NO,Spring,Synthetic
+EPK00144,2023,9,September,Punjab,Lahore,Lahore,Hepatitis A,Waterborne,730,0,718,11000000,32.3,129.8,39.2,NO,Monsoon,Synthetic
+EPK00752,2023,5,May,Khyber Pakhtunkhwa,Swat,Mingora,Leishmaniasis,Vector-borne,64,0,60,2700000,30.9,8.7,36.6,NO,Summer,Synthetic
+EPK00982,2023,4,April,Khyber Pakhtunkhwa,Swat,Mingora,Diarrhea,Waterborne,2406,5,2379,2700000,25.8,8.3,39.2,NO,Spring,Synthetic
+EPK00198,2021,8,August,Sindh,Hyderabad,Hyderabad,Leishmaniasis,Vector-borne,4,0,4,2400000,34.8,32.7,62.0,NO,Monsoon,Synthetic
+EPK00884,2022,2,February,Punjab,Lahore,Lahore,Leishmaniasis,Vector-borne,188,0,183,11000000,12.7,5.9,36.0,NO,Winter,Synthetic
+EPK00280,2022,9,September,Sindh,Hyderabad,Hyderabad,Hepatitis A,Waterborne,206,0,201,2400000,33.6,94.6,67.9,NO,Monsoon,Synthetic
+EPK00294,2021,4,April,Punjab,Lahore,Lahore,Cholera,Waterborne,120,3,110,11000000,25.5,8.6,45.3,NO,Spring,Synthetic
+EPK01377,2021,8,August,Khyber Pakhtunkhwa,Peshawar,Peshawar,Hepatitis E,Waterborne,337,3,102,4300000,28.6,62.9,58.5,NO,Monsoon,Synthetic
+EPK00401,2021,5,May,Khyber Pakhtunkhwa,Swat,Mingora,Diarrhea,Waterborne,1322,1,1312,2700000,29.6,22.5,33.3,NO,Summer,Synthetic
+EPK00123,2022,2,February,Punjab,Lahore,Lahore,Malaria,Vector-borne,358,3,352,11000000,12.7,5.9,36.0,No,Winter,Synthetic
+EPK01208,2021,12,December,Balochistan,Quetta,Quetta,Typhoid,Waterborne,160,0,156,2600000,11.5,1.5,22.9,NO,Winter,Synthetic
+EPK00203,2022,9,September,Khyber Pakhtunkhwa,Swat,Mingora,Cholera,Waterborne,138,1,134,2700000,26.2,32.3,50.7,YES,Monsoon,Synthetic
+EPK00836,2021,7,July,Sindh,Hyderabad,Hyderabad,Leishmaniasis,Vector-borne,42,0,42,2400000,35.4,51.5,52.0,NO,Monsoon,Synthetic
+EPK00247,2022,10,October,Punjab,Lahore,Lahore,Hepatitis A,Waterborne,403,1,391,11000000,25.0,6.8,20.7,NO,Autumn,Synthetic
+EPK01435,2023,1,January,Sindh,Hyderabad,Hyderabad,Hepatitis E,Waterborne,26,0,25,2400000,13.0,4.9,41.8,NO,Winter,Synthetic
+EPK01421,2022,1,January,Sindh,Hyderabad,Hyderabad,Diarrhea,Waterborne,738,2,732,2400000,14.7,3.1,30.7,NO,Winter,Synthetic
+EPK01154,2023,12,December,Khyber Pakhtunkhwa,Swat,Mingora,Typhoid,Waterborne,158,0,151,2700000,11.5,16.1,37.7,NO,Winter,Synthetic
+EPK00385,2021,8,August,Balochistan,Kech,Turbat,Hepatitis A,Waterborne,91,1,88,1100000,32.6,44.3,39.2,NO,Monsoon,Synthetic
+EPK01335,2021,4,April,Balochistan,Quetta,Quetta,Typhoid,Waterborne,376,0,366,2600000,24.8,1.2,32.4,NO,Spring,Synthetic
+EPK00855,2021,6,June,Sindh,Hyderabad,Hyderabad,Hepatitis E,Waterborne,137,0,131,2400000,38.7,4.0,42.0,NO,Summer,Synthetic
+EPK00220,2023,1,January,Balochistan,Quetta,Quetta,Typhoid,Waterborne,88,0,85,2600000,25.8,0.7,39.6,NO,Winter,Synthetic
+EPK00642,2022,1,January,Khyber Pakhtunkhwa,Swat,Mingora,Cholera,Waterborne,30,0,29,2700000,9.7,6.4,25.6,YES,Winter,Synthetic
+EPK00002,2021,8,August,Balochistan,Kech,Turbat,Hepatitis E,Waterborne,63,0,59,1100000,32.6,44.3,66.6,NO,Monsoon,Synthetic
+EPK00113,2023,5,May,Punjab,Rawalpindi,Rawalpindi,Leishmaniasis,Vector-borne,72,0,67,5400000,32.1,16.2,41.2,NO,Summer,Synthetic
+EPK00699,2021,2,February,Sindh,Hyderabad,Hyderabad,Hepatitis A,Waterborne,33,0,33,2400000,17.0,4.8,31.0,NO,Winter,Synthetic
+EPK01444,2023,9,September,Sindh,Hyderabad,Hyderabad,Diarrhea,Waterborne,4955,3,4900,2400000,33.4,11.4,59.9,NO,Monsoon,Synthetic
+EPK00952,2023,10,October,Punjab,Lahore,Lahore,Hepatitis E,Waterborne,190,3,102,11000000,23.2,8.3,40.7,NO,Autumn,Synthetic
+EPK01330,2023,6,June,Punjab,Lahore,Lahore,Dengue,Vector-borne,127,2,120,11000000,35.3,14.6,35.3,NO,Summer,Synthetic
+EPK01292,2022,3,March,Punjab,Lahore,Lahore,Diarrhea,Waterborne,6649,8,6576,11000000,21.6,11.2,50.0,NO,Spring,Synthetic
+EPK01366,2022,8,August,Sindh,Karachi,Karachi,Hepatitis A,Waterborne,1972,2,1926,16000000,36.0,55.3,62.6,YES,Monsoon,Synthetic
+EPK01137,2021,3,March,Sindh,Hyderabad,Hyderabad,Hepatitis A,Waterborne,19,0,19,2400000,21.8,1.7,37.8,NO,Spring,Synthetic
+EPK01257,2021,7,July,Khyber Pakhtunkhwa,Peshawar,Peshawar,Dengue,Vector-borne,332,6,313,4300000,31.2,75.7,63.1,YES,Monsoon,Synthetic
+EPK00664,2022,10,October,Sindh,Karachi,Karachi,Typhoid,Waterborne,2453,8,2376,16000000,27.5,15.4,36.8,NO,Autumn,Synthetic
+EPK01385,2023,7,July,Punjab,Lahore,Lahore,Cholera,Waterborne,432,15,397,11000000,35.3,100.1,74.5,NO,Monsoon,Synthetic
+EPK01258,2022,1,January,Sindh,Hyderabad,Hyderabad,Leishmaniasis,Vector-borne,26,0,26,2400000,14.7,3.1,30.7,NO,Winter,Synthetic
+EPK01344,2021,5,May,Sindh,Karachi,Karachi,Hepatitis E,Waterborne,415,4,397,16000000,34.9,3.4,33.1,NO,Summer,Synthetic
+EPK00318,2022,1,January,Balochistan,Quetta,Quetta,Diarrhea,Waterborne,598,1,592,2600000,7.0,0.7,40.5,NO,Winter,Synthetic
+EPK00649,2022,2,February,Balochistan,Kech,Turbat,Diarrhea,Waterborne,217,0,216,1100000,12.8,3.5,40.1,NO,Winter,Synthetic
+EPK00710,2023,7,July,Sindh,Hyderabad,Hyderabad,Leishmaniasis,Vector-borne,20,0,19,2400000,35.0,21.7,64.1,NO,Monsoon,Synthetic
+EPK01283,2023,10,October,Balochistan,Quetta,Quetta,Dengue,Vector-borne,295,2,284,2600000,21.8,4.1,32.9,NO,Autumn,Synthetic
+EPK00973,2023,5,May,Balochistan,Kech,Turbat,Malaria,Vector-borne,32,1,30,1100000,31.0,4.2,42.2,NO,Summer,Synthetic
+EPK00628,2023,9,September,Sindh,Karachi,Karachi,Malaria,Vector-borne,7260,26,7103,16000000,34.8,3.4,50.6,YES,Monsoon,Synthetic
+EPK00633,2021,5,May,Balochistan,Quetta,Quetta,Diarrhea,Waterborne,4601,6,4544,2600000,32.5,9.1,35.0,NO,Summer,Synthetic
+EPK01307,2021,2,February,Balochistan,Quetta,Quetta,Cholera,Waterborne,13,0,13,2600000,11.1,8.3,38.2,NO,Winter,Synthetic
+EPK01249,2022,4,April,Khyber Pakhtunkhwa,Swat,Mingora,Malaria,Vector-borne,54,0,53,2700000,22.1,13.7,34.7,NO,Spring,Synthetic
+EPK01474,2022,4,April,Balochistan,Kech,Turbat,Hepatitis A,Waterborne,18,0,17,1100000,24.2,2.1,29.3,NO,Spring,Synthetic
+EPK01255,2023,7,July,Balochistan,Quetta,Quetta,Typhoid,Waterborne,1377,6,1325,2600000,30.9,47.4,61.5,YES,Monsoon,Synthetic
+EPK01396,2021,1,January,Sindh,Hyderabad,Hyderabad,Hepatitis A,Waterborne,52,0,51,2400000,13.7,7.9,42.2,NO,Winter,Synthetic
+EPK00796,2023,6,June,Sindh,Karachi,Karachi,Diarrhea,Waterborne,16858,16,16666,16000000,36.2,4.5,27.1,NO,Summer,Synthetic
+EPK00646,2021,5,May,Sindh,Karachi,Karachi,Dengue,Vector-borne,146,3,140,16000000,34.9,3.4,33.1,NO,Summer,Synthetic
+EPK01013,2023,8,August,Punjab,Lahore,Lahore,Hepatitis A,Waterborne,417,1,407,11000000,31.2,17.9,50.0,NO,Monsoon,Synthetic
+EPK00557,2023,9,September,Khyber Pakhtunkhwa,Peshawar,Peshawar,Dengue,Vector-borne,613,4,588,4300000,27.3,38.3,41.8,NO,Monsoon,Synthetic
+EPK00682,2021,9,September,Sindh,Karachi,Karachi,Malaria,Vector-borne,2707,14,2641,16000000,34.1,127.1,67.3,NO,Monsoon,Synthetic
+EPK00578,2022,8,August,Punjab,Rawalpindi,Rawalpindi,Typhoid,Waterborne,4280,20,4131,5400000,35.1,155.9,78.5,NO,Monsoon,Synthetic
+EPK01110,2022,9,September,Khyber Pakhtunkhwa,Peshawar,Peshawar,Dengue,Vector-borne,1122,12,1078,4300000,26.5,64.8,57.7,YES,Monsoon,Synthetic
+EPK01267,2022,10,October,Balochistan,Quetta,Quetta,Typhoid,Waterborne,403,0,390,2600000,23.5,4.1,40.0,NO,Autumn,Synthetic
+EPK01184,2023,4,April,Khyber Pakhtunkhwa,Swat,Mingora,Typhoid,Waterborne,581,1,568,2700000,25.8,23.0,46.6,NO,Spring,Synthetic
+EPK00525,2021,1,January,Punjab,Rawalpindi,Rawalpindi,Cholera,Waterborne,31,0,30,5400000,10.0,8.3,37.0,NO,Winter,Synthetic
+EPK01060,2022,7,July,Khyber Pakhtunkhwa,Swat,Mingora,Typhoid,Waterborne,1427,6,1385,2700000,29.7,67.7,66.6,YES,Monsoon,Synthetic
+EPK00541,2022,2,February,Balochistan,Kech,Turbat,Dengue,Vector-borne,11,0,11,1100000,12.8,3.5,40.1,NO,Winter,Synthetic
+EPK01195,2023,4,April,Punjab,Rawalpindi,Rawalpindi,Diarrhea,Waterborne,5000,3,4953,5400000,27.3,18.1,36.0,NO,Spring,Synthetic
+EPK00749,2022,3,March,Punjab,Rawalpindi,Rawalpindi,Hepatitis A,Waterborne,113,1,111,5400000,20.5,8.3,28.5,NO,Spring,Synthetic
+EPK01399,2021,12,December,Sindh,Karachi,Karachi,Dengue,Vector-borne,436,7,415,16000000,15.7,7.7,44.8,NO,Winter,Synthetic
+EPK00485,2022,6,June,Sindh,Karachi,Karachi,Malaria,Vector-borne,681,0,662,16000000,39.2,9.4,34.2,NO,Summer,Synthetic
+EPK00096,2022,11,November,Balochistan,Kech,Turbat,Diarrhea,Waterborne,962,0,950,1100000,16.2,2.7,31.9,NO,Autumn,Synthetic
+EPK01021,2021,12,December,Sindh,Hyderabad,Hyderabad,Typhoid,Waterborne,147,1,144,2400000,13.8,12.5,44.8,NO,Winter,Synthetic
+EPK00564,2023,9,September,Balochistan,Quetta,Quetta,Hepatitis E,Waterborne,131,0,124,2600000,28.1,2.0,50.0,NO,Monsoon,Synthetic
+EPK01265,2021,3,March,Punjab,Lahore,Lahore,Hepatitis A,Waterborne,96,0,94,11000000,21.7,4.3,33.8,NO,Spring,Synthetic
+EPK00743,2023,10,October,Punjab,Lahore,Lahore,Hepatitis A,Waterborne,541,1,527,11000000,23.2,13.2,40.7,NO,Autumn,Synthetic
+EPK00864,2022,3,March,Khyber Pakhtunkhwa,Swat,Mingora,Malaria,Vector-borne,35,0,35,2700000,16.7,9.5,45.4,NO,Spring,Synthetic
+EPK00892,2022,8,August,Sindh,Hyderabad,Hyderabad,Diarrhea,Waterborne,5908,4,5840,2400000,36.0,51.5,58.4,YES,Monsoon,Synthetic
+EPK01039,2023,5,May,Balochistan,Kech,Turbat,Hepatitis E,Waterborne,25,0,24,1100000,31.0,4.2,42.2,NO,Summer,Synthetic
+EPK00207,2021,9,September,Khyber Pakhtunkhwa,Swat,Mingora,Cholera,Waterborne,236,5,220,2700000,26.0,8.3,61.3,NO,Monsoon,Synthetic
+EPK00393,2021,12,December,Khyber Pakhtunkhwa,Peshawar,Peshawar,Malaria,Vector-borne,311,1,302,4300000,9.8,10.7,50.1,NO,Winter,Synthetic
+EPK00795,2023,1,January,Khyber Pakhtunkhwa,Peshawar,Peshawar,Diarrhea,Waterborne,672,1,668,4300000,8.6,7.6,40.6,NO,Winter,Synthetic
+EPK00871,2023,9,September,Sindh,Karachi,Karachi,Hepatitis A,Waterborne,1913,6,1866,16000000,34.8,3.4,50.6,YES,Monsoon,Synthetic
+EPK00398,2021,10,October,Khyber Pakhtunkhwa,Swat,Mingora,Hepatitis E,Waterborne,94,3,86,2700000,19.0,23.3,41.5,NO,Autumn,Synthetic
+EPK00767,2022,3,March,Punjab,Lahore,Lahore,Hepatitis E,Waterborne,171,1,165,11000000,21.6,11.2,50.0,NO,Spring,Synthetic
+EPK01389,2022,9,September,Balochistan,Quetta,Quetta,Leishmaniasis,Vector-borne,14,0,14,2600000,28.4,7.0,55.4,NO,Monsoon,Synthetic
+EPK01242,2021,7,July,Punjab,Lahore,Lahore,Malaria,Vector-borne,1925,4,1886,11000000,32.8,19.1,63.0,NO,Monsoon,Synthetic
+EPK01029,2022,10,October,Punjab,Rawalpindi,Rawalpindi,Hepatitis E,Waterborne,217,1,208,5400000,27.3,2.7,31.2,NO,Autumn,Synthetic
+EPK00643,2023,12,December,Sindh,Hyderabad,Hyderabad,Typhoid,Waterborne,140,0,138,2400000,17.0,6.0,39.2,NO,Winter,Synthetic
+EPK00613,2023,12,December,Balochistan,Quetta,Quetta,Diarrhea,Waterborne,1474,1,1460,2600000,11.6,7.6,31.4,NO,Winter,Synthetic
+EPK00961,2021,8,August,Khyber Pakhtunkhwa,Peshawar,Peshawar,Diarrhea,Waterborne,6008,7,5944,4300000,28.6,62.9,58.5,NO,Monsoon,Synthetic
+EPK00726,2022,6,June,Punjab,Lahore,Lahore,Hepatitis A,Waterborne,484,0,478,11000000,34.2,9.2,29.4,NO,Summer,Synthetic
+EPK00684,2022,4,April,Khyber Pakhtunkhwa,Peshawar,Peshawar,Malaria,Vector-borne,95,0,271,4300000,22.4,9.8,40.1,NO,Spring,Synthetic
+EPK00099,2023,1,January,Khyber Pakhtunkhwa,Swat,Mingora,Hepatitis E,Waterborne,36,0,35,2700000,7.4,17.5,30.9,NO,Winter,Synthetic
+EPK00805,2023,6,June,Punjab,Rawalpindi,Rawalpindi,Malaria,Vector-borne,462,2,450,5400000,35.2,7.5,22.2,NO,Summer,Synthetic
+EPK00407,2021,6,June,Khyber Pakhtunkhwa,Peshawar,Peshawar,Typhoid,Waterborne,1052,2,1027,4300000,34.0,7.3,35.5,NO,Summer,Synthetic
+EPK00503,2022,10,October,Balochistan,Kech,Turbat,Hepatitis A,Waterborne,75,0,74,1100000,20.8,2.9,31.6,NO,Autumn,Synthetic
+EPK01072,2021,3,March,Sindh,Karachi,Karachi,Malaria,Vector-borne,298,0,290,16000000,25.0,5.6,35.9,NO,Spring,Synthetic
+EPK01057,2023,7,July,Sindh,Hyderabad,Hyderabad,Dengue,Vector-borne,82,0,81,2400000,35.0,21.7,64.1,NO,Monsoon,Synthetic
+EPK00930,2022,1,January,Balochistan,Quetta,Quetta,Cholera,Waterborne,21,0,20,2600000,7.0,0.7,40.5,NO,Winter,Synthetic
+EPK00780,2022,7,July,Sindh,Karachi,Karachi,Hepatitis A,Waterborne,1991,3,1954,16000000,35.5,16.0,55.8,YES,Monsoon,Synthetic
+EPK00201,2021,6,June,Sindh,Hyderabad,Hyderabad,Malaria,Vector-borne,305,1,297,2400000,38.7,4.0,42.0,NO,Summer,Synthetic
+EPK00135,2023,9,September,Sindh,Karachi,Karachi,Diarrhea,Waterborne,24290,25,24019,16000000,34.8,3.4,50.6,YES,Monsoon,Synthetic
+EPK01052,2022,10,October,Sindh,Hyderabad,Hyderabad,Malaria,Vector-borne,373,0,363,2400000,28.1,18.4,40.4,NO,Autumn,Synthetic
+EPK00041,2022,9,September,Balochistan,Kech,Turbat,Hepatitis E,Waterborne,95,2,88,1100000,28.5,6.9,35.5,NO,Monsoon,Synthetic
+EPK01018,2023,4,April,Punjab,Lahore,Lahore,Hepatitis E,Waterborne,122,3,114,11000000,26.7,2.7,26.1,NO,Spring,Synthetic
+EPK00231,2021,3,March,Khyber Pakhtunkhwa,Swat,Mingora,Dengue,Vector-borne,16,0,16,2700000,17.7,3.5,40.9,NO,Spring,Synthetic
+EPK00379,2021,11,November,Balochistan,Quetta,Quetta,Malaria,Vector-borne,645,1,629,2600000,16.1,1.4,26.5,NO,Autumn,Synthetic
+EPK00289,2021,1,January,Sindh,Hyderabad,Hyderabad,Diarrhea,Waterborne,322,0,314,2400000,13.7,8.3,39.2,NO,Winter,Synthetic
+EPK00419,2023,9,September,Khyber Pakhtunkhwa,Swat,Mingora,Typhoid,Waterborne,599,4,578,2700000,28.3,11.5,40.9,NO,Monsoon,Synthetic
+EPK00392,2021,12,December,Punjab,Rawalpindi,Rawalpindi,Leishmaniasis,Vector-borne,58,0,56,5400000,12.1,4.8,32.3,NO,Winter,Synthetic
+EPK00593,2023,6,June,Khyber Pakhtunkhwa,Peshawar,Peshawar,Hepatitis A,Waterborne,243,1,235,4300000,30.3,1.1,29.3,Unknown,Summer,Synthetic
+EPK01163,2023,12,December,Punjab,Rawalpindi,Rawalpindi,Diarrhea,Waterborne,3267,5,3225,5400000,12.7,11.4,44.9,NO,Winter,Synthetic
+EPK01087,2022,8,August,Khyber Pakhtunkhwa,Peshawar,Peshawar,Diarrhea,Waterborne,7520,11,3042,4300000,27.1,162.3,93.7,NO,Monsoon,Synthetic
+EPK00648,2021,4,April,Sindh,Hyderabad,Hyderabad,Dengue,Vector-borne,62,1,60,2400000,28.5,7.6,48.9,NO,Spring,Synthetic
+EPK01153,2023,5,May,Punjab,Rawalpindi,Rawalpindi,Hepatitis E,Waterborne,152,0,143,5400000,32.1,16.2,41.2,NO,Summer,Synthetic
+EPK01368,2021,9,September,Sindh,Hyderabad,Hyderabad,Cholera,Waterborne,55,0,51,2400000,31.2,26.0,55.3,NO,Monsoon,Synthetic
+EPK00521,2022,9,September,Sindh,Hyderabad,Hyderabad,Malaria,Vector-borne,873,5,856,2400000,33.6,94.6,67.9,NO,Monsoon,Synthetic
+EPK00065,2021,2,February,Khyber Pakhtunkhwa,Swat,Mingora,Leishmaniasis,Vector-borne,69,0,68,2700000,13.2,6.2,39.2,NO,Winter,Synthetic
+EPK00015,2021,7,July,Sindh,Hyderabad,Hyderabad,Typhoid,Waterborne,971,6,942,2400000,35.4,51.5,52.0,NO,Monsoon,Synthetic
+EPK01181,2023,6,June,Khyber Pakhtunkhwa,Swat,Mingora,Cholera,Waterborne,60,0,58,2700000,29.6,4.3,38.3,NO,Summer,Synthetic
+EPK01065,2023,1,January,Punjab,Lahore,Lahore,Hepatitis A,Waterborne,134,2,127,11000000,12.5,10.4,30.6,NO,Winter,Synthetic
+EPK00493,2023,11,November,Khyber Pakhtunkhwa,Swat,Mingora,Dengue,Vector-borne,244,4,233,2700000,15.5,12.3,39.8,NO,Autumn,Synthetic
+EPK00380,2022,10,October,Sindh,Hyderabad,Hyderabad,Leishmaniasis,Vector-borne,12,0,11,2400000,28.1,18.4,40.4,No,Autumn,Synthetic
+EPK00188,2021,11,November,Khyber Pakhtunkhwa,Swat,Mingora,Malaria,Vector-borne,360,2,353,2700000,17.0,7.8,36.4,NO,Autumn,Synthetic
+EPK00764,2022,5,May,Sindh,Karachi,Karachi,Hepatitis E,Waterborne,392,9,366,16000000,32.8,9.9,38.5,NO,Summer,Synthetic
+EPK00217,2022,6,June,Balochistan,Quetta,Quetta,Typhoid,Waterborne,479,1,461,2600000,31.6,2.6,34.2,NO,Summer,Synthetic
+EPK00792,2022,1,January,Khyber Pakhtunkhwa,Peshawar,Peshawar,Cholera,Waterborne,15,0,15,4300000,9.9,13.3,40.5,NO,Winter,Synthetic
+EPK01077,2022,9,September,Balochistan,Kech,Turbat,Typhoid,Waterborne,259,2,249,1100000,28.5,6.9,35.5,NO,Monsoon,Synthetic
+EPK00879,2021,10,October,Sindh,Karachi,Karachi,Diarrhea,Waterborne,7781,5,7717,16000000,25.8,8.3,39.2,NO,Autumn,Synthetic
+EPK00338,2022,1,January,Sindh,Karachi,Karachi,Diarrhea,Waterborne,3451,7,3402,16000000,15.3,15.4,42.3,NO,Winter,Synthetic
+EPK00720,2021,5,May,Balochistan,Kech,Turbat,Hepatitis A,Waterborne,41,1,39,1100000,28.3,8.3,33.0,NO,Summer,Synthetic
+EPK00296,2021,11,November,Khyber Pakhtunkhwa,Peshawar,Peshawar,Dengue,Vector-borne,368,2,352,4300000,14.0,14.0,39.2,NO,Autumn,Synthetic
+EPK01017,2021,12,December,Khyber Pakhtunkhwa,Swat,Mingora,Hepatitis E,Waterborne,61,0,102,2700000,10.2,17.2,41.3,NO,Winter,Synthetic
+EPK01276,2022,3,March,Sindh,Karachi,Karachi,Dengue,Vector-borne,282,2,272,16000000,23.2,2.7,37.7,NO,Spring,Synthetic
+EPK00456,2022,12,December,Khyber Pakhtunkhwa,Peshawar,Peshawar,Leishmaniasis,Vector-borne,58,0,55,4300000,9.7,11.2,38.3,NO,Winter,Synthetic
+EPK00816,2021,10,October,Punjab,Lahore,Lahore,Cholera,Waterborne,285,9,261,11000000,24.1,13.3,39.7,NO,Autumn,Synthetic
+EPK00270,2021,6,June,Punjab,Lahore,Lahore,Diarrhea,Waterborne,15139,16,14958,11000000,34.8,9.6,38.0,NO,Summer,Synthetic
+EPK00996,2022,11,November,Khyber Pakhtunkhwa,Swat,Mingora,Hepatitis A,Waterborne,128,0,125,2700000,14.2,5.9,34.6,NO,Autumn,Synthetic
+EPK00202,2022,12,December,Khyber Pakhtunkhwa,Peshawar,Peshawar,Dengue,Vector-borne,181,2,174,4300000,9.7,11.2,38.3,NO,Winter,Synthetic
+EPK00162,2022,2,February,Punjab,Rawalpindi,Rawalpindi,Dengue,Vector-borne,35,1,34,5400000,15.5,12.1,43.4,NO,Winter,Synthetic
+EPK00730,2021,7,July,Punjab,Rawalpindi,Rawalpindi,Typhoid,Waterborne,1330,5,1287,5400000,31.7,8.3,47.8,Unknown,Monsoon,Synthetic
+EPK00402,2023,8,August,Khyber Pakhtunkhwa,Peshawar,Peshawar,Hepatitis A,Waterborne,426,2,419,4300000,30.5,148.2,83.9,NO,Monsoon,Synthetic
+EPK00703,2023,8,August,Khyber Pakhtunkhwa,Peshawar,Peshawar,Diarrhea,Waterborne,4312,4,4264,4300000,30.5,148.2,83.9,NO,Monsoon,Synthetic
+EPK01130,2021,6,June,Sindh,Karachi,Karachi,Dengue,Vector-borne,267,1,258,16000000,37.5,11.3,38.0,Unknown,Summer,Synthetic
+EPK00566,2023,5,May,Khyber Pakhtunkhwa,Peshawar,Peshawar,Leishmaniasis,Vector-borne,90,0,87,4300000,27.7,6.7,45.0,NO,Summer,Synthetic
+EPK01414,2021,6,June,Sindh,Hyderabad,Hyderabad,Dengue,Vector-borne,13,0,13,2400000,38.7,4.0,42.0,NO,Summer,Synthetic
+EPK01022,2022,9,September,Khyber Pakhtunkhwa,Swat,Mingora,Hepatitis A,Waterborne,358,1,350,2700000,26.2,32.3,50.7,YES,Monsoon,Synthetic
+EPK01026,2023,5,May,Punjab,Lahore,Lahore,Malaria,Vector-borne,548,0,539,11000000,34.2,6.0,35.1,NO,Summer,Synthetic
+EPK01412,2023,7,July,Punjab,Lahore,Lahore,Malaria,Vector-borne,995,3,968,11000000,35.3,100.1,74.5,NO,Monsoon,Synthetic
+EPK01105,2022,11,November,Punjab,Lahore,Lahore,Hepatitis A,Waterborne,585,0,574,11000000,16.0,5.4,36.1,NO,Autumn,Synthetic
+EPK00206,2023,6,June,Punjab,Rawalpindi,Rawalpindi,Dengue,Vector-borne,74,0,73,5400000,35.2,7.5,22.2,NO,Summer,Synthetic
+EPK00035,2022,8,August,Balochistan,Quetta,Quetta,Leishmaniasis,Vector-borne,17,0,17,2600000,30.1,5.8,46.0,NO,Monsoon,Synthetic
+EPK00776,2023,8,August,Balochistan,Quetta,Quetta,Leishmaniasis,Vector-borne,17,0,17,2600000,31.5,21.5,47.7,NO,Monsoon,Synthetic
+EPK01488,2021,12,December,Khyber Pakhtunkhwa,Peshawar,Peshawar,Diarrhea,Waterborne,532,1,523,4300000,9.8,10.7,50.1,NO,Winter,Synthetic
+EPK01391,2022,11,November,Khyber Pakhtunkhwa,Swat,Mingora,Cholera,Waterborne,32,1,29,2700000,14.2,5.9,34.6,NO,Autumn,Synthetic
+EPK00092,2021,1,January,Balochistan,Kech,Turbat,Cholera,Waterborne,5,0,5,1100000,11.7,2.7,30.7,NO,Winter,Synthetic
+EPK01364,2021,2,February,Punjab,Lahore,Lahore,Typhoid,Waterborne,1113,2,1081,11000000,25.8,11.1,39.2,NO,Winter,Synthetic
+EPK00898,2021,1,January,Khyber Pakhtunkhwa,Rawalpindi,Rawalpindi,Leishmaniasis,Vector-borne,30,1,28,5400000,10.0,8.3,37.0,NO,Winter,Synthetic
+EPK00565,2022,7,July,Punjab,Rawalpindi,Rawalpindi,Hepatitis A,Waterborne,254,0,246,5400000,25.8,42.3,46.2,NO,Monsoon,Synthetic
+EPK01370,2022,11,November,Khyber Pakhtunkhwa,Swat,Mingora,Leishmaniasis,Vector-borne,29,0,29,2700000,14.2,8.3,34.6,NO,Autumn,Synthetic
+EPK00777,2021,6,June,Khyber Pakhtunkhwa,Swat,Mingora,Dengue,Vector-borne,56,0,120,2700000,32.3,3.1,37.1,NO,Summer,Synthetic
+EPK00242,2023,12,December,Balochistan,Quetta,Quetta,Leishmaniasis,Vector-borne,37,0,36,2600000,11.6,7.6,31.4,NO,Winter,Synthetic
+EPK00014,2021,4,April,Sindh,Karachi,Karachi,Cholera,Waterborne,99,0,94,16000000,29.4,1.6,34.1,NO,Spring,Synthetic
+EPK00316,2023,7,July,Punjab,Lahore,Lahore,Typhoid,Waterborne,3880,11,3731,11000000,35.3,100.1,74.5,NO,Monsoon,Synthetic
+EPK00601,2022,10,October,Balochistan,Kech,Turbat,Diarrhea,Waterborne,902,0,887,1100000,20.8,2.9,39.2,NO,Autumn,Synthetic
+EPK00388,2021,4,April,Khyber Pakhtunkhwa,Peshawar,Peshawar,Malaria,Vector-borne,88,0,271,4300000,24.6,3.4,37.5,NO,Spring,Synthetic
+EPK01298,2021,5,May,Punjab,Lahore,Lahore,Typhoid,Waterborne,3043,10,2963,11000000,30.2,8.3,48.6,NO,Summer,Synthetic
+EPK00167,2023,6,June,Sindh,Karachi,Karachi,Leishmaniasis,Vector-borne,463,1,445,16000000,25.8,4.5,27.1,NO,Summer,Synthetic
+EPK00841,2021,4,April,Balochistan,Kech,Turbat,Typhoid,Waterborne,245,1,239,1100000,25.4,9.3,43.2,NO,Spring,Synthetic
+EPK00021,2022,9,September,Balochistan,Kech,Turbat,Malaria,Vector-borne,171,0,171,1100000,28.5,6.9,39.2,NO,Monsoon,Synthetic
+EPK00647,2022,8,August,Khyber Pakhtunkhwa,Peshawar,Peshawar,Leishmaniasis,Vector-borne,85,0,84,4300000,27.1,162.3,93.7,NO,Monsoon,Synthetic
+EPK01155,2021,7,July,Punjab,Lahore,Lahore,Diarrhea,Waterborne,11283,15,11159,11000000,32.8,19.1,39.2,NO,Monsoon,Synthetic
+EPK00832,2022,5,May,Balochistan,Kech,Turbat,Hepatitis E,Waterborne,46,0,45,1100000,29.5,2.8,26.0,NO,Summer,Synthetic
+EPK01268,2023,4,April,Sindh,Karachi,Karachi,Cholera,Waterborne,116,1,109,16000000,30.4,5.3,36.7,NO,Spring,Synthetic
+EPK00563,2023,5,May,Balochistan,Quetta,Quetta,Dengue,Vector-borne,22,0,21,2600000,32.6,0.2,31.8,NO,Summer,Synthetic
+EPK01473,2021,9,September,Sindh,Hyderabad,Hyderabad,Dengue,Vector-borne,162,1,158,2400000,31.2,26.0,39.2,NO,Monsoon,Synthetic
+EPK00687,2023,2,February,Sindh,Karachi,Karachi,Malaria,Vector-borne,365,1,359,16000000,17.9,3.2,39.6,NO,Winter,Synthetic
+EPK00958,2023,4,April,Balochistan,Quetta,Quetta,Hepatitis E,Waterborne,67,2,65,2600000,26.7,4.7,39.3,NO,Spring,Synthetic
+EPK00190,2023,5,May,Sindh,Hyderabad,Hyderabad,Typhoid,Waterborne,914,6,877,2400000,34.6,18.6,38.2,NO,Summer,Synthetic
+EPK00976,2023,3,March,Punjab,Rawalpindi,Rawalpindi,Cholera,Waterborne,23,0,22,5400000,21.0,14.8,43.5,NO,Spring,Synthetic
+EPK00700,2022,12,December,Punjab,Lahore,Lahore,Diarrhea,Waterborne,5622,5,5562,11000000,12.7,2.3,29.1,NO,Winter,Synthetic
+EPK00511,2021,10,October,Sindh,Hyderabad,Hyderabad,Dengue,Vector-borne,234,1,228,2400000,26.8,7.0,36.8,NO,Autumn,Synthetic
+EPK01083,2021,8,August,Punjab,Lahore,Lahore,Hepatitis A,Waterborne,335,2,328,11000000,34.4,66.5,54.9,NO,Monsoon,Synthetic
+EPK00475,2021,5,May,Balochistan,Quetta,Quetta,Typhoid,Waterborne,624,4,603,2600000,32.5,9.1,35.0,NO,Summer,Synthetic
+EPK00857,2022,6,June,Punjab,Rawalpindi,Rawalpindi,Leishmaniasis,Vector-borne,129,0,125,5400000,35.5,31.6,45.2,NO,Summer,Synthetic
+EPK00748,2022,9,September,Punjab,Lahore,Lahore,Leishmaniasis,Vector-borne,64,0,62,11000000,28.4,44.4,48.6,NO,Monsoon,Synthetic
+EPK00253,2023,1,January,Sindh,Hyderabad,Hyderabad,Cholera,Waterborne,13,0,13,2400000,13.0,4.9,41.8,NO,Winter,Synthetic
+EPK00022,2021,7,July,Balochistan,Quetta,Quetta,Diarrhea,Waterborne,5097,5,5033,2600000,32.5,22.5,50.9,NO,Monsoon,Synthetic
+EPK01338,2022,7,July,Punjab,Rawalpindi,Rawalpindi,Cholera,Waterborne,256,4,238,5400000,33.0,42.3,46.2,NO,Monsoon,Synthetic
+EPK00460,2023,4,April,Balochistan,Quetta,Quetta,Cholera,Waterborne,28,2,25,2600000,26.7,4.7,39.3,NO,Spring,Synthetic
+EPK01185,2022,4,April,Khyber Pakhtunkhwa,Swat,Mingora,Leishmaniasis,Vector-borne,24,0,23,2700000,22.1,13.7,34.7,NO,Spring,Synthetic
+EPK00277,2023,2,February,Khyber Pakhtunkhwa,Swat,Mingora,Typhoid,Waterborne,273,2,266,2700000,10.5,8.6,35.1,NO,Winter,Synthetic
+EPK00956,2021,2,February,Punjab,Rawalpindi,Rawalpindi,Cholera,Waterborne,59,0,57,5400000,15.3,13.8,42.5,YES,Winter,Synthetic
+EPK01216,2023,11,November,Balochistan,Kech,Turbat,Typhoid,Waterborne,65,0,62,1100000,14.4,3.9,31.9,NO,Autumn,Synthetic
+EPK00386,2023,10,October,Sindh,Karachi,Karachi,Hepatitis A,Waterborne,585,2,568,16000000,26.9,3.8,26.6,NO,Autumn,Synthetic
+EPK00806,2022,8,August,Khyber Pakhtunkhwa,Peshawar,Peshawar,Hepatitis A,Waterborne,757,1,739,4300000,27.1,162.3,93.7,NO,Monsoon,Synthetic
+EPK01438,2023,10,October,Sindh,Hyderabad,Hyderabad,Malaria,Vector-borne,309,1,300,2400000,29.5,7.5,36.1,NO,Autumn,Synthetic
+EPK00344,2021,9,September,Khyber Pakhtunkhwa,Swat,Mingora,Typhoid,Waterborne,1496,5,1447,2700000,26.0,120.4,61.3,NO,Monsoon,Synthetic
+EPK00770,2022,10,October,Khyber Pakhtunkhwa,Peshawar,Peshawar,Dengue,Vector-borne,296,2,286,4300000,26.8,15.0,44.6,NO,Autumn,Synthetic
+EPK01333,2022,5,May,Khyber Pakhtunkhwa,Peshawar,Peshawar,Leishmaniasis,Vector-borne,114,0,113,4300000,29.2,6.0,35.5,NO,Summer,Synthetic
+EPK00131,2023,6,June,Punjab,Lahore,Lahore,Typhoid,Waterborne,2894,11,2794,11000000,35.3,14.6,39.2,NO,Summer,Synthetic
+EPK00872,2021,5,May,Sindh,Karachi,Karachi,Cholera,Waterborne,125,2,115,16000000,34.9,3.4,33.1,NO,Summer,Synthetic
+EPK01124,2021,4,April,Sindh,Karachi,Karachi,Malaria,Vector-borne,436,0,425,16000000,29.4,1.6,34.1,NO,Spring,Synthetic
+EPK01397,2023,6,June,Punjab,Rawalpindi,Rawalpindi,Leishmaniasis,Vector-borne,41,0,38,5400000,35.2,7.5,22.2,NO,Summer,Synthetic
+EPK00088,2021,2,February,Khyber Pakhtunkhwa,Peshawar,Peshawar,Hepatitis E,Waterborne,28,0,27,4300000,9.5,6.3,40.1,NO,Winter,Synthetic
+EPK01483,2022,10,October,Punjab,Rawalpindi,Rawalpindi,Malaria,Vector-borne,328,0,319,5400000,27.3,2.7,31.2,NO,Autumn,Synthetic
+EPK00331,2021,8,August,Khyber Pakhtunkhwa,Swat,Mingora,Leishmaniasis,Vector-borne,50,0,48,2700000,29.5,166.3,91.8,NO,Monsoon,Synthetic
+EPK01239,2022,10,October,Khyber Pakhtunkhwa,Peshawar,Peshawar,Typhoid,Waterborne,1033,2,578,4300000,26.8,15.0,44.6,NO,Autumn,Synthetic
+EPK00467,2021,6,June,Sindh,Hyderabad,Hyderabad,Leishmaniasis,Vector-borne,32,0,32,2400000,38.7,4.0,42.0,NO,Summer,Synthetic
+EPK00122,2022,5,May,Khyber Pakhtunkhwa,Swat,Mingora,Hepatitis E,Waterborne,69,0,67,2700000,27.3,12.6,32.9,NO,Summer,Synthetic
+EPK01045,2021,9,September,Punjab,Rawalpindi,Rawalpindi,Cholera,Waterborne,456,3,433,5400000,28.2,86.8,67.1,NO,Monsoon,Synthetic
+EPK01096,2022,2,February,Punjab,Lahore,Lahore,Cholera,Waterborne,54,0,51,11000000,12.7,5.9,36.0,NO,Winter,Synthetic
+EPK01131,2021,3,March,Sindh,Karachi,Karachi,Hepatitis A,Waterborne,181,0,177,16000000,25.0,5.6,35.9,NO,Spring,Synthetic
+EPK01295,2023,1,January,Khyber Pakhtunkhwa,Swat,Mingora,Diarrhea,Waterborne,779,0,769,2700000,7.4,17.5,30.9,NO,Winter,Synthetic
+EPK00861,2021,3,March,Balochistan,Quetta,Quetta,Malaria,Vector-borne,25,0,24,2600000,19.7,3.6,27.2,NO,Spring,Synthetic
+EPK01460,2021,2,February,Punjab,Lahore,Lahore,Hepatitis E,Waterborne,49,0,49,11000000,16.1,11.1,39.2,NO,Winter,Synthetic
+EPK01127,2021,9,September,Balochistan,Quetta,Quetta,Cholera,Waterborne,63,0,61,2600000,28.1,27.1,39.4,NO,Monsoon,Synthetic
